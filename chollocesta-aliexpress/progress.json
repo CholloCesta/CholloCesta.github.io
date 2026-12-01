@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T20:19:00+01:00",
+  "last_updated": "2026-12-01T20:22:00+01:00",
   "repository": "chollocesta/chollocesta.github.io",
   "branch": "main",
   "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
@@ -113,13 +113,6 @@
       "amazon_target": "https://www.amazon.es/dp/B0CDXLDB6B",
       "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Amazfit-Balance-46mm.html",
       "reason": "Amazon CLI identified the 46 mm Amazfit Balance. AliExpress Spain results did not show the Balance device; results were unrelated watches (Huawei/OnePlus/Honor) and compatible straps. No exact listing."
-    },
-    {
-      "page": "smartwatches.html",
-      "item": "Garmin fēnix 8 47 mm, Amazon listing B0DC6ZD31R",
-      "amazon_target": "https://www.amazon.es/dp/B0DC6ZD31R",
-      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Garmin-Fenix-8-47mm.html",
-      "reason": "Amazon CLI identified Garmin fēnix 8 47 mm. No exact AliExpress product page was found during this focused search; no match accepted. (Search results/site proof unavailable for this query in this run.)"
     },
     {
       "page": "camaras.html",
@@ -444,7 +437,7 @@
   },
   "last_attempt_summary": {
     "date": "2026-12-01",
-    "result": "No new verified exact Amazon–AliExpress match. Focused smartwatch attempts (Samsung Watch7, Huawei GT4, Amazfit Balance, Garmin fēnix 8) and a camera-category continuation (Insta360 X4, DJI Osmo Action 4) were reviewed. DJI had an exact-model listing lead but the active AliExpress variant was Creator Combo/preactivated, not the Amazon Standard package; stock/price for a selectable Standard variant and original-item provenance were not independently verified. No AliExpress affiliate link or image was generated. Existing OnePlus Watch 2 remains the sole pilot and was not duplicated.",
-    "next": "Continue remaining not-yet-reviewed inventory pages with specific Amazon product pages first; prioritize categories where AliExpress result pages and seller/model identity can be independently verified. Do not claim full inventory coverage."
+    "result": "No new verified exact Amazon–AliExpress match. Browser-checked Spain search attempts covered Samsung Galaxy Watch7, Huawei Watch GT4, Amazfit Balance, Insta360 X4 and DJI Osmo Action 4. DJI had an exact-model listing lead but the active AliExpress variant was Creator Combo/preactivated, not the Amazon Standard package; price/stock for a selectable Standard variant and original-item provenance were not independently verified. Garmin fēnix 8 was identified from Amazon but its AliExpress search remains pending. No AliExpress affiliate link or image was generated. Existing OnePlus Watch 2 remains the sole pilot and was not duplicated.",
+    "next": "Continue remaining not-yet-reviewed inventory pages, including the pending Garmin fēnix 8 search, using a specific Amazon product page first; prioritize category listings where AliExpress model/variant and seller provenance can be independently checked. Do not claim full inventory coverage."
   }
 }
