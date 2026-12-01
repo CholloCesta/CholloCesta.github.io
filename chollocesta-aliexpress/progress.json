@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T20:12:00+01:00",
+  "last_updated": "2026-12-01T20:19:00+01:00",
   "repository": "chollocesta/chollocesta.github.io",
   "branch": "main",
   "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
@@ -133,7 +133,7 @@
       "item": "DJI Osmo Action 4 Essential Combo, Amazon listing B0C783YNW7",
       "amazon_target": "https://www.amazon.es/dp/B0C783YNW7",
       "aliexpress_search": "https://es.aliexpress.com/w/wholesale-DJI-Osmo-Action-4-Standard-Combo.html",
-      "reason": "Amazon CLI found an exact Osmo Action 4 Standard package and product search found an AliExpress page titled Osmo Action 4 Essential Combo, but the live item variant displayed as Creator Combo, labelled pre-activated/unused, and was sold by a small seller with 93.5% positive feedback/29 followers. Variant and genuine-brand provenance could not be established; not published or promoted as a verified exact match."
+      "reason": "Amazon CLI found the Standard package. The AliExpress product page is https://es.aliexpress.com/item/1005013194477701.html, shown at €267.36, shipped from Spain and 111 sold; however the selected variant is “Osmo Action 4 Creator Combo” and is described as “preactivated, unused”, not the Amazon Standard package. The seller page identifies Tienda TRIVELA (93.5% positive, 29 followers) and the item page shows 7 ratings. Reviews mention the standard variant, but exact selectable Standard price/stock plus reliable original-product provenance could not be verified in the page state. No affiliate link or image generated."
     }
   ],
   "pages": [
@@ -444,7 +444,7 @@
   },
   "last_attempt_summary": {
     "date": "2026-12-01",
-    "result": "No new verified exact Amazon–AliExpress match. Focused smartwatch attempts (Samsung Watch7, Huawei GT4, Amazfit Balance, Garmin fēnix 8) and a camera-category continuation (Insta360 X4, DJI Osmo Action 4) were reviewed. No AliExpress affiliate link or image was made because the candidates either failed exact model/size matching or authenticity/variant certainty. Existing OnePlus Watch 2 remains the sole pilot and was not duplicated.",
+    "result": "No new verified exact Amazon–AliExpress match. Focused smartwatch attempts (Samsung Watch7, Huawei GT4, Amazfit Balance, Garmin fēnix 8) and a camera-category continuation (Insta360 X4, DJI Osmo Action 4) were reviewed. DJI had an exact-model listing lead but the active AliExpress variant was Creator Combo/preactivated, not the Amazon Standard package; stock/price for a selectable Standard variant and original-item provenance were not independently verified. No AliExpress affiliate link or image was generated. Existing OnePlus Watch 2 remains the sole pilot and was not duplicated.",
     "next": "Continue remaining not-yet-reviewed inventory pages with specific Amazon product pages first; prioritize categories where AliExpress result pages and seller/model identity can be independently verified. Do not claim full inventory coverage."
   }
 }
