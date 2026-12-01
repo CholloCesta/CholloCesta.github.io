@@ -1168,5 +1168,38 @@
     "publication": "No product was added: no exact, usable dedicated AliExpress listing passed verification, and no SiteStripe link/image were generated. Existing Amazon cards, page canonical, and content remain unchanged.",
     "audit_status": "serums-faciales.html remains partially reviewed; the entire site audit remains incomplete. Current inventory reported immediately before this batch: 45 pages, 804 Amazon-link occurrences, 44 partially reviewed, 1 fully reviewed, 0 untouched.",
     "next": "Continue item-by-item on another partially reviewed page. Use exact Amazon product targets; exclude generic search pages and unrelated AliExpress results. Publish only exact matches or clearly-labelled category alternatives with a verified dedicated Spain listing, appropriate SiteStripe link/image, stock and shipping."
+  },
+  "manual_batch_2026_12_01_2100": {
+    "scope": "Follow-up on specific beauty catalogue products with dedicated AliExpress Spain page checks. This work did not complete the two category pages, and no product HTML was changed.",
+    "items_checked": [
+      {
+        "page": "belleza.html",
+        "amazon_item": "Khadi Henna Pura 100 g (Amazon ASIN previously recorded as B0coBg14B)",
+        "aliexpress_lead": "Search found unbranded natural henna powder listings, including 500 g variants, not the same brand/product/pack. No valid exact match; potential category alternative not published because Spain availability and SiteStripe material were not verified."
+      },
+      {
+        "page": "belleza.html",
+        "amazon_item": "L’Oréal Casting Crème Gloss shade 400 brown (ASIN previously recorded as B036Uvo5a)",
+        "aliexpress_lead": "Search result pointed to alleged item 1005010115453072; opened Spain-localized AliExpress item page returned “Esta página no existe” and SiteStripe said the item is not eligible for the affiliate program or unavailable in the selected country/region. Excluded."
+      },
+      {
+        "page": "belleza.html",
+        "amazon_item": "Garnier Olia shade 5.0 (ASIN previously recorded as B08moSkvT)",
+        "aliexpress_lead": "Search results yielded broad Garnier/Olia pages only, not a dedicated item verifying shade 5.0 and Spain delivery. No match published."
+      },
+      {
+        "page": "serums-faciales.html",
+        "amazon_items": [
+          "L’Oréal Revitalift Filler with Hyaluronic Acid + PDRN B08B21PRLM",
+          "Revolution Pro Miracle 10% Niacinamide + 1% Zinc B0C544W2WC",
+          "L’Oréal Revitalift Laser 0.2% pure retinol night serum B08SS5TRP4",
+          "L’Oréal Revitalift Clinical 12% Vitamin C B0BSH3Z6PQ"
+        ],
+        "outcome": "Focused AliExpress queries did not return usable dedicated matching listings; a localized Revitalift Filler search returned unrelated dental products."
+      }
+    ],
+    "publication": "No new item added. Did not use a non-matching brand/pack as an exact comparison and did not publish any candidate without a valid dedicated Spain listing plus approved affiliate materials.",
+    "page_status": "belleza.html and serums-faciales.html remain partially reviewed; overall inventory remains 45 pages and 804 Amazon-link occurrences, with 44 partially reviewed, 1 fully reviewed, and 0 not-yet-reviewed at last recorded count.",
+    "next": "Continue auditing one page at a time. Avoid broad search links and AliExpress pages marked ineligible/nonexistent. Publish only a confirmed exact item or a permitted and clearly differentiated category alternative with valid affiliate material and Spain deliverability."
   }
 }
