@@ -1,0 +1,334 @@
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-01T20:15:00+01:00",
+  "repository": "chollocesta/chollocesta.github.io",
+  "branch": "main",
+  "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
+  "progress_summary": {
+    "product_pages_in_inventory": 44,
+    "amazon_links_in_inventory": 796,
+    "newly_published_product_pages_this_run": [],
+    "fully_audited_pages_this_run": [],
+    "partially_reviewed_pages_this_run": [
+      "smartwatches.html"
+    ]
+  },
+  "existing_pilot_not_to_duplicate": {
+    "page": "smartwatches.html",
+    "product": "OnePlus Watch 2, black steel variant; affiliate/Ad links previously published by main agent",
+    "amazon_link": "https://link.amazon/B0cBo73g6",
+    "aliexpress_affiliate_link": "https://s.click.aliexpress.com/e/_c37engKp",
+    "image": "AliExpress SiteStripe material",
+    "status": "pre-existing pilot; verified live at https://chollocesta.github.io/smartwatches.html; do not duplicate"
+  },
+  "checked_but_excluded_this_run": [
+    {
+      "page": "smartwatches.html",
+      "item": "Xiaomi Redmi Watch 4",
+      "amazon_target": "https://www.amazon.es/dp/B0CTHW9WR2?tag=chollocesta-21",
+      "reason": "Amazon product URL returned 404; no match published."
+    },
+    {
+      "page": "smartwatches.html",
+      "item": "Amazfit Active",
+      "amazon_target": "https://www.amazon.es/dp/B0CKZ73L2R?tag=chollocesta-21",
+      "reason": "Amazon product URL returned 404; no match published."
+    },
+    {
+      "page": "smartwatches.html",
+      "item": "OnePlus Watch 2 / OnePlus Watch 4 combined legacy card",
+      "amazon_target": "https://www.amazon.es/dp/B0CVX7C39H?tag=chollocesta-21",
+      "reason": "Target known to return 404 (reported in task); model card combines different model names; exact Amazon destination must be repaired and variant confirmed before any AliExpress match."
+    },
+    {
+      "page": "smartwatches.html",
+      "item": "Huawei Watch GT 4 (46mm / 41mm) combined card",
+      "amazon_target": "https://www.amazon.es/dp/B0CFZ9K195?tag=chollocesta-21",
+      "reason": "Amazon product URL returned 404 and card combines two sizes; cannot establish exact model/variant link."
+    },
+    {
+      "page": "smartwatches.html",
+      "item": "Amazfit Balance",
+      "amazon_target": "https://www.amazon.es/dp/B0CFR4NFXH?tag=chollocesta-21",
+      "reason": "Amazon product URL returned 404; no match published."
+    },
+    {
+      "page": "altavoces-bluetooth.html",
+      "item": "JBL Flip 6",
+      "reason": "Initial AliExpress search result inspected surfaced JBL Flip 5, not exact Flip 6; excluded rather than match near variant."
+    }
+  ],
+  "pages": [
+    {
+      "page": "aceite-oliva.html",
+      "amazon_link_count": 12,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "alisado-pelo.html",
+      "amazon_link_count": 8,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "altavoces-bluetooth.html",
+      "amazon_link_count": 11,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "belleza-serums.html",
+      "amazon_link_count": 11,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "belleza.html",
+      "amazon_link_count": 3,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "black-friday-anticipado.html",
+      "amazon_link_count": 25,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "cafe-1.html",
+      "amazon_link_count": 8,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "cafe-capsula.html",
+      "amazon_link_count": 21,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "camaras.html",
+      "amazon_link_count": 50,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "champu.html",
+      "amazon_link_count": 9,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "chollocesta_electronica.html",
+      "amazon_link_count": 3,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "consumibles.html",
+      "amazon_link_count": 16,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "cremas-solares-corporales.html",
+      "amazon_link_count": 6,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "cuidado-facial.html",
+      "amazon_link_count": 2,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "detergente-1.html",
+      "amazon_link_count": 8,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "electronica.html",
+      "amazon_link_count": 25,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "entrenamiento-en-casa-fitness.html",
+      "amazon_link_count": 3,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "gatos.html",
+      "amazon_link_count": 1,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "hogar.html",
+      "amazon_link_count": 6,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "iluminacion.html",
+      "amazon_link_count": 12,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "informatica.html",
+      "amazon_link_count": 26,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "iphone.html",
+      "amazon_link_count": 17,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "juegos.html",
+      "amazon_link_count": 19,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "lavadoras-secadoras.html",
+      "amazon_link_count": 1,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "lavavajillas-1.html",
+      "amazon_link_count": 1,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "libreria.html",
+      "amazon_link_count": 55,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "limpiar-lavadora.html",
+      "amazon_link_count": 1,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "mascotas.html",
+      "amazon_link_count": 97,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "moviles.html",
+      "amazon_link_count": 15,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "ofertas.html",
+      "amazon_link_count": 4,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "pasta-dientes.html",
+      "amazon_link_count": 4,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "perros.html",
+      "amazon_link_count": 16,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "regalos-san-valentin.html",
+      "amazon_link_count": 150,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "regalos.html",
+      "amazon_link_count": 49,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "salud-ejercicio.html",
+      "amazon_link_count": 5,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "salud-espalda.html",
+      "amazon_link_count": 7,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "salud-piel-unas.html",
+      "amazon_link_count": 6,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "salud-sueno-hogar.html",
+      "amazon_link_count": 6,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "salud.html",
+      "amazon_link_count": 24,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "secadores.html",
+      "amazon_link_count": 1,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "serums-faciales.html",
+      "amazon_link_count": 4,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "smartwatches.html",
+      "amazon_link_count": 10,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "tecnologia.html",
+      "amazon_link_count": 30,
+      "status": "not-yet-reviewed"
+    },
+    {
+      "page": "valoraciones.html",
+      "amazon_link_count": 8,
+      "status": "not-yet-reviewed"
+    }
+  ],
+  "remaining_pages": [
+    "aceite-oliva.html",
+    "alisado-pelo.html",
+    "altavoces-bluetooth.html",
+    "belleza-serums.html",
+    "belleza.html",
+    "black-friday-anticipado.html",
+    "cafe-1.html",
+    "cafe-capsula.html",
+    "camaras.html",
+    "champu.html",
+    "chollocesta_electronica.html",
+    "consumibles.html",
+    "cremas-solares-corporales.html",
+    "cuidado-facial.html",
+    "detergente-1.html",
+    "electronica.html",
+    "entrenamiento-en-casa-fitness.html",
+    "gatos.html",
+    "hogar.html",
+    "iluminacion.html",
+    "informatica.html",
+    "iphone.html",
+    "juegos.html",
+    "lavadoras-secadoras.html",
+    "lavavajillas-1.html",
+    "libreria.html",
+    "limpiar-lavadora.html",
+    "mascotas.html",
+    "moviles.html",
+    "ofertas.html",
+    "pasta-dientes.html",
+    "perros.html",
+    "regalos-san-valentin.html",
+    "regalos.html",
+    "salud-ejercicio.html",
+    "salud-espalda.html",
+    "salud-piel-unas.html",
+    "salud-sueno-hogar.html",
+    "salud.html",
+    "secadores.html",
+    "serums-faciales.html",
+    "tecnologia.html",
+    "valoraciones.html"
+  ],
+  "remaining_work": [
+    "Complete the rest of smartwatches.html (legacy models not covered by the pilot), after verifying every Amazon destination, product and exact variant.",
+    "Audit all remaining pages listed under remaining_pages; do not infer AliExpress matches from card titles alone.",
+    "Check current Spain availability/shipping, generate affiliate URLs and images only using signed-in AliExpress SiteStripe, and use “Consultar precio” unless current price use is explicitly permitted by the terms.",
+    "Do not modify index.html, existing Amazon links, canonical tags, counters, styling or automation."
+  ]
+}
