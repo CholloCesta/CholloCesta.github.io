@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T20:15:00+01:00",
+  "last_updated": "2026-12-01T19:55:00+01:00",
   "repository": "chollocesta/chollocesta.github.io",
   "branch": "main",
   "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
@@ -10,6 +10,14 @@
     "newly_published_product_pages_this_run": [],
     "fully_audited_pages_this_run": [],
     "partially_reviewed_pages_this_run": [
+      "altavoces-bluetooth.html",
+      "cafe-capsula.html",
+      "camaras.html",
+      "iluminacion.html",
+      "informatica.html",
+      "iphone.html",
+      "moviles.html",
+      "secadores.html",
       "smartwatches.html"
     ]
   },
@@ -56,6 +64,27 @@
       "page": "altavoces-bluetooth.html",
       "item": "JBL Flip 6",
       "reason": "Initial AliExpress search result inspected surfaced JBL Flip 5, not exact Flip 6; excluded rather than match near variant."
+    },
+    {
+      "page": "secadores.html",
+      "item": "Remington Ionic Dry 2200, model D3198, Amazon ASIN B08DJ18C85",
+      "amazon_target": "https://www.amazon.es/dp/B08DJ18C85?tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Remington-Ionic-Dry-2200-D3198.html",
+      "reason": "Amazon target resolves to Remington Ionic Dry 2200 D3198. AliExpress exact-model search page returned a search results page but no exact D3198 product listing was identified; did not substitute other Remington dryers or generic lookalikes."
+    },
+    {
+      "page": "altavoces-bluetooth.html",
+      "item": "JBL Flip 6",
+      "amazon_target": "https://www.amazon.es/s?k=JBL+Flip+6+altavoz&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-JBL-Flip-6-altavoz.html",
+      "reason": "Amazon destination is a search query, not a product page/ASIN. AliExpress exact query did not surface a verifiable Flip 6 product; initial surfaced match was JBL Flip 5 / accessories, so not an exact match."
+    },
+    {
+      "page": "altavoces-bluetooth.html",
+      "item": "Anker Soundcore 3",
+      "amazon_target": "https://www.amazon.es/s?k=Anker+Soundcore+3+altavoz&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Anker-Soundcore-3-altavoz.html",
+      "reason": "Amazon destination is a broad search query, not a product page/ASIN. AliExpress result page first items were OnePlus/CMF/realme earbuds and unrelated speakers/accessories; no Soundcore 3 product was surfaced. No lookalike accepted."
     }
   ],
   "pages": [
@@ -326,9 +355,38 @@
     "valoraciones.html"
   ],
   "remaining_work": [
+    "Complete exact Amazon SKU/variant and AliExpress Spain product verification for the eight partially reviewed priority pages (the broad Amazon search links need exact product resolution before matching). AliExpress account was signed out in the current browser session; authenticate before using SiteStripe to generate affiliate URLs and official promotional images.",
     "Complete the rest of smartwatches.html (legacy models not covered by the pilot), after verifying every Amazon destination, product and exact variant.",
-    "Audit all remaining pages listed under remaining_pages; do not infer AliExpress matches from card titles alone.",
     "Check current Spain availability/shipping, generate affiliate URLs and images only using signed-in AliExpress SiteStripe, and use “Consultar precio” unless current price use is explicitly permitted by the terms.",
     "Do not modify index.html, existing Amazon links, canonical tags, counters, styling or automation."
-  ]
+  ],
+  "batch_2026_12_01": {
+    "scope": "Bounded first pass on the eight priority pages; reviewed page/card structure and Amazon targets, then tested three exact named-product searches on AliExpress. These pages remain partial, not fully audited.",
+    "amazon_target_observations": {
+      "altavoces-bluetooth.html": "Named card entries use Amazon search URLs (including LG XBOOM Go PL2, Anker Soundcore 3, Tribit StormBox Micro 2, Sony ULT FIELD 1, JBL Flip 6, Soundcore Motion Boom, Marshall Emberton II, JBL Charge 5, UE Megaboom 3, JBL Boombox 3, Sonos Move 2); links do not identify a single exact Amazon SKU/variant.",
+      "camaras.html": "50 Amazon search links; named camera models, but destinations are search pages rather than product ASINs.",
+      "iluminacion.html": "12 category/feature search links, no specific model/SKU targets.",
+      "informatica.html": "26 links; named devices mostly point to Amazon search results, not exact model/variant ASINs. Examples include Logitech MX Master 3S and Lenovo/ASUS/HP laptop series.",
+      "iphone.html": "17 links; mostly search/category targets, including future/current model names and accessories rather than fixed SKUs.",
+      "moviles.html": "15 links; multiple search queries for model families and mixed model terms, not fixed variants/SKUs.",
+      "secadores.html": "One direct ASIN B08DJ18C85 confirmed on Amazon.es page title as Remington Secador Ionic Dry 2200, D3198; other table entries (Cecotec, Remington PROluxe AC9140, Shark FlexStyle) are named comparison rows with no individual direct ASIN destinations.",
+      "cafe-capsula.html": "21 Amazon search links across capsule listings; targets are query results, not fixed product pages/SKUs."
+    },
+    "aliexpress_checks": [
+      {
+        "query": "Remington Ionic Dry 2200 D3198",
+        "result": "Search URL loaded; no exact D3198 listing verified in results; excluded."
+      },
+      {
+        "query": "JBL Flip 6 altavoz",
+        "result": "Search URL loaded; results included a JBL Flip 5 rather than Flip 6 in initial surfaced result / accessory listings; excluded as wrong model."
+      },
+      {
+        "query": "Anker Soundcore 3 altavoz",
+        "result": "Search results showed unrelated earbuds (OnePlus/CMF/realme), speakers and accessories; no Soundcore 3 exact listing surfaced in initial results; excluded."
+      }
+    ],
+    "affiliate_materials": "AliExpress product search results were visible with Spain/EUR market context, but account menu indicated sign-in/registration; no authenticated SiteStripe controls or “Obtener enlace como” were available in this browser session. Therefore no tracking link or SiteStripe promotional image URL could be generated and no page was changed.",
+    "publication": "No valid exact match plus official SiteStripe materials were verified, so no HTML publication. The single existing smartwatches.html OnePlus Watch 2 pilot remains untouched."
+  }
 }
