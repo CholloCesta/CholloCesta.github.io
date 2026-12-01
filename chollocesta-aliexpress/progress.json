@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T19:55:00+01:00",
+  "last_updated": "2026-12-01T20:12:00+01:00",
   "repository": "chollocesta/chollocesta.github.io",
   "branch": "main",
   "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
@@ -92,6 +92,48 @@
       "amazon_target": "https://www.amazon.es/s?k=Xiaomi+Redmi+Note+13+Pro&tag=chollocesta-21",
       "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Xiaomi-Redmi-Note-13-Pro.html",
       "reason": "Amazon destination is a search-results URL, not a product SKU/variant. AliExpress Spain search results contained unrelated newer Redmi/POCO/HONOR/Google models; no Redmi Note 13 Pro product page was shown, despite an official Xiaomi store banner, so no exact item match."
+    },
+    {
+      "page": "smartwatches.html",
+      "item": "Samsung Galaxy Watch7 40 mm Bluetooth (green), Amazon listing B0D47MNKJF; AliExpress search result said 44 mm",
+      "amazon_target": "https://www.amazon.es/dp/B0D47MNKJF",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Samsung-Galaxy-Watch7-40mm-original.html",
+      "reason": "Amazon CLI resolved a 40 mm Bluetooth SKU and Amazon product page opened. AliExpress Spain results surfaced one purported Galaxy Watch7 but it explicitly said 44 mm (not the Amazon 40 mm), while other matches were straps/cases or unrelated devices. Exact variant not available; no affiliate link/image generated."
+    },
+    {
+      "page": "smartwatches.html",
+      "item": "Huawei Watch GT 4 46 mm, Amazon listing B0CG9NTJ92",
+      "amazon_target": "https://www.amazon.es/dp/B0CG9NTJ92",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-HUAWEI-WATCH-GT4-46mm-original.html",
+      "reason": "Amazon CLI identified the exact 46 mm product. Spain results for the exact query returned unrelated newer Huawei models (GT7, Band 11 Pro) plus GT4-compatible straps, but no GT4 watch product page; no match."
+    },
+    {
+      "page": "smartwatches.html",
+      "item": "Amazfit Balance 46 mm, Amazon listing B0CDXLDB6B",
+      "amazon_target": "https://www.amazon.es/dp/B0CDXLDB6B",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Amazfit-Balance-46mm.html",
+      "reason": "Amazon CLI identified the 46 mm Amazfit Balance. AliExpress Spain results did not show the Balance device; results were unrelated watches (Huawei/OnePlus/Honor) and compatible straps. No exact listing."
+    },
+    {
+      "page": "smartwatches.html",
+      "item": "Garmin fēnix 8 47 mm, Amazon listing B0DC6ZD31R",
+      "amazon_target": "https://www.amazon.es/dp/B0DC6ZD31R",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Garmin-Fenix-8-47mm.html",
+      "reason": "Amazon CLI identified Garmin fēnix 8 47 mm. No exact AliExpress product page was found during this focused search; no match accepted. (Search results/site proof unavailable for this query in this run.)"
+    },
+    {
+      "page": "camaras.html",
+      "item": "Insta360 X4 standard package, Amazon listing B0DBQBMQH2",
+      "amazon_target": "https://www.amazon.es/dp/B0DBQBMQH2",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Insta360-X4-original.html",
+      "reason": "Amazon CLI identified the standard X4 package. AliExpress query returned X4 Air (a different model) and unrelated models/accessories; no exact X4 standard product listing verified."
+    },
+    {
+      "page": "camaras.html",
+      "item": "DJI Osmo Action 4 Essential Combo, Amazon listing B0C783YNW7",
+      "amazon_target": "https://www.amazon.es/dp/B0C783YNW7",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-DJI-Osmo-Action-4-Standard-Combo.html",
+      "reason": "Amazon CLI found an exact Osmo Action 4 Standard package and product search found an AliExpress page titled Osmo Action 4 Essential Combo, but the live item variant displayed as Creator Combo, labelled pre-activated/unused, and was sold by a small seller with 93.5% positive feedback/29 followers. Variant and genuine-brand provenance could not be established; not published or promoted as a verified exact match."
     }
   ],
   "pages": [
@@ -399,5 +441,10 @@
     ],
     "affiliate_materials": "The AliExpress session is authenticated (account menu showed “Bienvenido de nuevo,bilbaino”; Spain market selected/visible). The three tested search-result pages did not yield an exact, verifiable target product page to open, so no product-page SiteStripe controls, “Obtener enlace como” tracking URL or official promotional image URL were available to generate. No HTML page was changed.",
     "publication": "No valid exact match plus official SiteStripe materials were verified, so no HTML publication. The single existing smartwatches.html OnePlus Watch 2 pilot remains untouched."
+  },
+  "last_attempt_summary": {
+    "date": "2026-12-01",
+    "result": "No new verified exact Amazon–AliExpress match. Focused smartwatch attempts (Samsung Watch7, Huawei GT4, Amazfit Balance, Garmin fēnix 8) and a camera-category continuation (Insta360 X4, DJI Osmo Action 4) were reviewed. No AliExpress affiliate link or image was made because the candidates either failed exact model/size matching or authenticity/variant certainty. Existing OnePlus Watch 2 remains the sole pilot and was not duplicated.",
+    "next": "Continue remaining not-yet-reviewed inventory pages with specific Amazon product pages first; prioritize categories where AliExpress result pages and seller/model identity can be independently verified. Do not claim full inventory coverage."
   }
 }
