@@ -386,7 +386,7 @@
         "result": "Search results showed unrelated earbuds (OnePlus/CMF/realme), speakers and accessories; no Soundcore 3 exact listing surfaced in initial results; excluded."
       }
     ],
-    "affiliate_materials": "AliExpress product search results were visible with Spain/EUR market context, but account menu indicated sign-in/registration; no authenticated SiteStripe controls or “Obtener enlace como” were available in this browser session. Therefore no tracking link or SiteStripe promotional image URL could be generated and no page was changed.",
+    "affiliate_materials": "The AliExpress session is authenticated (account menu showed “Bienvenido de nuevo,bilbaino”; Spain market selected/visible). The three tested search-result pages did not yield an exact, verifiable target product page to open, so no product-page SiteStripe controls, “Obtener enlace como” tracking URL or official promotional image URL were available to generate. No HTML page was changed.",
     "publication": "No valid exact match plus official SiteStripe materials were verified, so no HTML publication. The single existing smartwatches.html OnePlus Watch 2 pilot remains untouched."
   }
 }
