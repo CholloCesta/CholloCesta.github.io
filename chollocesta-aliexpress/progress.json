@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T20:24:00+01:00",
+  "last_updated": "2026-12-01T20:15:00+01:00",
   "repository": "chollocesta/chollocesta.github.io",
   "branch": "main",
   "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
@@ -10,13 +10,19 @@
     "newly_published_product_pages_this_run": [],
     "fully_audited_pages_this_run": [],
     "partially_reviewed_pages_this_run": [
+      "aceite-oliva.html",
       "altavoces-bluetooth.html",
+      "cafe-1.html",
       "cafe-capsula.html",
       "camaras.html",
+      "champu.html",
+      "cremas-solares-corporales.html",
+      "detergente-1.html",
       "iluminacion.html",
       "informatica.html",
       "iphone.html",
       "moviles.html",
+      "pasta-dientes.html",
       "secadores.html",
       "smartwatches.html"
     ]
@@ -128,13 +134,62 @@
       "aliexpress_search": "https://es.aliexpress.com/w/wholesale-DJI-Osmo-Action-4-Standard-Combo.html",
       "reason": "Amazon CLI found the Standard package. The AliExpress product page is https://es.aliexpress.com/item/1005013194477701.html, shown at €267.36, shipped from Spain and 111 sold; however the selected variant is “Osmo Action 4 Creator Combo” and is described as “preactivated, unused”, not the Amazon Standard package. The seller page identifies Tienda TRIVELA (93.5% positive, 29 followers) and the item page shows 7 ratings. Reviews mention the standard variant, but exact selectable Standard price/stock plus reliable original-product provenance could not be verified in the page state. No affiliate link or image generated.",
       "amazon_page_check": "https://www.amazon.es/dp/B0C783YNW7 opened successfully; exact DJI Osmo Action 4 Pack Standard, Amazon-sold and in stock at €187.00 at check."
+    },
+    {
+      "page": "cremas-solares-corporales.html",
+      "item": "Nivea Sun Protect & Bronze SPF 30, 270 ml",
+      "amazon_target": "https://www.amazon.es/s?k=Nivea+Sun+Protect+%26+Bronze&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Nivea-Sun-Protect-Bronze-SPF-30-270ml.html",
+      "reason": "Spain/EUR search surfaced individual SPF30 270 ml at €11.29, but product page/listing title ambiguously says SPF 20-30-50 and was not verified as the SPF30 selectable variant. Other results were multi-packs/SPF50. No exact variant or genuine provenance confirmed; no publication."
+    },
+    {
+      "page": "champu.html",
+      "item": "Pantene Pro-V shampoo (search query: 670 ml)",
+      "amazon_target": "https://www.amazon.es/s?k=Pantene+Champu+670ml&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Pantene-Pro-V-champu-670ml.html",
+      "reason": "AliExpress results showed a Pantene conditioner 1000 ml and a generic Pantene Pro-V argan-oil/shampoo result without exact 670 ml formula/pack confirmed. No exact product or genuine provenance."
+    },
+    {
+      "page": "pasta-dientes.html",
+      "item": "Colgate Protección Caries, pack de 2 (Amazon search target)",
+      "amazon_target": "https://www.amazon.es/s?k=Colgate+Proteccion+Caries+Pack+2&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Colgate-Proteccion-Caries-pack-2-pasta-dientes.html",
+      "reason": "Results included Colgate Protection Caries 12 x 75 ml, not the Amazon 2-pack; other results were toothbrushes or different toothpaste. Pack mismatch; no exact match."
+    },
+    {
+      "page": "cafe-capsula.html",
+      "item": "Nespresso Vertuo Altissio (50 capsules)",
+      "amazon_target": "https://www.amazon.es/s?k=Nespresso+Vertuo+Altissio&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Nespresso-Vertuo-Altissio-50-capsulas.html",
+      "reason": "Results were reusable Vertuo capsules/accessories, not original Nespresso Altissio coffee capsules. No exact item."
+    },
+    {
+      "page": "cremas-solares-corporales.html",
+      "item": "Delial Garnier Leche SPF50+, 300 ml",
+      "amazon_target": "https://www.amazon.es/s?k=Delial+Garnier+Protector+Leche+SPF+50+300+ml&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Garnier-Delial-leche-protectora-300ml-SPF50.html",
+      "reason": "Search results showed Garnier Ambre Solaire SPF50+ 400 ml and 270 ml, not the specified Delial product/300 ml. Different brand line and sizes; excluded."
+    },
+    {
+      "page": "aceite-oliva.html",
+      "item": "Coosur AOVE 5 L (search target)",
+      "amazon_target": "https://www.amazon.es/s?k=Coosur+AOVE+5L&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-ACEITE-OLIVA-COOSUR-AOVE-5L.html",
+      "reason": "Spain/EUR search showed named Coosur 5 L lines (Selección, Cocina Mediterránea, Serie Oro) with distinct packaging, but the Amazon link is a broad query and no specific product line/SKU was resolved. Seller/source authenticity and matching individual Amazon SKU could not be verified; no SiteStripe material generated, so not published."
+    },
+    {
+      "page": "detergente-1.html",
+      "item": "Ariel Pods Original detergent (broad Amazon query)",
+      "amazon_target": "https://www.amazon.es/s?k=Ariel+Pods+detergente&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Ariel-Pods-Original-Detergente-lavadora.html",
+      "reason": "Results showed varied Ariel packs/formulations/counts (105 All-in-1, 88 Platinum, 100 capsules/other variants). The Amazon target does not fix SKU/pack, and genuine provenance/packaging was not established. No exact safe pair."
     }
   ],
   "pages": [
     {
       "page": "aceite-oliva.html",
       "amazon_link_count": 12,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "alisado-pelo.html",
@@ -164,7 +219,7 @@
     {
       "page": "cafe-1.html",
       "amazon_link_count": 8,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "cafe-capsula.html",
@@ -179,7 +234,7 @@
     {
       "page": "champu.html",
       "amazon_link_count": 9,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "chollocesta_electronica.html",
@@ -194,7 +249,7 @@
     {
       "page": "cremas-solares-corporales.html",
       "amazon_link_count": 6,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "cuidado-facial.html",
@@ -204,7 +259,7 @@
     {
       "page": "detergente-1.html",
       "amazon_link_count": 8,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "electronica.html",
@@ -284,7 +339,7 @@
     {
       "page": "pasta-dientes.html",
       "amazon_link_count": 4,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "perros.html",
@@ -398,10 +453,9 @@
     "valoraciones.html"
   ],
   "remaining_work": [
-    "Complete exact Amazon SKU/variant and AliExpress Spain product verification for the eight partially reviewed priority pages (the broad Amazon search links need exact product resolution before matching). AliExpress account was signed out in the current browser session; authenticate before using SiteStripe to generate affiliate URLs and official promotional images.",
-    "Complete the rest of smartwatches.html (legacy models not covered by the pilot), after verifying every Amazon destination, product and exact variant.",
-    "Check current Spain availability/shipping, generate affiliate URLs and images only using signed-in AliExpress SiteStripe, and use “Consultar precio” unless current price use is explicitly permitted by the terms.",
-    "Do not modify index.html, existing Amazon links, canonical tags, counters, styling or automation."
+    "Continue checking remaining not-yet-reviewed inventory pages, starting with other exact product ASIN targets; search-result destinations alone are not enough to establish exact match.",
+    "For all shortlisted products, verify Spain market, current stock, actual formula/model and size/pack on a dedicated AliExpress item page, establish genuine provenance, and generate affiliate link and official product-identical promotional image using signed-in SiteStripe.",
+    "Keep broad-search, size/formula mismatch, accessories, substitutes, and uncertain branded listings excluded. Do not change index.html, existing Amazon links, counters, canonical tags, or unrelated content."
   ],
   "batch_2026_12_01": {
     "scope": "Bounded first pass on the eight priority pages; reviewed page/card structure and Amazon targets, then tested four exact named-product searches on AliExpress. These pages remain partial, not fully audited.",
@@ -440,5 +494,19 @@
     "date": "2026-12-01",
     "result": "No new verified exact Amazon–AliExpress match. Browser-checked Spain search attempts covered Samsung Galaxy Watch7, Huawei Watch GT4, Amazfit Balance, Insta360 X4 and DJI Osmo Action 4. DJI had an exact-model listing lead but the active AliExpress variant was Creator Combo/preactivated, not the Amazon Standard package; price/stock for a selectable Standard variant and original-item provenance were not independently verified. Garmin fēnix 8 was identified from Amazon but its AliExpress search remains pending. No AliExpress affiliate link or image was generated. Existing OnePlus Watch 2 remains the sole pilot and was not duplicated.",
     "next": "Continue remaining not-yet-reviewed inventory pages, including the pending Garmin fēnix 8 search, using a specific Amazon product page first; prioritize category listings where AliExpress model/variant and seller provenance can be independently checked. Do not claim full inventory coverage."
+  },
+  "batch_2026_12_01_followup": {
+    "scope": "Follow-up exact-match checks across the priority consumables/beauty/household pages; inspected the local live page cards and exact Amazon target URLs before AliExpress Spain searches. Seven identities were investigated. No exact verified pair passed both product/model/variant and provenance checks; no HTML product page was changed.",
+    "amazon_page_observations": {
+      "aceite-oliva.html": "Amazon destinations are broad search queries (e.g. Coosur AOVE 5 L), not line/SKU-specific links.",
+      "cafe-1.html": "Named Bonka/Marcilla/Nescafé/own-brand bean coffee rows lead to broad search results rather than fixed product ASINs.",
+      "champu.html": "Some direct ASINs plus broad search URLs; Pantene link is a generic 670 ml query.",
+      "cremas-solares-corporales.html": "Two rows are broad searches: Delial SPF50+ 300 ml and Nivea Protect & Bronze SPF30 270 ml.",
+      "detergente-1.html": "Brand/query-based URLs for detergent; do not specify pack/formula SKU.",
+      "pasta-dientes.html": "Pasta del Capitano and Colgate pack-of-two targets are broad searches.",
+      "cafe-capsula.html": "Capsule rows are broad search URLs, not exact ASINs."
+    },
+    "aliexpress_results": "Pantene search gave conditioner 1000 ml and a non-matching shampoo item; Colgate query showed a 12x75 ml pack, not 2-pack; Nespresso Altissio query surfaced reusable capsules/accessories; Delial query surfaced Ambre Solaire SPF50+ in 400/270 ml, not Delial 300 ml; Nivea Protect & Bronze surfaced SPF30 270 ml but ambiguous product title SPF20-30-50; Coosur query found several 5 L lines but Amazon query does not resolve exact line/SKU and seller provenance unconfirmed; Ariel Pods surfaced variant/pack-count mix, target and authenticity not pinned down.",
+    "publication": "No safe pair and no authenticated SiteStripe affiliate URL/image provenance were established. No product page change and no GitHub Pages build expected from this progress-only record."
   }
 }
