@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T20:18:00+01:00",
+  "last_updated": "2026-12-01T20:27:00+01:00",
   "repository": "chollocesta/chollocesta.github.io",
   "branch": "main",
   "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
@@ -31,7 +31,11 @@
       "hogar.html",
       "aspirador.html",
       "juegos.html",
-      "mascotas.html"
+      "mascotas.html",
+      "libreria.html",
+      "perros.html",
+      "regalos.html",
+      "salud-ejercicio.html"
     ]
   },
   "existing_pilot_not_to_duplicate": {
@@ -253,6 +257,63 @@
       "amazon_evidence": "Amazon.es CLI exact-title/ASIN result identifies the Fizz Creations PAC-Man desk lamp.",
       "aliexpress_search": "Fizz Creations PAC Man USB desk lamp",
       "reason": "AliExpress showed no exact branded PAC-Man lamp; results were unrelated stationery and generic desk lights; excluded."
+    },
+    {
+      "page": "juegos.html",
+      "item": "Mars Gaming MCP124 combo gaming, Spanish keyboard, black variant",
+      "amazon_target": "https://www.amazon.es/dp/B0D7MGG2JT?tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Mars-Gaming-MCP124.html",
+      "aliexpress_candidate": "https://es.aliexpress.com/item/1005007709693132.html",
+      "reason": "Search result title matches MCP124 and describes Spanish layout/black-or-white, but seller authenticity/official Mars Gaming store affiliation and selected variant plus Spain delivery were not verified; search tile displayed Miravia badge. Do not publish as authenticity is unclear."
+    },
+    {
+      "page": "juegos.html",
+      "item": "Nintendo Switch 2 console",
+      "amazon_target": "https://www.amazon.es/dp/B0HCPTNRZJ?tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Nintendo-Switch-2.html",
+      "reason": "Exact model search did not yield a verified official Nintendo seller/product listing; no item-level authenticity or shipping-from-Spain verification."
+    },
+    {
+      "page": "regalos.html",
+      "item": "My Arcade Micro Player Pro Pac-Man",
+      "amazon_target": "https://www.amazon.es/dp/B0C63SJG5R?tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-My-Arcade-Micro-Player-Pro-Pac-Man.html",
+      "reason": "Results showed unrelated handheld retro consoles and generic arcade hardware, not the My Arcade Pac-Man Micro Player Pro; no exact product listing."
+    },
+    {
+      "page": "informatica.html",
+      "item": "Logitech MX Master 3S",
+      "amazon_target": "Amazon search URL, not an exact product SKU",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Logitech-MX-Master-3S.html",
+      "reason": "The Amazon page link is a search query rather than a fixed SKU; no exact Amazon variant resolved in this pass, so no AliExpress comparison may be published."
+    },
+    {
+      "page": "juegos.html",
+      "item": "Sony DualSense Midnight Black controller",
+      "amazon_target": "https://www.amazon.es/dp/B094WLFGD3?tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-DualSense-Midnight-Black-B094WLFGD3.html",
+      "reason": "Search showed listings claiming Sony/DualSense, including Midnight Black, but no dedicated listing was opened and official Sony seller/authenticity, exact variant, stock and Spain delivery were not verified; exclude pending verification."
+    },
+    {
+      "page": "salud-ejercicio.html",
+      "item": "Sunny Health & Fitness mini stepper (Amazon ASIN B08GYQFT5W)",
+      "amazon_target": "https://www.amazon.es/dp/B08GYQFT5W?tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Sunny-Health-Fitness-Mini-Stepper-SF-S0978.html",
+      "reason": "Exact brand/model query showed unrelated acupressure insoles, generic toy/exercise items and a yoga mat; no Sunny mini stepper listing surfaced."
+    },
+    {
+      "page": "juegos.html",
+      "item": "PlayStation 5 Slim standard console, Amazon ASIN B0CLT54ZNZ",
+      "amazon_target": "https://www.amazon.es/dp/B0CLT54ZNZ?tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-PlayStation-5-Slim-Standard-Disc-Edition-B0CLT54ZNZ.html",
+      "reason": "Search results were PS5 sleeves, thumb grips, cooling bases/accessories and generic retro game sticks; no PS5 Slim console listing appeared. No exact product match."
+    },
+    {
+      "page": "moviles.html",
+      "item": "POCO X6 Pro 5G; no fixed Amazon ASIN in page target",
+      "amazon_target": "https://www.amazon.es/s?k=POCO+X6+Pro+5G&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Xiaomi-POCO-X6-Pro-5G.html",
+      "reason": "Page specifically names POCO X6 Pro 5G, but Amazon URL is a search query rather than a fixed ASIN/variant. AliExpress results showed POCO F8 Ultra, POCO X8/X8 Pro, POCO F7 Pro and unrelated phones, not X6 Pro; no exact match. The page's broad POCO F Series query does not name POCO F8/F9, so those models cannot be safely matched to it."
     }
   ],
   "pages": [
@@ -384,7 +445,8 @@
     {
       "page": "libreria.html",
       "amazon_link_count": 55,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed",
+      "review_note": "Amazon destinations/card models inspected in continued manual pass; exact AliExpress comparison not yet verified."
     },
     {
       "page": "limpiar-lavadora.html",
@@ -414,7 +476,8 @@
     {
       "page": "perros.html",
       "amazon_link_count": 16,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed",
+      "review_note": "Amazon destinations/card models inspected in continued manual pass; exact AliExpress comparison not yet verified."
     },
     {
       "page": "regalos-san-valentin.html",
@@ -424,12 +487,14 @@
     {
       "page": "regalos.html",
       "amazon_link_count": 49,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed",
+      "review_note": "Amazon destinations/card models inspected in continued manual pass; exact AliExpress comparison not yet verified."
     },
     {
       "page": "salud-ejercicio.html",
       "amazon_link_count": 5,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed",
+      "review_note": "Amazon destinations/card models inspected in continued manual pass; exact AliExpress comparison not yet verified."
     },
     {
       "page": "salud-espalda.html",
@@ -531,7 +596,10 @@
   "remaining_work": [
     "Continue checking remaining not-yet-reviewed inventory pages, starting with other exact product ASIN targets; search-result destinations alone are not enough to establish exact match.",
     "For all shortlisted products, verify Spain market, current stock, actual formula/model and size/pack on a dedicated AliExpress item page, establish genuine provenance, and generate affiliate link and official product-identical promotional image using signed-in SiteStripe.",
-    "Keep broad-search, size/formula mismatch, accessories, substitutes, and uncertain branded listings excluded. Do not change index.html, existing Amazon links, counters, canonical tags, or unrelated content."
+    "Keep broad-search, size/formula mismatch, accessories, substitutes, and uncertain branded listings excluded. Do not change index.html, existing Amazon links, counters, canonical tags, or unrelated content.",
+    "Continue with remaining direct-ASIN candidates on juegos.html and regalos.html; verify both merchants exact model and AliExpress seller authenticity/Spain stock/delivery before any SiteStripe action.",
+    "For salud-ejercicio.html search Mobiclinic, the 3 kg medicine ball, TechStone bands and PROIRON 183 × 66 × 10 mm mat against exact ASIN targets; no candidates validated yet.",
+    "Complete every remaining page in the 45-page/804-link inventory; the four newly partially reviewed pages and five priority pages are not fully audited."
   ],
   "batch_2026_12_01": {
     "scope": "Bounded first pass on the eight priority pages; reviewed page/card structure and Amazon targets, then tested four exact named-product searches on AliExpress. These pages remain partial, not fully audited.",
@@ -671,5 +739,88 @@
     "site_stripe_affiliate_link": "https://s.click.aliexpress.com/e/_c4reTlE9; browser redirect verified to the same AliExpress item ID 1005012324984194.",
     "site_stripe_promo_image": "https://ae-pic-a1.aliexpress-media.com/kf/E2068d9249d8b4c47916fcdfba2c1e9a23.jpeg_350x350.jpeg; 350x350 image obtained from AliExpress SiteStripe and visually matches the H50 listing.",
     "status": "published on aspirador.html; no static price, price/stock check date 2026-12-01, affiliate disclosure and links to both stores added."
+  },
+  "continued_batch_2026_12_01_2022": {
+    "scope": "Manual continuation across all five requested priority pages and four further pages (including complete Amazon-link/card-target inspection in those files). These remain partial; this was not a full 45-page audit.",
+    "reviewed_pages": [
+      {
+        "page": "electronica.html",
+        "inventory_links": 25,
+        "review": "All visible product/category Amazon links inspected; the named model links are mostly generic search/category destinations rather than exact ASIN/variant pages."
+      },
+      {
+        "page": "informatica.html",
+        "inventory_links": 26,
+        "review": "Product targets/cards checked, including Lenovo IdeaPad Slim 3, MacBook Air M1, ASUS TUF A15, HP Victus 15, MSI Thin GF63, Logitech MX Master 3S and categories; Amazon destinations are search queries, not fixed product SKUs."
+      },
+      {
+        "page": "iphone.html",
+        "inventory_links": 17,
+        "review": "All product/accessory targets checked; they are mostly queries, several names describe future/unresolved models and some pair new/refurbished alternatives; no exact AliExpress item can be compared until the Amazon result is fixed."
+      },
+      {
+        "page": "juegos.html",
+        "inventory_links": 19,
+        "review": "All named game/console/accessory targets inspected; direct ASINs include Switch 2, PS5 Slim, DualSense Midnight Black, FC 27 editions, Donkey Kong Bananza, Mars MCP124 and My Arcade Pac-Man/Galaga products. Only the MCP124, Switch 2, DualSense and Pac-Man candidates received AliExpress exact-model search in this continued batch; see exclusions."
+      },
+      {
+        "page": "libreria.html",
+        "inventory_links": 55,
+        "review": "Product cards include direct ISBN/ASIN targets and search/category links; titles/editions must be matched exactly and books are not eligible for look-alike comparisons. Amazon targets span at least 10 books and category/ranking searches. No AliExpress comparison vetted."
+      },
+      {
+        "page": "perros.html",
+        "inventory_links": 16,
+        "review": "All links are generic shopping queries for food/care accessories, without product-specific SKU or precise item/pack; no exact match can be established from these targets."
+      },
+      {
+        "page": "regalos.html",
+        "inventory_links": 49,
+        "review": "All gift card targets inspected; most are generic queries, with direct ASINs for My Arcade Pac-Man/Galaga and Fizz Creations Pac-Man lamp. Pac-Man arcade exact-model query returned no match; other direct ASINs remain unchecked on AliExpress."
+      },
+      {
+        "page": "salud-ejercicio.html",
+        "inventory_links": 5,
+        "review": "All five direct ASINs and listed product/variant text inspected (Mobiclinic adjustable dumbbell set B0CQP9F2J9; 3kg medicine ball B00BELH8TK; TechStone bands B088DZWSF6; Sunny stepper B08GYQFT5W; PROIRON NBR mat B07BKQRWHT). Sunny exact-model search surfaced unrelated results; other four remain to be searched."
+      }
+    ],
+    "exact_aliexpress_searches_this_run": [
+      {
+        "query": "Mars Gaming MCP124",
+        "outcome": "Exact model title surfaced on one listing but authenticity/official seller, selected Spanish layout/colour and Spain delivery not verified; excluded."
+      },
+      {
+        "query": "Nintendo Switch 2",
+        "outcome": "No verified official Nintendo seller / exact genuine product listing; excluded."
+      },
+      {
+        "query": "My Arcade Micro Player Pro Pac-Man",
+        "outcome": "Search results were unrelated retro handhelds and generic arcade hardware; no exact product."
+      },
+      {
+        "query": "Logitech MX Master 3S",
+        "outcome": "Amazon link is only a generic query, not a fixed SKU; no reliable exact comparison established."
+      },
+      {
+        "query": "DualSense Midnight Black B094WLFGD3",
+        "outcome": "Listings claim Sony authenticity and include color/model variants, but no product page or official seller/authenticity proof/availability verified; excluded."
+      },
+      {
+        "query": "Sunny Health Fitness Mini Stepper SF S0978",
+        "outcome": "No Sunny stepper listing surfaced; returned unrelated accessories, toys and generic fitness products."
+      },
+      {
+        "query": "PlayStation 5 Slim standard disc console B0CLT54ZNZ",
+        "outcome": "Results showed PS5 accessories and unrelated retro game sticks, not the console; no exact product listing."
+      },
+      {
+        "query": "Xiaomi POCO X6 Pro 5G",
+        "outcome": "Results showed newer POCO F8 Ultra, X8/X8 Pro, F7 Pro and other phones, not X6 Pro. The page link is a generic search query and does not name F8/F9; strict match excluded."
+      }
+    ],
+    "publication": "No new comparison published in continuation; no candidate passed exact model, dedicated product-page, authenticity/variant/shipping, SiteStripe affiliate URL and official product-image checks. No product page HTML changed.",
+    "current_product_page_additions": [],
+    "remainder": "No POCO F8/F9 exact target is named on moviles.html: it only has a generic ‘POCO F Series’ Amazon search link, and its only specifically named POCO model is X6 Pro 5G (also a search URL). PS5 Slim is a direct Amazon ASIN but AliExpress search surfaced only accessories/generic retro sticks. The complete sitewide inventory remains unfinished; all remaining and partially reviewed product links must be audited in future batches.",
+    "user_match_rule": "Systematically inventory the actual product models on every CholloCesta page. Publish only strictly identical make/model/variant on both dedicated merchant listings; never substitute another brand/model. Require verified authenticity, stock/shipping, SiteStripe affiliate URL, and real AliExpress image from the exact same item. Continue in batches; inventory is not complete."
   }
 }
