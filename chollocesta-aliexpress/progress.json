@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T20:31:00+01:00",
+  "last_updated": "2026-12-01T20:45:00+01:00",
   "repository": "chollocesta/chollocesta.github.io",
   "branch": "main",
   "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
@@ -8,7 +8,8 @@
     "product_pages_in_inventory": 45,
     "amazon_links_in_inventory": 804,
     "newly_published_product_pages_this_run": [
-      "aspirador.html"
+      "aspirador.html",
+      "salud-sueno-hogar.html"
     ],
     "fully_audited_pages_this_run": [
       "gatos.html"
@@ -45,10 +46,21 @@
       "entrenamiento-en-casa-fitness.html",
       "lavadoras-secadoras.html",
       "lavavajillas-1.html",
-      "limpiar-lavadora.html"
+      "limpiar-lavadora.html",
+      "belleza-serums.html",
+      "black-friday-anticipado.html",
+      "consumibles.html",
+      "ofertas.html",
+      "regalos-san-valentin.html",
+      "salud-piel-unas.html",
+      "salud-sueno-hogar.html",
+      "salud.html",
+      "salud-espalda.html"
     ],
     "newly_published_alternative_pages_this_run": [
-      "entrenamiento-en-casa-fitness.html"
+      "entrenamiento-en-casa-fitness.html",
+      "salud-espalda.html",
+      "salud-sueno-hogar.html"
     ]
   },
   "existing_pilot_not_to_duplicate": {
@@ -327,6 +339,13 @@
       "amazon_target": "https://www.amazon.es/s?k=POCO+X6+Pro+5G&tag=chollocesta-21",
       "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Xiaomi-POCO-X6-Pro-5G.html",
       "reason": "Page specifically names POCO X6 Pro 5G, but Amazon URL is a search query rather than a fixed ASIN/variant. AliExpress results showed POCO F8 Ultra, POCO X8/X8 Pro, POCO F7 Pro and unrelated phones, not X6 Pro; no exact match. The page's broad POCO F Series query does not name POCO F8/F9, so those models cannot be safely matched to it."
+    },
+    {
+      "page": "salud-sueno-hogar.html",
+      "item": "INNELO 3D sleep mask (Amazon ASIN B09BFFNPX7)",
+      "amazon_target": "https://www.amazon.es/dp/B09BFFNPX7?tag=chollocesta-21",
+      "aliexpress_listing": "https://es.aliexpress.com/item/1005008048300776.html",
+      "reason": "The dedicated AliExpress mask is generic/unbranded and not the INNELO model, so excluded as an exact match; only published as a separate, clearly labelled category alternative, never represented as the Amazon item."
     }
   ],
   "pages": [
@@ -348,7 +367,7 @@
     {
       "page": "belleza-serums.html",
       "amazon_link_count": 11,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "belleza.html",
@@ -358,7 +377,7 @@
     {
       "page": "black-friday-anticipado.html",
       "amazon_link_count": 25,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "cafe-1.html",
@@ -388,7 +407,7 @@
     {
       "page": "consumibles.html",
       "amazon_link_count": 16,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "cremas-solares-corporales.html",
@@ -479,7 +498,7 @@
     {
       "page": "ofertas.html",
       "amazon_link_count": 4,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "pasta-dientes.html",
@@ -495,7 +514,7 @@
     {
       "page": "regalos-san-valentin.html",
       "amazon_link_count": 150,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "regalos.html",
@@ -512,22 +531,22 @@
     {
       "page": "salud-espalda.html",
       "amazon_link_count": 7,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "salud-piel-unas.html",
       "amazon_link_count": 6,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "salud-sueno-hogar.html",
       "amazon_link_count": 6,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "salud.html",
       "amazon_link_count": 24,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "secadores.html",
@@ -612,7 +631,9 @@
     "Keep broad-search, size/formula mismatch, accessories, substitutes, and uncertain branded listings excluded. Do not change index.html, existing Amazon links, counters, canonical tags, or unrelated content.",
     "Continue with remaining direct-ASIN candidates on juegos.html and regalos.html; verify both merchants exact model and AliExpress seller authenticity/Spain stock/delivery before any SiteStripe action.",
     "For salud-ejercicio.html search Mobiclinic, the 3 kg medicine ball, TechStone bands and PROIRON 183 × 66 × 10 mm mat against exact ASIN targets; no candidates validated yet.",
-    "Complete every remaining page in the 45-page/804-link inventory; the four newly partially reviewed pages and five priority pages are not fully audited."
+    "Complete every remaining page in the 45-page/804-link inventory; the four newly partially reviewed pages and five priority pages are not fully audited.",
+    "Verify successful Pages build and the live salud-sueno-hogar.html alternative label, affiliate link, SiteStripe image, affiliate disclosure and preservation of the Amazon card/canonical/counter.",
+    "Continue item-by-item AliExpress comparisons for products on the eight partially reviewed pages recorded in audit_batch_2026_12_01_2045; do not mark any of these pages complete from structure inspection alone."
   ],
   "batch_2026_12_01": {
     "scope": "Bounded first pass on the eight priority pages; reviewed page/card structure and Amazon targets, then tested four exact named-product searches on AliExpress. These pages remain partial, not fully audited.",
@@ -894,5 +915,110 @@
       "status": "GitHub Pages build completed successfully; live HTML verified to contain the explicit alternative label, SiteStripe short link and SiteStripe promotional image URL.",
       "live_url": "https://chollocesta.github.io/entrenamiento-en-casa-fitness.html"
     }
+  },
+  "backfilled_confirmed_publication_2026_12_01": {
+    "page": "salud-espalda.html",
+    "status": "Manually published and live before this continuation; recorded here because the previous progress file did not include the latest update.",
+    "product": "Generic unbranded lumbar cushion; category-level alternative only, not a FORTEM cushion and not represented as the Amazon product.",
+    "amazon_context": "A lumbar cushion appears among the Amazon products on the page; no claim that the AliExpress item is the same brand/model.",
+    "aliexpress_listing": "AliExpress item was checked against Spain destination at publication; no fixed price is stored.",
+    "site_stripe_affiliate_link": "https://s.click.aliexpress.com/e/_c34bewUH",
+    "site_stripe_image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfa07917b1b71464da170bec4d789b463n.jpeg_140x140.jpeg",
+    "image_provenance": "AliExpress SiteStripe promotional image, 140x140; exact listing image.",
+    "disclosure_and_label": "Clearly labelled as a generic category alternative, not FORTEM; affiliate notice present.",
+    "status_verification": "Live build and page content previously verified; the task instruction supplied the exact link/image and confirmed status."
+  },
+  "audit_batch_2026_12_01_2045": {
+    "scope": "Inspected eight previously unreviewed pages; checked their Amazon-link destinations/card structure. Per-page audit remains partial, not complete. Confirmed the Amazon SKU for selected items on the sleep-and-home health page and published one generic, clearly labelled category alternative. No other item was changed.",
+    "pages_reviewed": [
+      {
+        "page": "belleza-serums.html",
+        "inventory_amazon_occurrences": 11,
+        "observation": "Ten product ASIN targets plus Amazon affiliate/disclosure link; model/product checks and AliExpress comparison remain outstanding."
+      },
+      {
+        "page": "black-friday-anticipado.html",
+        "inventory_amazon_occurrences": 25,
+        "observation": "Mix of broad Amazon search URLs and direct ASIN targets; date-stamped campaign page, content not fully reviewed and no AliExpress comparison made in this batch."
+      },
+      {
+        "page": "consumibles.html",
+        "inventory_amazon_occurrences": 16,
+        "observation": "Product cards route to Amazon search URLs (rechargeable batteries, cables, HDMI, charger, power strip), not fixed ASIN variants; exact cross-market comparison unavailable until exact Amazon result selected."
+      },
+      {
+        "page": "ofertas.html",
+        "inventory_amazon_occurrences": 4,
+        "observation": "Three fixed Amazon ASIN product links plus Amazon Goldbox; page copy says selected 3 November 2026, so offers need fresh verification; no AliExpress comparison made."
+      },
+      {
+        "page": "regalos-san-valentin.html",
+        "inventory_amazon_occurrences": 150,
+        "observation": "Many broad Amazon search/category URLs grouped by gift audience and occasion; not individual product SKUs. No AliExpress item matches were tested."
+      },
+      {
+        "page": "salud-piel-unas.html",
+        "inventory_amazon_occurrences": 6,
+        "observation": "Six direct Amazon ASIN product cards (sun-care variants, body cream, Lipikar, nail tools); item-by-item AliExpress checks remain outstanding."
+      },
+      {
+        "page": "salud-sueno-hogar.html",
+        "inventory_amazon_occurrences": 6,
+        "observation": "Six direct Amazon ASIN product cards. Amazon exact-title checks confirmed INNELO 3D sleep mask B09BFFNPX7, Loop Quiet 2 B0D3V6TR98, Philips HU2510/10 humidifier B09ZBJ4HWL, Lewis-Plast 160-piece first-aid kit B08K5QGB2G and Beurer FT09 B0009G5BRW; other products/marketplaces still need item-by-item review."
+      },
+      {
+        "page": "salud.html",
+        "inventory_amazon_occurrences": 24,
+        "observation": "Health hub links to multiple product cards/subpages; only the separately confirmed new lumbar category alternative was backfilled in this audit log. Remaining Amazon candidates still need item-by-item review."
+      }
+    ],
+    "item_checks": [
+      {
+        "page": "salud-sueno-hogar.html",
+        "item": "INNELO 3D sleep mask, Amazon ASIN B09BFFNPX7",
+        "amazon_evidence": "Amazon.es product page title identifies INNELO 3D sleep mask, 2024, contoured/opaque, grey.",
+        "aliexpress_result": "Generic contoured 3D sleep-mask listing, item 1005008048300776, seller YLY Boutique Store; not INNELO and not a same-brand/model match.",
+        "aliexpress_listing": "https://es.aliexpress.com/item/1005008048300776.html",
+        "spain_delivery": "Spain destination page showed VAT included, estimated delivery 9–14 December 2026; free shipping threshold shown only at €10 or above. Availability/shipping can change and should be rechecked before order.",
+        "site_stripe_affiliate_link": "https://s.click.aliexpress.com/e/_c3keyhlF",
+        "redirect_verification": "Opened the SiteStripe link; redirect resolved to item 1005008048300776 with affiliate tracking parameters.",
+        "site_stripe_image": "https://ae-pic-a1.aliexpress-media.com/kf/S16aaa30ff4a34797b854df85dca9052fg.jpg_140x140.jpg",
+        "image_provenance": "Generated in AliExpress SiteStripe from the dedicated item page (140x140); opened image URL and visually confirmed it shows the same black 3D mask.",
+        "publication": "Added as a clearly labelled category alternative, explicitly not INNELO, with affiliate disclosure and no fixed price. Live publication/build verification pending at this log update."
+      },
+      {
+        "page": "salud-sueno-hogar.html",
+        "item": "Loop Quiet 2, Amazon ASIN B0D3V6TR98",
+        "amazon_evidence": "Amazon.es exact search result title Loop Quiet 2 reusable sleep earplugs; no AliExpress comparison conducted."
+      },
+      {
+        "page": "salud-sueno-hogar.html",
+        "item": "Philips HU2510/10 humidifier, Amazon ASIN B09ZBJ4HWL",
+        "amazon_evidence": "Amazon.es exact search result title Philips 2000 NanoCloud HU2510, 31 m², 190 ml/h; no AliExpress comparison conducted."
+      },
+      {
+        "page": "salud-sueno-hogar.html",
+        "item": "Lewis-Plast first-aid kit, 160 pieces, Amazon ASIN B08K5QGB2G",
+        "amazon_evidence": "Amazon.es exact search result title identifies Lewis-Plast 160-piece first-aid kit; no AliExpress comparison conducted."
+      },
+      {
+        "page": "salud-sueno-hogar.html",
+        "item": "Beurer FT09 thermometer, Amazon ASIN B0009G5BRW",
+        "amazon_evidence": "Amazon.es exact search result confirms Beurer FT09 digital body thermometer; no AliExpress comparison conducted."
+      }
+    ],
+    "publication_this_batch": {
+      "page": "salud-sueno-hogar.html",
+      "item": "Generic unbranded 3D sleep mask; category alternative only, not an exact INNELO match.",
+      "affiliate_link": "https://s.click.aliexpress.com/e/_c3keyhlF",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/S16aaa30ff4a34797b854df85dca9052fg.jpg_140x140.jpg",
+      "status": "GitHub content committed as efb52ae0e83a1a260d7f32130dda8f614e1c6b5b; Pages build was still in_progress at last check; recheck completion and live page before asserting success."
+    },
+    "not_published_or_still_pending": [
+      "No exact AliExpress listing was identified for the INNELO brand/model; the generic mask is a labelled category alternative, not a claim of equivalence.",
+      "Other items on all eight pages still need item-by-item AliExpress availability, authenticity/variant, Spain-shipping, SiteStripe-link and image checks.",
+      "No prices were added to HTML."
+    ],
+    "next": "Verify the Pages build and live salud-sueno-hogar.html label/link/image. Continue with the remaining inventory; do not mark partially inspected pages complete or infer exact matches from generic Amazon search links."
   }
 }
