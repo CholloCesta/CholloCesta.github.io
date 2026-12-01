@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T20:57:00+01:00",
+  "last_updated": "2026-12-01T21:01:00+01:00",
   "repository": "chollocesta/chollocesta.github.io",
   "branch": "main",
   "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
@@ -670,7 +670,7 @@
   },
   "last_attempt_summary": {
     "date": "2026-12-01",
-    "result": "Inspected eight previously unreviewed pages at card/link level; exact-title Amazon checks confirmed several sleep-and-home items. Published one LUNCAY 3D sleep-mask category alternative, explicitly not INNELO. SiteStripe URL redirected to the exact listing, whose 226 availability, Spain ETA 9–14 Dec, VAT/import-charge note and seller details were inspected; the official SiteStripe image was visually checked. GitHub Pages run 46730309839 completed successfully and the live page confirms the label, brand, affiliate link and image while preserving the Amazon card, canonical, counter and legal links. The already-live generic lumbar cushion alternative on salud-espalda.html was also recorded. No other page content changed.",
+    "result": "Inspected eight previously unreviewed pages at card/link level; exact-title Amazon checks confirmed several sleep-and-home items. Published a clearly labelled LUNCAY 3D sleep-mask category alternative, explicitly not INNELO. SiteStripe URL redirected to the exact listing and its image was visually verified. Spain page showed 226 availability, 9–14 Dec ETA, free-shipping threshold €10 and an import-charge notice; CholloCesta now displays a dated warning to recheck these variable terms, without a static price. Latest product-page commit 615b9a24de1b5ff863e3771768346832d9e8508c awaits final Pages build/live check. The separately user-confirmed lumbar category alternative on salud-espalda.html remains recorded.",
     "remaining": "The inventory remains incomplete: only gatos.html is fully reviewed; many pages remain partial or not reviewed. Continue exact item-by-item comparisons and verify available ES stock/shipping and SiteStripe materials for every new listing."
   },
   "batch_2026_12_01_followup": {
@@ -1012,12 +1012,13 @@
       "item": "3D contoured sleep mask identified as LUNCAY on the AliExpress listing; category alternative only, not an exact INNELO match.",
       "affiliate_link": "https://s.click.aliexpress.com/e/_c3keyhlF",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S16aaa30ff4a34797b854df85dca9052fg.jpg_140x140.jpg",
-      "status": "Published, latest Pages build succeeded, and live page rechecked.",
-      "pages_build_run_id": 46730309839,
-      "pages_build_url": "https://github.com/CholloCesta/CholloCesta.github.io/actions/runs/46730309839",
+      "status": "Published; prior Pages build succeeded, and an additional dated Spain availability/shipping note has just been committed. Verify the latest Pages build and live text.",
+      "pages_build_run_id": null,
+      "pages_build_url": null,
       "live_page": "https://chollocesta.github.io/salud-sueno-hogar.html",
-      "live_verification": "Live HTML identifies LUNCAY from the listing, labels it a category alternative and not INNELO, includes the SiteStripe short link and SiteStripe image. Original Amazon INNELO card, canonical, unique page counter and privacy/legal/affiliate links remain intact.",
-      "page_commit": "e911c142b5e4bb712facb01f5bab881424d59a05 (later included in the latest successful deployment)"
+      "live_verification": "Prior live version verified LUNCAY brand, label, SiteStripe link/image, original Amazon card, canonical, counter and legal links. This latest commit adds dated ES stock/delivery evidence; final build/live confirmation pending.",
+      "page_commit": "615b9a24de1b5ff863e3771768346832d9e8508c",
+      "spain_delivery": "Spain-localized dedicated listing showed 226 units available and estimated delivery 9–14 Dec 2026. The page displayed free shipping only from €10, and cautioned that VAT/import charges may be recalculated at checkout. A dated note on the CholloCesta page explicitly warns stock, delivery, tax and costs can change; no fixed product price is displayed."
     },
     "not_published_or_still_pending": [
       "No exact AliExpress listing was identified for the INNELO brand/model; the generic mask is a labelled category alternative, not a claim of equivalence.",
