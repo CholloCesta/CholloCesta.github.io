@@ -1,0 +1,64 @@
+<!-- AliExpress deal card: pega el bloque donde quieras mostrar la oferta. -->
+<style>
+.ae-offer{--ae-ink:#1f2937;--ae-muted:#667085;--ae-accent:#e43225;--ae-line:#e5e7eb;display:none;max-width:920px;margin:24px auto;padding:18px;border:1px solid var(--ae-line);border-radius:16px;background:#fff;box-shadow:0 8px 28px rgba(31,41,55,.08);color:var(--ae-ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.ae-offer.is-visible{display:grid;grid-template-columns:minmax(180px, .85fr) minmax(260px,1.4fr);gap:22px;align-items:center}
+.ae-offer__image{width:100%;height:260px;object-fit:contain;background:#fafafa;border-radius:12px}
+.ae-offer__badge{display:inline-block;margin:0 0 10px;padding:5px 10px;border-radius:999px;background:#fff0ed;color:#b42318;font-size:.82rem;font-weight:800}
+.ae-offer__title{margin:0 0 12px;font-size:clamp(1.2rem,3vw,1.65rem);line-height:1.25}
+.ae-offer__prices{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:10px 0}
+.ae-offer__old{color:var(--ae-muted);font-size:1rem}
+.ae-offer__new{color:var(--ae-accent);font-size:1.7rem;font-weight:850}
+.ae-offer__discount{padding:4px 8px;border-radius:7px;background:#ffebe8;color:#b42318;font-size:.9rem;font-weight:800}
+.ae-offer__coupon{margin:12px 0;padding:10px 12px;border:1px dashed #f0a39b;border-radius:9px;background:#fff8f7}
+.ae-offer__button{display:inline-block;margin-top:8px;padding:12px 18px;border-radius:10px;background:var(--ae-accent);color:#fff;text-decoration:none;font-weight:800}
+.ae-offer__button:hover{background:#bd271d}
+.ae-offer__disclosure,.ae-offer__note{margin:10px 0 0;color:var(--ae-muted);font-size:.82rem}
+@media(max-width:640px){.ae-offer.is-visible{grid-template-columns:1fr;padding:14px;gap:14px}.ae-offer__image{height:220px}}
+</style>
+
+<section class="ae-offer" id="aliexpress-offer" aria-label="Oferta de AliExpress">
+  <img class="ae-offer__image" data-ae-image alt="" loading="lazy">
+  <div>
+    <span class="ae-offer__badge">Oferta AliExpress</span>
+    <h2 class="ae-offer__title" data-ae-title></h2>
+    <div class="ae-offer__prices">
+      <s class="ae-offer__old" data-ae-original></s>
+      <strong class="ae-offer__new" data-ae-sale></strong>
+      <span class="ae-offer__discount" data-ae-discount></span>
+    </div>
+    <p class="ae-offer__coupon" data-ae-coupon hidden></p>
+    <a class="ae-offer__button" data-ae-link href="#" target="_blank" rel="nofollow sponsored noopener noreferrer">Ver oferta en AliExpress →</a>
+    <p class="ae-offer__note">Precio y disponibilidad pueden cambiar. Comprueba la variante, el envío y el total final en AliExpress.</p>
+    <p class="ae-offer__disclosure">Enlace de afiliado: CholloCesta puede recibir una comisión si compras, sin coste adicional para ti.</p>
+  </div>
+</section>
+
+<script>
+(async()=>{
+  const card=document.getElementById('aliexpress-offer');
+  if(!card)return;
+  try{
+    const response=await fetch('/data/aliexpress/latest.json',{cache:'no-store'});
+    if(!response.ok)throw new Error('Oferta no disponible');
+    const item=await response.json();
+    if(!item||item.active!==true)return;
+    if(item.currency!=='EUR'||!item.title||!item.image_url||!item.affiliate_url)throw new Error('Datos incompletos');
+    const age=Date.now()-Date.parse(item.checked_at_utc);
+    if(!Number.isFinite(age)||age<0||age>24*60*60*1000)return;
+    const imageUrl=new URL(item.image_url), offerUrl=new URL(item.affiliate_url);
+    if(imageUrl.protocol!=='https:'||!(imageUrl.hostname.endsWith('.alicdn.com')||imageUrl.hostname.endsWith('.aliexpress-media.com')))return;
+    if(offerUrl.protocol!=='https:'||offerUrl.hostname!=='s.click.aliexpress.com')return;
+    const money=new Intl.NumberFormat('es-ES',{style:'currency',currency:'EUR'});
+    card.querySelector('[data-ae-image]').src=item.image_url;
+    card.querySelector('[data-ae-image]').alt=item.title;
+    card.querySelector('[data-ae-title]').textContent=item.title;
+    card.querySelector('[data-ae-original]').textContent=money.format(Number(item.original_price));
+    card.querySelector('[data-ae-sale]').textContent=money.format(Number(item.sale_price));
+    card.querySelector('[data-ae-discount]').textContent='−'+Number(item.discount_percent)+'%';
+    const coupon=card.querySelector('[data-ae-coupon]');
+    if(item.coupon_code){coupon.hidden=false;coupon.textContent='Código promocional: '+item.coupon_code;}
+    const link=card.querySelector('[data-ae-link]');link.href=item.affiliate_url;
+    card.classList.add('is-visible');
+  }catch(error){console.info('No se muestra la tarjeta AliExpress:',error.message);}
+})();
+</script>
