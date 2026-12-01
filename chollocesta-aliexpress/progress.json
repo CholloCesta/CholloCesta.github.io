@@ -1122,5 +1122,51 @@
       }
     ],
     "site_stripe_and_publication": "AliExpress product searches were available through public web fetch, but the browser could not connect to AliExpress (ERR_CONNECTION_CLOSED / ERR_FAILED). Consequently no authenticated SiteStripe affiliate link or official product-image URL, nor variant-level Spain shipping/stock, could be obtained for a new candidate. No product HTML changed; do not claim a Pages build for this progress-only batch."
+  },
+  "manual_batch_2026_12_01_2058": {
+    "scope": "Follow-up review of serums-faciales.html: inspected all four Amazon product cards/ASIN links and tried focused AliExpress searches for the named serum models. This is not a full page audit; no product HTML was changed.",
+    "amazon_items": [
+      {
+        "item": "L’Oréal Paris Revitalift Filler Hyaluronic Acid + PDRN serum",
+        "asin": "B08B21PRLM",
+        "amazon_url": "https://www.amazon.es/dp/B08B21PRLM?tag=chollocesta-21"
+      },
+      {
+        "item": "Revolution Pro Miracle 10% Niacinamide + 1% Zinc serum",
+        "asin": "B0C544W2WC",
+        "amazon_url": "https://www.amazon.es/dp/B0C544W2WC?tag=chollocesta-21"
+      },
+      {
+        "item": "L’Oréal Paris Revitalift Laser Night Serum, pure retinol 0.2%",
+        "asin": "B08SS5TRP4",
+        "amazon_url": "https://www.amazon.es/dp/B08SS5TRP4?tag=chollocesta-21"
+      },
+      {
+        "item": "L’Oréal Paris Revitalift Clinical 12% Vitamin C serum",
+        "asin": "B0BSH3Z6PQ",
+        "amazon_url": "https://www.amazon.es/dp/B0BSH3Z6PQ?tag=chollocesta-21"
+      }
+    ],
+    "aliexpress_checks": [
+      {
+        "query": "L’Oréal Revitalift Laser pure retinol 0.2 serum 30ml",
+        "outcome": "No exact dedicated product listing was verified. Search discovery produced no usable candidate."
+      },
+      {
+        "query": "L’Oréal Revitalift Filler PDRN serum 30ml",
+        "outcome": "The Spanish localized marketplace search loaded but surfaced unrelated dental products rather than the serum; no dedicated matching item."
+      },
+      {
+        "query": "Revolution Pro 10% Niacinamide 1% Zinc serum",
+        "outcome": "General web search did not identify a dedicated AliExpress product page for the exact brand/formula."
+      },
+      {
+        "query": "L’Oréal Paris Revitalift Clinical 12% Vitamin C serum",
+        "outcome": "No exact dedicated AliExpress product page was verified in this pass."
+      }
+    ],
+    "publication": "No product was added: no exact, usable dedicated AliExpress listing passed verification, and no SiteStripe link/image were generated. Existing Amazon cards, page canonical, and content remain unchanged.",
+    "audit_status": "serums-faciales.html remains partially reviewed; the entire site audit remains incomplete. Current inventory reported immediately before this batch: 45 pages, 804 Amazon-link occurrences, 44 partially reviewed, 1 fully reviewed, 0 untouched.",
+    "next": "Continue item-by-item on another partially reviewed page. Use exact Amazon product targets; exclude generic search pages and unrelated AliExpress results. Publish only exact matches or clearly-labelled category alternatives with a verified dedicated Spain listing, appropriate SiteStripe link/image, stock and shipping."
   }
 }
