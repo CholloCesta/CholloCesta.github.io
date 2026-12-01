@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T20:48:00+01:00",
+  "last_updated": "2026-12-01T20:52:00+01:00",
   "repository": "chollocesta/chollocesta.github.io",
   "branch": "main",
   "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
@@ -345,7 +345,7 @@
       "item": "INNELO 3D sleep mask (Amazon ASIN B09BFFNPX7)",
       "amazon_target": "https://www.amazon.es/dp/B09BFFNPX7?tag=chollocesta-21",
       "aliexpress_listing": "https://es.aliexpress.com/item/1005008048300776.html",
-      "reason": "The dedicated AliExpress mask is generic/unbranded and not the INNELO model, so excluded as an exact match; only published as a separate, clearly labelled category alternative, never represented as the Amazon item."
+      "reason": "The dedicated AliExpress item is identified as LUNCAY, not INNELO, so it is excluded as an exact match; only published as a separate, clearly labelled category alternative, never represented as the Amazon item."
     }
   ],
   "pages": [
@@ -670,7 +670,7 @@
   },
   "last_attempt_summary": {
     "date": "2026-12-01",
-    "result": "Audited eight previously unreviewed pages at the link/card level, confirmed several Amazon titles for salud-sueno-hogar.html, and published a generic 3D sleep-mask category alternative that is explicitly not the Amazon INNELO model. The SiteStripe affiliate redirect resolved to the exact listing and the SiteStripe image was visually verified. GitHub Pages build succeeded; live page confirms label/link/image and preserves the existing Amazon product card, canonical, counter and legal links. Also recorded the separately user-confirmed, already-live generic lumbar cushion alternative on salud-espalda.html. No other content changed.",
+    "result": "Audited eight previously unreviewed pages at the link/card level, confirmed several Amazon titles for salud-sueno-hogar.html, and published a clearly labelled LUNCAY 3D sleep-mask category alternative that is not the Amazon INNELO model. SiteStripe redirect resolved to the exact listing and its promotional image was visually verified. The LUNCAY brand identification was checked against listing specifications and corrected in page copy; latest build/live verification pending. Also recorded the separately user-confirmed generic lumbar cushion alternative on salud-espalda.html.",
     "remaining": "The inventory remains incomplete: only gatos.html is fully reviewed; many pages remain partial or not reviewed. Continue exact item-by-item comparisons and verify available ES stock/shipping and SiteStripe materials for every new listing."
   },
   "batch_2026_12_01_followup": {
@@ -977,9 +977,9 @@
         "page": "salud-sueno-hogar.html",
         "item": "INNELO 3D sleep mask, Amazon ASIN B09BFFNPX7",
         "amazon_evidence": "Amazon.es product page title identifies INNELO 3D sleep mask, 2024, contoured/opaque, grey.",
-        "aliexpress_result": "Generic contoured 3D sleep-mask listing, item 1005008048300776, seller YLY Boutique Store; not INNELO and not a same-brand/model match.",
+        "aliexpress_result": "AliExpress dedicated item 1005008048300776 is sold by YLY Boutique Store; its specification identifies the brand as LUNCAY, not INNELO. This is not a same-brand/model match.",
         "aliexpress_listing": "https://es.aliexpress.com/item/1005008048300776.html",
-        "spain_delivery": "Spain destination page showed VAT included, estimated delivery 9–14 December 2026; free shipping threshold shown only at €10 or above. Availability/shipping can change and should be rechecked before order.",
+        "spain_delivery": "The Spain-localized page showed 226 available units, VAT included in the displayed item price with possible import charges at checkout, shipping estimate 9–14 Dec 2026, and free shipping only at/above €10; stock and dates can change and should be rechecked.",
         "site_stripe_affiliate_link": "https://s.click.aliexpress.com/e/_c3keyhlF",
         "redirect_verification": "Opened the SiteStripe link; redirect resolved to item 1005008048300776 with affiliate tracking parameters.",
         "site_stripe_image": "https://ae-pic-a1.aliexpress-media.com/kf/S16aaa30ff4a34797b854df85dca9052fg.jpg_140x140.jpg",
@@ -1009,10 +1009,10 @@
     ],
     "publication_this_batch": {
       "page": "salud-sueno-hogar.html",
-      "item": "Generic unbranded 3D sleep mask; category alternative only, not an exact INNELO match.",
+      "item": "3D contoured sleep mask identified as LUNCAY on the AliExpress listing; category alternative only, not an exact INNELO match.",
       "affiliate_link": "https://s.click.aliexpress.com/e/_c3keyhlF",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S16aaa30ff4a34797b854df85dca9052fg.jpg_140x140.jpg",
-      "status": "Published, Pages build succeeded, and live page verified.",
+      "status": "Brand wording on the page corrected from “generic” to the listing-identified LUNCAY brand. A fresh Pages build for this clarification is pending; earlier build of the same page passed, but recheck the latest run and live text.",
       "pages_build_run_id": 46729728368,
       "pages_build_url": "https://github.com/CholloCesta/CholloCesta.github.io/actions/runs/46729728368",
       "live_page": "https://chollocesta.github.io/salud-sueno-hogar.html",
