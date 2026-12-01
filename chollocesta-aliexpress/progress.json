@@ -85,6 +85,13 @@
       "amazon_target": "https://www.amazon.es/s?k=Anker+Soundcore+3+altavoz&tag=chollocesta-21",
       "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Anker-Soundcore-3-altavoz.html",
       "reason": "Amazon destination is a broad search query, not a product page/ASIN. AliExpress result page first items were OnePlus/CMF/realme earbuds and unrelated speakers/accessories; no Soundcore 3 product was surfaced. No lookalike accepted."
+    },
+    {
+      "page": "moviles.html",
+      "item": "Xiaomi Redmi Note 13 Pro",
+      "amazon_target": "https://www.amazon.es/s?k=Xiaomi+Redmi+Note+13+Pro&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Xiaomi-Redmi-Note-13-Pro.html",
+      "reason": "Amazon destination is a search-results URL, not a product SKU/variant. AliExpress Spain search results contained unrelated newer Redmi/POCO/HONOR/Google models; no Redmi Note 13 Pro product page was shown, despite an official Xiaomi store banner, so no exact item match."
     }
   ],
   "pages": [
@@ -361,7 +368,7 @@
     "Do not modify index.html, existing Amazon links, canonical tags, counters, styling or automation."
   ],
   "batch_2026_12_01": {
-    "scope": "Bounded first pass on the eight priority pages; reviewed page/card structure and Amazon targets, then tested three exact named-product searches on AliExpress. These pages remain partial, not fully audited.",
+    "scope": "Bounded first pass on the eight priority pages; reviewed page/card structure and Amazon targets, then tested four exact named-product searches on AliExpress. These pages remain partial, not fully audited.",
     "amazon_target_observations": {
       "altavoces-bluetooth.html": "Named card entries use Amazon search URLs (including LG XBOOM Go PL2, Anker Soundcore 3, Tribit StormBox Micro 2, Sony ULT FIELD 1, JBL Flip 6, Soundcore Motion Boom, Marshall Emberton II, JBL Charge 5, UE Megaboom 3, JBL Boombox 3, Sonos Move 2); links do not identify a single exact Amazon SKU/variant.",
       "camaras.html": "50 Amazon search links; named camera models, but destinations are search pages rather than product ASINs.",
@@ -384,6 +391,10 @@
       {
         "query": "Anker Soundcore 3 altavoz",
         "result": "Search results showed unrelated earbuds (OnePlus/CMF/realme), speakers and accessories; no Soundcore 3 exact listing surfaced in initial results; excluded."
+      },
+      {
+        "query": "Xiaomi Redmi Note 13 Pro",
+        "result": "Spain-localized search results loaded; surfaced HONOR 600 Lite, POCO F8 Ultra/X8 Pro, Pixel 10 Pro, newer Redmi 17 and other phones, but no Redmi Note 13 Pro result; official Xiaomi banner linked to a different phone. Excluded."
       }
     ],
     "affiliate_materials": "The AliExpress session is authenticated (account menu showed “Bienvenido de nuevo,bilbaino”; Spain market selected/visible). The three tested search-result pages did not yield an exact, verifiable target product page to open, so no product-page SiteStripe controls, “Obtener enlace como” tracking URL or official promotional image URL were available to generate. No HTML page was changed.",
