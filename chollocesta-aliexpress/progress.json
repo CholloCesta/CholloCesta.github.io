@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T20:45:00+01:00",
+  "last_updated": "2026-12-01T20:48:00+01:00",
   "repository": "chollocesta/chollocesta.github.io",
   "branch": "main",
   "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
@@ -670,8 +670,8 @@
   },
   "last_attempt_summary": {
     "date": "2026-12-01",
-    "result": "No new verified exact Amazon–AliExpress match. Browser-checked Spain search attempts covered Samsung Galaxy Watch7, Huawei Watch GT4, Amazfit Balance, Insta360 X4 and DJI Osmo Action 4. DJI had an exact-model listing lead but the active AliExpress variant was Creator Combo/preactivated, not the Amazon Standard package; price/stock for a selectable Standard variant and original-item provenance were not independently verified. Garmin fēnix 8 was identified from Amazon but its AliExpress search remains pending. No AliExpress affiliate link or image was generated. Existing OnePlus Watch 2 remains the sole pilot and was not duplicated.",
-    "next": "Continue remaining not-yet-reviewed inventory pages, including the pending Garmin fēnix 8 search, using a specific Amazon product page first; prioritize category listings where AliExpress model/variant and seller provenance can be independently checked. Do not claim full inventory coverage."
+    "result": "Audited eight previously unreviewed pages at the link/card level, confirmed several Amazon titles for salud-sueno-hogar.html, and published a generic 3D sleep-mask category alternative that is explicitly not the Amazon INNELO model. The SiteStripe affiliate redirect resolved to the exact listing and the SiteStripe image was visually verified. GitHub Pages build succeeded; live page confirms label/link/image and preserves the existing Amazon product card, canonical, counter and legal links. Also recorded the separately user-confirmed, already-live generic lumbar cushion alternative on salud-espalda.html. No other content changed.",
+    "remaining": "The inventory remains incomplete: only gatos.html is fully reviewed; many pages remain partial or not reviewed. Continue exact item-by-item comparisons and verify available ES stock/shipping and SiteStripe materials for every new listing."
   },
   "batch_2026_12_01_followup": {
     "scope": "Focused second pass on electronica.html, hogar.html, aspirador.html, camaras.html, iphone.html, juegos.html and mascotas.html. Inspected live cards/targets first; tested ten named candidates across Amazon.es and AliExpress Spain. One passed exact-model, dedicated-page and SiteStripe checks; nine were excluded.",
@@ -926,7 +926,7 @@
     "site_stripe_image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfa07917b1b71464da170bec4d789b463n.jpeg_140x140.jpeg",
     "image_provenance": "AliExpress SiteStripe promotional image, 140x140; exact listing image.",
     "disclosure_and_label": "Clearly labelled as a generic category alternative, not FORTEM; affiliate notice present.",
-    "status_verification": "Live build and page content previously verified; the task instruction supplied the exact link/image and confirmed status."
+    "status_verification": "Live page rechecked at https://chollocesta.github.io/salud-espalda.html after the explicit user confirmation; both SiteStripe link https://s.click.aliexpress.com/e/_c34bewUH and exact image URL https://ae-pic-a1.aliexpress-media.com/kf/Sfa07917b1b71464da170bec4d789b463n.jpeg_140x140.jpeg are present with a clear generic category-alternative label."
   },
   "audit_batch_2026_12_01_2045": {
     "scope": "Inspected eight previously unreviewed pages; checked their Amazon-link destinations/card structure. Per-page audit remains partial, not complete. Confirmed the Amazon SKU for selected items on the sleep-and-home health page and published one generic, clearly labelled category alternative. No other item was changed.",
@@ -1012,13 +1012,17 @@
       "item": "Generic unbranded 3D sleep mask; category alternative only, not an exact INNELO match.",
       "affiliate_link": "https://s.click.aliexpress.com/e/_c3keyhlF",
       "image": "https://ae-pic-a1.aliexpress-media.com/kf/S16aaa30ff4a34797b854df85dca9052fg.jpg_140x140.jpg",
-      "status": "GitHub content committed as efb52ae0e83a1a260d7f32130dda8f614e1c6b5b; Pages build was still in_progress at last check; recheck completion and live page before asserting success."
+      "status": "Published, Pages build succeeded, and live page verified.",
+      "pages_build_run_id": 46729728368,
+      "pages_build_url": "https://github.com/CholloCesta/CholloCesta.github.io/actions/runs/46729728368",
+      "live_page": "https://chollocesta.github.io/salud-sueno-hogar.html",
+      "live_verification": "Live HTML contains the explicit “Alternativa de categoría · no es INNELO” label, SiteStripe link and SiteStripe image URL; original Amazon INNELO card, page canonical, unique page counter, privacy/legal/affiliate links remain present."
     },
     "not_published_or_still_pending": [
       "No exact AliExpress listing was identified for the INNELO brand/model; the generic mask is a labelled category alternative, not a claim of equivalence.",
       "Other items on all eight pages still need item-by-item AliExpress availability, authenticity/variant, Spain-shipping, SiteStripe-link and image checks.",
       "No prices were added to HTML."
     ],
-    "next": "Verify the Pages build and live salud-sueno-hogar.html label/link/image. Continue with the remaining inventory; do not mark partially inspected pages complete or infer exact matches from generic Amazon search links."
+    "next": "Continue with remaining inventory; do not mark partially inspected pages complete or infer exact matches from generic Amazon search links."
   }
 }
