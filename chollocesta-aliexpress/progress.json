@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T21:05:00+01:00",
+  "last_updated": "2026-12-01T20:56:00+01:00",
   "repository": "chollocesta/chollocesta.github.io",
   "branch": "main",
   "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
@@ -55,7 +55,10 @@
       "salud-piel-unas.html",
       "salud-sueno-hogar.html",
       "salud.html",
-      "salud-espalda.html"
+      "salud-espalda.html",
+      "serums-faciales.html",
+      "tecnologia.html",
+      "valoraciones.html"
     ],
     "newly_published_alternative_pages_this_run": [
       "entrenamiento-en-casa-fitness.html",
@@ -556,7 +559,7 @@
     {
       "page": "serums-faciales.html",
       "amazon_link_count": 4,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "smartwatches.html",
@@ -566,12 +569,12 @@
     {
       "page": "tecnologia.html",
       "amazon_link_count": 30,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "valoraciones.html",
       "amazon_link_count": 8,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "aspirador.html",
@@ -625,15 +628,9 @@
     "aspirador.html"
   ],
   "remaining_work": [
-    "Continue the page-by-page audit; do not treat partial pages as fully reviewed. Resolve amzn.to Amazon variants and exact AliExpress listings for the newly checked beauty/electronics items; seek SiteStripe and image only after verifying a specific item/listing.",
-    "Continue checking remaining not-yet-reviewed inventory pages, starting with other exact product ASIN targets; search-result destinations alone are not enough to establish exact match.",
-    "For all shortlisted products, verify Spain market, current stock, actual formula/model and size/pack on a dedicated AliExpress item page, establish genuine provenance, and generate affiliate link and official product-identical promotional image using signed-in SiteStripe.",
-    "Keep broad-search, size/formula mismatch, accessories, substitutes, and uncertain branded listings excluded. Do not change index.html, existing Amazon links, counters, canonical tags, or unrelated content.",
-    "Continue with remaining direct-ASIN candidates on juegos.html and regalos.html; verify both merchants exact model and AliExpress seller authenticity/Spain stock/delivery before any SiteStripe action.",
-    "For salud-ejercicio.html search Mobiclinic, the 3 kg medicine ball, TechStone bands and PROIRON 183 × 66 × 10 mm mat against exact ASIN targets; no candidates validated yet.",
-    "Complete every remaining page in the 45-page/804-link inventory; the four newly partially reviewed pages and five priority pages are not fully audited.",
-    "Verify successful Pages build and the live salud-sueno-hogar.html alternative label, affiliate link, SiteStripe image, affiliate disclosure and preservation of the Amazon card/canonical/counter.",
-    "Continue item-by-item AliExpress comparisons for products on the eight partially reviewed pages recorded in audit_batch_2026_12_01_2045; do not mark any of these pages complete from structure inspection alone."
+    "Inventory now has 1 fully reviewed page, 44 partially reviewed pages, and 0 not-yet-reviewed pages. Continue item-by-item work on the remaining partial pages; do not declare a page complete until every current Amazon-linked product/card has been adjudicated.",
+    "No additional AliExpress comparison passed all requirements in the 2026-12-01 20:50 batch. Browser navigation to AliExpress returned network errors, so authenticated SiteStripe affiliate URLs/images could not be generated. Do not publish candidates based on search results alone; resume when dedicated listing and SiteStripe access are available.",
+    "Preserve existing product HTML and affiliate links until a candidate has a dedicated AliExpress Spain item page, verified brand/model/origin and deliverability, stock/shipping, correct SiteStripe image and affiliate URL; avoid static price; keep category alternatives explicitly differentiated and preserve health cautions."
   ],
   "batch_2026_12_01": {
     "scope": "Bounded first pass on the eight priority pages; reviewed page/card structure and Amazon targets, then tested four exact named-product searches on AliExpress. These pages remain partial, not fully audited.",
@@ -670,8 +667,8 @@
   },
   "last_attempt_summary": {
     "date": "2026-12-01",
-    "result": "Inspected eight previously unreviewed pages at card/link level; Amazon title checks confirmed several sleep-and-home products. Published a clearly labelled LUNCAY 3D sleep-mask category alternative, explicitly not INNELO. SiteStripe URL redirected to the exact listing and its actual image was visually verified. The Spain-localized item page showed 226 units, a 9–14 Dec 2026 ETA, free shipping only from €10, and a VAT/import-charge notice; the page displays these as date-stamped, changeable details without fixing the item price. GitHub Pages run 46730688334 succeeded; live HTML confirms the distinction, shipping note, affiliate URL and image, and preserves original Amazon card, canonical, per-URL counter and legal links. The separately confirmed generic lumbar cushion alternative on salud-espalda.html remains recorded.",
-    "remaining": "The inventory remains incomplete: only gatos.html is fully reviewed; many pages remain partial or not reviewed. Continue exact item-by-item comparisons and verify available ES stock/shipping and SiteStripe materials for every new listing."
+    "result": "Inspected seven pages in this bounded continuation: serums-faciales.html, valoraciones.html and tecnologia.html were the three previously unreviewed pages; salud-piel-unas.html, salud-sueno-hogar.html, salud-ejercicio.html and salud-espalda.html remain partial. Confirmed selected Amazon ASIN/title pairs with Amazon.es search and checked dedicated AliExpress Spain search results for selected candidates. Searches returned unrelated models/accessories, generic category listings, or (for a 160-piece kit) a same-category but unbranded item that cannot ship to Spain. AliExpress browser navigation returned network errors, so no authenticated SiteStripe link/image or delivery-valid candidate could be verified. No product HTML changed; only audit progress will be recorded.",
+    "remaining": "45-page / 804-link inventory remains incomplete: gatos.html alone is fully reviewed; 44 pages are partial. Continue from current remote history, selecting a bounded number of pages and publishing only after the exact or explicitly differentiated alternative has a verified Spain listing, deliverability, seller/model/origin, stock/shipping and official SiteStripe affiliate material."
   },
   "batch_2026_12_01_followup": {
     "scope": "Focused second pass on electronica.html, hogar.html, aspirador.html, camaras.html, iphone.html, juegos.html and mascotas.html. Inspected live cards/targets first; tested ten named candidates across Amazon.es and AliExpress Spain. One passed exact-model, dedicated-page and SiteStripe checks; nine were excluded.",
@@ -1026,5 +1023,104 @@
       "No prices were added to HTML."
     ],
     "next": "Continue with remaining inventory; do not mark partially inspected pages complete or infer exact matches from generic Amazon search links."
+  },
+  "audit_batch_2026_12_01_2050": {
+    "scope": "Bounded continuation across seven pages. Resolved the three previously unreviewed pages at card/link level and checked selected Amazon ASIN/title pairs; tested AliExpress Spain searches for specific candidates. This remains a partial audit. No product comparison was published because no candidate passed the full Spain delivery, exact-model/label and SiteStripe requirements.",
+    "pages_reviewed": [
+      {
+        "page": "serums-faciales.html",
+        "inventory_amazon_occurrences": 4,
+        "review": "Four fixed Amazon ASIN cards. Amazon.es exact-identifier searches confirmed B08B21PRLM as L’Oréal Revitalift Filler hyaluronic acid + PDRN serum 30 ml; B0C544W2WC as Revolution Pro 10% niacinamide / 1% zinc serum; B08SS5TRP4 as L’Oréal Revitalift Laser night serum with pure retinol 30 ml; and B0BSH3Z6PQ as L’Oréal Revitalift Clinical vitamin C serum 30 ml. AliExpress searches did not identify an exact dedicated product listing for these formulations; the retinol query surfaced a different Revitalift night cream, which was excluded."
+      },
+      {
+        "page": "valoraciones.html",
+        "inventory_amazon_occurrences": 8,
+        "review": "The page contains two product cards with direct ASINs (Finish Quantum Infinity Shine 83 capsules, B09PYLZSQX; Dr. Beckmann Complete Care washing-machine cleaner 250 ml, B00XAFKEZS), alongside Amazon short links and a Goldbox destination. Older visible review observations should not be treated as current. Existing prior-batch exclusions for the Finish and Dr. Beckmann AliExpress searches remain in the preserved history; no new product was promoted."
+      },
+      {
+        "page": "tecnologia.html",
+        "inventory_amazon_occurrences": 30,
+        "review": "Reviewed the 30 Amazon link occurrences and product-card names. Amazon.es exact-ASIN searches confirmed selected cards: TCL 43T69C QLED TV (B0F8QFTXW9), Fire TV Stick 4K Plus (B0F7ZFWVTC), JBL Tuner 3 (B0FM8LZ89W), Philips R3205/12 FM radio alarm (B08F23CDKV), TP-Link RE700X (B09PRG6MJX), UGREEN Nexode 65 W (B091BRJSRN), and Amazfit Active Max (B0G1ZGK7MV). Only these selected items received AliExpress checks; the page remains partial."
+      },
+      {
+        "page": "salud-piel-unas.html",
+        "inventory_amazon_occurrences": 6,
+        "review": "Inspected the six direct product cards and their Amazon targets (facial sun protection, body moisturizers and nail-care tools). AliExpress candidates require separate exact listing verification; generic skincare products and accessories are not treated as matching items. No product passed all required checks in this batch."
+      },
+      {
+        "page": "salud-sueno-hogar.html",
+        "inventory_amazon_occurrences": 6,
+        "review": "Reviewed six direct ASIN cards. The existing LUNCAY sleep-mask alternative remains separately labelled as not INNELO and is not duplicated. Tested Beurer FT09 and INNELO exact-model queries; results did not verify the exact Beurer thermometer or an INNELO-branded listing. The INNELO query produced generic 3D mask results only."
+      },
+      {
+        "page": "salud-ejercicio.html",
+        "inventory_amazon_occurrences": 5,
+        "review": "Reviewed five direct ASIN cards, including the trenas 3 kg rubber medicine ball (B00BELH8TK). An AliExpress query returned generic medicine-ball results with differing makes, designs and weight options; no exact trenas listing/variant was identified. This page remains partial and no generic item was added."
+      },
+      {
+        "page": "salud-espalda.html",
+        "inventory_amazon_occurrences": 7,
+        "review": "Reviewed seven current Amazon link occurrences. The existing generic lumbar cushion alternative remains recorded and explicitly not FORTEM. A new query for the Daga cervical/shoulder heat pad returned no dedicated result; no new alternative was added."
+      }
+    ],
+    "selected_aliexpress_checks": [
+      {
+        "target": "TP-Link Tapo C210 indoor camera (B095CLQ1PT)",
+        "query": "https://es.aliexpress.com/w/wholesale-TP-Link-Tapo-C210.html",
+        "outcome": "Results surfaced Tapo C200/C210 wall-mount accessories and unrelated camera models, not the camera unit; excluded."
+      },
+      {
+        "target": "L’Oréal Revitalift Laser retinol night serum (B08SS5TRP4)",
+        "query": "https://es.aliexpress.com/w/wholesale-Loreal-Revitalift-Retinol-0.2.html",
+        "outcome": "Search surfaced a different L’Oréal Revitalift anti-wrinkle night cream and unrelated serums, not the linked 0.2% retinol serum; excluded."
+      },
+      {
+        "target": "Beurer FT 09 digital body thermometer (B0009G5BRW)",
+        "query": "https://es.aliexpress.com/w/wholesale-Beurer-FT09-thermometer.html",
+        "outcome": "Search results were unrelated medical/electronic items; no exact Beurer FT 09 listing identified; excluded."
+      },
+      {
+        "target": "INNELO 3D sleep mask (B09BFFNPX7)",
+        "query": "https://es.aliexpress.com/w/wholesale-Innelo-3D-sleep-mask.html",
+        "outcome": "No INNELO-branded listing surfaced; generic 3D-mask search results do not establish same brand/model. Previously verified LUNCAY category alternative remains the only published one."
+      },
+      {
+        "target": "Manucurist Trio Coutellerie cuticle kit (B0FK5Z1X7Y)",
+        "query": "https://es.aliexpress.com/w/wholesale-Manucurist-Trio-Coutellerie.html",
+        "outcome": "Search returned general manicure tools/accessories, not the branded three-tool set; no dedicated alternative listing with verified delivery or SiteStripe material."
+      },
+      {
+        "target": "Daga Confort heat pad cervical/shoulder (B0B9SZV29C)",
+        "query": "https://es.aliexpress.com/w/wholesale-Daga-almohadilla-termica.html",
+        "outcome": "AliExpress reported no products matching this exact query; no match."
+      },
+      {
+        "target": "Amazon Fire TV Stick / UGREEN / Amazfit / TCL / JBL technology cards",
+        "queries": [
+          "https://es.aliexpress.com/w/wholesale-UGREEN-Nexode-65W.html",
+          "https://es.aliexpress.com/w/wholesale-Amazfit-Active-MAX-48mm.html",
+          "https://es.aliexpress.com/w/wholesale-TCL-43T69C.html",
+          "https://es.aliexpress.com/w/wholesale-JBL-Tuner-3.html"
+        ],
+        "outcome": "Searches showed adjacent models or accessories rather than a dedicated item matching each linked Amazon model. UGREEN results included the brand’s store and multiple 65 W charger variants, but no verified identical Nexode SKU was established. No exact-match claim."
+      },
+      {
+        "target": "Lewis-Plast 160-piece first-aid kit (B08K5QGB2G)",
+        "query": "https://es.aliexpress.com/w/wholesale-Lewis-Plast-160-pieces-first-aid-kit.html",
+        "dedicated_page": "https://es.aliexpress.com/item/3256813507152344.html",
+        "outcome": "A dedicated page for an unbranded 160-piece kit was reachable; it was not Lewis-Plast and the Spain-localized item page explicitly said it could not ship to the selected address. Therefore it is not a usable alternative and was not published."
+      },
+      {
+        "target": "trenas 3 kg rubber medicine ball (B00BELH8TK)",
+        "query": "https://es.aliexpress.com/w/wholesale-treinas-ball-medicinal-3kg.html",
+        "outcome": "Results included generic medicine balls, with no exact trenas model/3 kg variant verified; excluded."
+      },
+      {
+        "target": "Revolution Pro Miracle 10% Niacinamide / 1% Zinc serum (B0C544W2WC)",
+        "query": "https://es.aliexpress.com/w/wholesale-Revolution-Pro-Miracle-10-Niacinamide.html",
+        "outcome": "The search was noisy and did not surface the linked Revolution Pro product; other niacinamide products are not exact matches and skincare alternatives were not promoted."
+      }
+    ],
+    "site_stripe_and_publication": "AliExpress product searches were available through public web fetch, but the browser could not connect to AliExpress (ERR_CONNECTION_CLOSED / ERR_FAILED). Consequently no authenticated SiteStripe affiliate link or official product-image URL, nor variant-level Spain shipping/stock, could be obtained for a new candidate. No product HTML changed; do not claim a Pages build for this progress-only batch."
   }
 }
