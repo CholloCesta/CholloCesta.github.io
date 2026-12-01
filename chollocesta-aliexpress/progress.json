@@ -1479,5 +1479,23 @@
     },
     "audit_status": "Inventory unchanged: 45 product pages / 804 Amazon-link occurrences; 44 partially reviewed, gatos.html remains the only fully reviewed page, 0 untouched pages. salud-ejercicio.html remains partial.",
     "next": "Continue with a different unreviewed direct Amazon target; do not repeat the PROIRON search or the four AliExpress listings ruled out here. Check remaining partial pages item by item and publish only exact matches or strong, clearly labelled alternatives with an eligible SiteStripe link/image and verified Spanish shipping/stock."
+  },
+  "manual_batch_2026_12_01_2148": {
+    "logged_at": "2026-12-01T21:48:00+01:00",
+    "scope": "Manual follow-up using search results on the remaining direct item in salud-ejercicio.html. Browser product-page verification and authenticated SiteStripe were unavailable due account tool quota, so this is not a completed comparison and no page HTML changed.",
+    "amazon_item": {
+      "item": "TechStone resistance bands set, 5 resistance levels",
+      "asin": "B088DZWSF6",
+      "amazon_url": "https://www.amazon.es/TechStone-Resistencia-Musculaci%C3%B3n-Ejercicios-Almacenamiento/dp/B088DZWSF6",
+      "evidence": "Search result title confirms TechStone bands set; five resistance levels."
+    },
+    "aliexpress_search": {
+      "query": "TechStone resistance bands AliExpress Spain",
+      "results": "Search results returned generic AliExpress resistance-band category listings and an AliExpress Business promotional result for TechStone, but no dedicated item detail page confirming the exact pack, seller, Spain stock/delivery or affiliate eligibility."
+    },
+    "disposition": "No exact match or qualified alternative verified. No SiteStripe link or item-specific image obtained; not published.",
+    "limitations": "Browser session could not open the AliExpress product search during this check; the current user-account usage quota temporarily made the browser unavailable. Search snippets alone are not treated as listing evidence.",
+    "audit_status": "salud-ejercicio.html remains partial. The latest recorded inventory remains 45 pages / 804 Amazon occurrences; gatos.html is the sole fully reviewed page and the other 44 are partial.",
+    "next": "Resume in-browser item-by-item checks when browser usage is available. Do not promote the broad AliExpress category result or claim exact product match from search snippets."
   }
 }
