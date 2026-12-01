@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T20:56:00+01:00",
+  "last_updated": "2026-12-01T21:02:00+01:00",
   "repository": "chollocesta/chollocesta.github.io",
   "branch": "main",
   "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
@@ -667,8 +667,8 @@
   },
   "last_attempt_summary": {
     "date": "2026-12-01",
-    "result": "Inspected seven pages in this bounded continuation: serums-faciales.html, valoraciones.html and tecnologia.html were the three previously unreviewed pages; salud-piel-unas.html, salud-sueno-hogar.html, salud-ejercicio.html and salud-espalda.html remain partial. Confirmed selected Amazon ASIN/title pairs with Amazon.es search and checked dedicated AliExpress Spain search results for selected candidates. Searches returned unrelated models/accessories, generic category listings, or (for a 160-piece kit) a same-category but unbranded item that cannot ship to Spain. AliExpress browser navigation returned network errors, so no authenticated SiteStripe link/image or delivery-valid candidate could be verified. No product HTML changed; only audit progress will be recorded.",
-    "remaining": "45-page / 804-link inventory remains incomplete: gatos.html alone is fully reviewed; 44 pages are partial. Continue from current remote history, selecting a bounded number of pages and publishing only after the exact or explicitly differentiated alternative has a verified Spain listing, deliverability, seller/model/origin, stock/shipping and official SiteStripe affiliate material."
+    "result": "Inspected six still-partial pages in a bounded continuation, resolved selected Amazon shampoo IDs and checked selected Spain-localized AliExpress listings. A Bonka 1 kg listing had Spain shipping evidence but seller authorization/authenticity and exact equivalence to the broad Amazon search could not be established. The shampoo destination for ASIN B00XAIOVCC resolved to Instituto Español, not the previously inferred Head & Shoulders item. Four redundant repeated candidate queries from earlier exclusions were transparently recorded without changing those exclusions. No SiteStripe materials were generated and no product HTML changed.",
+    "remaining": "45-page / 804-link inventory remains incomplete: gatos.html alone is fully reviewed; 44 pages remain partial. Continue with unreviewed candidates from the latest remote progress file and do not retry excluded candidates absent new evidence. Publish only after exact or explicitly labelled alternative status, seller/authenticity, stock, Spain delivery, SiteStripe link/image and redirect have all been verified."
   },
   "batch_2026_12_01_followup": {
     "scope": "Focused second pass on electronica.html, hogar.html, aspirador.html, camaras.html, iphone.html, juegos.html and mascotas.html. Inspected live cards/targets first; tested ten named candidates across Amazon.es and AliExpress Spain. One passed exact-model, dedicated-page and SiteStripe checks; nine were excluded.",
@@ -1201,5 +1201,108 @@
     "publication": "No new item added. Did not use a non-matching brand/pack as an exact comparison and did not publish any candidate without a valid dedicated Spain listing plus approved affiliate materials.",
     "page_status": "belleza.html and serums-faciales.html remain partially reviewed; overall inventory remains 45 pages and 804 Amazon-link occurrences, with 44 partially reviewed, 1 fully reviewed, and 0 not-yet-reviewed at last recorded count.",
     "next": "Continue auditing one page at a time. Avoid broad search links and AliExpress pages marked ineligible/nonexistent. Publish only a confirmed exact item or a permitted and clearly differentiated category alternative with valid affiliate material and Spain deliverability."
+  },
+  "last_attempt_summary_before_2026_12_01_2102": {
+    "date": "2026-12-01",
+    "result": "Inspected seven pages in this bounded continuation: serums-faciales.html, valoraciones.html and tecnologia.html were the three previously unreviewed pages; salud-piel-unas.html, salud-sueno-hogar.html, salud-ejercicio.html and salud-espalda.html remain partial. Confirmed selected Amazon ASIN/title pairs with Amazon.es search and checked dedicated AliExpress Spain search results for selected candidates. Searches returned unrelated models/accessories, generic category listings, or (for a 160-piece kit) a same-category but unbranded item that cannot ship to Spain. AliExpress browser navigation returned network errors, so no authenticated SiteStripe link/image or delivery-valid candidate could be verified. No product HTML changed; only audit progress will be recorded.",
+    "remaining": "45-page / 804-link inventory remains incomplete: gatos.html alone is fully reviewed; 44 pages are partial. Continue from current remote history, selecting a bounded number of pages and publishing only after the exact or explicitly differentiated alternative has a verified Spain listing, deliverability, seller/model/origin, stock/shipping and official SiteStripe affiliate material."
+  },
+  "audit_batch_2026_12_01_2102": {
+    "scope": "Bounded continuation covering six still-partial pages, with Amazon target resolution for named items and selected Spain-localized AliExpress searches. No product HTML was edited and no item was published. Four query checks touched candidates already listed as excluded in earlier history; these were redundant rechecks without new positive evidence, so their previous exclusions remain unchanged.",
+    "pages_reviewed": [
+      {
+        "page": "cafe-1.html",
+        "inventory_amazon_occurrences": 8,
+        "review": "Inspected the page cards: named coffee products route to broad Amazon search URLs, not fixed product ASINs. The Bonka Natural 1 kg search target is not an exact Amazon SKU/variant. A dedicated AliExpress Spain listing surfaced for BONKA natural whole-bean coffee, 1 kg, item 1005008479650889; the package image says Hostelería Natural. AliExpress showed 96 sales and Spain shipping from Spain with an estimated 3–4 Dec delivery; seller shown as Tienda DESPEGUE, with AliExpress/Miravia fulfillment wording. Seller authorization/authenticity could not be verified independently, and the Amazon broad search does not establish that same package/line. Not published; no SiteStripe materials obtained."
+      },
+      {
+        "page": "champu.html",
+        "inventory_amazon_occurrences": 9,
+        "review": "Resolved selected direct Amazon identifiers using Amazon.es: B08Z2TK729 is Garnier Fructis Nutri Rizos Contouring shampoo 700 ml; B0DGGDPZ8J is Pantene Pro-V Suave y Liso 1,000 ml; B0GHYMT5RG is Timotei Fuerza y Brillo Coco/Ricino 300 ml. The previous inferred association of B00XAIOVCC with Head & Shoulders is not supported by its live Amazon destination: opening it resolved to Instituto Español Champú Suave Piel Sana 750 ml. AliExpress query for Garnier Fructis Nutri Rizos 700 ml returned unrelated haircare listings and no dedicated exact item. A separate Head & Shoulders result (item 1005009079702613, Classic/Menthol Fresh) surfaced during discovery but its exact pack, seller authenticity and deliverability were not verified on a usable product detail page; it does not establish a match for the page item/pack and was not promoted. Other shampoo SKUs remain pending."
+      },
+      {
+        "page": "secadores.html",
+        "inventory_amazon_occurrences": 1,
+        "review": "Amazon.es again returned B08DJ18C85 as Remington Ionic Dry 2200 D3198. This candidate and exact AliExpress query had already been excluded in the earlier progress history; the repeat check was redundant and found only other Remington tools/dryers, not D3198. Previous exclusion stands; no new candidate promoted."
+      },
+      {
+        "page": "cremas-solares-corporales.html",
+        "inventory_amazon_occurrences": 6,
+        "review": "The Delial Garnier Leche SPF 50+ 300 ml exact query was inadvertently repeated despite its previous exclusion. Current localized search results did not show a dedicated matching Delial 300 ml item; no change to the previous exclusion. Other SPF cards/short links remain unresolved."
+      },
+      {
+        "page": "altavoces-bluetooth.html",
+        "inventory_amazon_occurrences": 11,
+        "review": "The Anker Soundcore 3 query was inadvertently repeated despite an earlier exclusion. Current Spain-localized results were earbuds/headphones and unrelated equipment, not a dedicated Soundcore 3 speaker listing. No change to the previous exclusion; the remaining named search-query cards are not fixed Amazon SKUs."
+      },
+      {
+        "page": "detergente-1.html",
+        "inventory_amazon_occurrences": 8,
+        "review": "The broad Ariel Pods query was inadvertently repeated despite an earlier exclusion. Spain-localized results presented mixed Ariel formulations and pack counts (including All-in-1 105 capsules and Platinum 88 capsules), so no single Amazon SKU/variant can be compared; seller authenticity for branded listings was not verified. No change to the existing exclusion."
+      }
+    ],
+    "item_dispositions": [
+      {
+        "page": "cafe-1.html",
+        "amazon_target": "https://www.amazon.es/s?k=cafe+en+grano+bonka+1kg&tag=chollocesta-21",
+        "item_context": "Bonka Natural whole-bean coffee, 1 kg (broad Amazon search destination; no fixed ASIN).",
+        "aliexpress_listing": "https://es.aliexpress.com/item/1005008479650889.html",
+        "outcome": "Dedicated Ali listing title says BONKA Café Natural en grano 1 kg; package photo says Hostelería Natural. Spain shipping from Spain and ETA 3–4 Dec shown; sold by Tienda DESPEGUE. Stock quantity and seller authorization/authenticity not independently verified, and exact product line/pack cannot be established against the broad Amazon search. Excluded from publication; no SiteStripe link/image generated."
+      },
+      {
+        "page": "champu.html",
+        "amazon_target": "https://www.amazon.es/dp/B08Z2TK729?tag=chollocesta-21",
+        "item": "Garnier Fructis Nutri Rizos Contouring shampoo, 700 ml",
+        "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Garnier-Fructis-Nutri-Rizos-700ml.html",
+        "outcome": "Search results were unrelated haircare products; no dedicated exact Garnier Fructis Nutri Rizos 700 ml listing identified. No affiliate materials."
+      },
+      {
+        "page": "champu.html",
+        "amazon_target": "https://www.amazon.es/dp/B00XAIOVCC?tag=chollocesta-21",
+        "resolved_amazon_item": "Instituto Español Champú Suave Piel Sana, 750 ml",
+        "outcome": "Live Amazon destination contradicts the earlier assumed Head & Shoulders identity; do not use it as H&S evidence. No page correction made during this audit."
+      },
+      {
+        "page": "champu.html",
+        "aliexpress_candidate": "https://es.aliexpress.com/item/1005009079702613.html",
+        "candidate_title": "Head & Shoulders Classic / Menthol Fresh shampoo",
+        "outcome": "Discovery result did not verify the exact Amazon-linked item/pack; dedicated product details, seller authenticity and Spain delivery were not established. Excluded; no SiteStripe affiliate link or official image generated."
+      },
+      {
+        "page": "secadores.html",
+        "amazon_target": "https://www.amazon.es/dp/B08DJ18C85?tag=chollocesta-21",
+        "item": "Remington Ionic Dry 2200, D3198",
+        "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Remington-Ionic-Dry-2200-D3198.html",
+        "outcome": "Redundant repeat of previously logged failed candidate; surfaced other models/tools only. Existing exclusion retained; no new conclusion."
+      },
+      {
+        "page": "cremas-solares-corporales.html",
+        "amazon_target": "https://www.amazon.es/s?k=Delial+Garnier+Protector+Leche+SPF+50+300+ml&tag=chollocesta-21",
+        "item": "Delial Garnier Protector Leche SPF 50+, 300 ml",
+        "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Delial-Garnier-Leche-SPF-50-300ml.html",
+        "outcome": "Redundant repeat of prior exclusion; current search results did not surface a dedicated exact Delial 300 ml listing. No new match."
+      },
+      {
+        "page": "altavoces-bluetooth.html",
+        "amazon_target": "https://www.amazon.es/s?k=Anker+Soundcore+3+altavoz&tag=chollocesta-21",
+        "item": "Anker Soundcore 3 speaker (search destination, no fixed SKU)",
+        "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Anker-Soundcore-3-altavoz.html",
+        "outcome": "Redundant repeat of prior exclusion; results were unrelated earbuds/headphones and other equipment, no Soundcore 3 speaker listing. No new match."
+      },
+      {
+        "page": "detergente-1.html",
+        "amazon_target": "https://www.amazon.es/s?k=Ariel+Pods+detergente&tag=chollocesta-21",
+        "item": "Ariel Pods, broad category/search destination without fixed pack/formula",
+        "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Ariel-Pods-Original-detergente-lavadora.html",
+        "outcome": "Redundant repeat of prior exclusion; results showed multiple non-identical capsule counts/formulations and did not establish the same Amazon item. Branded seller authenticity not verified. No new match."
+      }
+    ],
+    "publication": {
+      "product_html_changed": false,
+      "new_exact_matches": [],
+      "new_alternatives": [],
+      "pages_build": "Not applicable; no product page changed."
+    },
+    "inventory_status": "45 product pages / 804 Amazon-link occurrences remain: 44 partially reviewed, gatos.html remains the only fully reviewed page, and 0 untouched pages. No inventory counts/statuses were changed."
   }
 }
