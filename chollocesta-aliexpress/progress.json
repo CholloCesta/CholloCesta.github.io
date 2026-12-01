@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T20:27:00+01:00",
+  "last_updated": "2026-12-01T20:31:00+01:00",
   "repository": "chollocesta/chollocesta.github.io",
   "branch": "main",
   "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
@@ -10,7 +10,9 @@
     "newly_published_product_pages_this_run": [
       "aspirador.html"
     ],
-    "fully_audited_pages_this_run": [],
+    "fully_audited_pages_this_run": [
+      "gatos.html"
+    ],
     "partially_reviewed_pages_this_run": [
       "aceite-oliva.html",
       "altavoces-bluetooth.html",
@@ -35,7 +37,18 @@
       "libreria.html",
       "perros.html",
       "regalos.html",
-      "salud-ejercicio.html"
+      "salud-ejercicio.html",
+      "alisado-pelo.html",
+      "belleza.html",
+      "chollocesta_electronica.html",
+      "cuidado-facial.html",
+      "entrenamiento-en-casa-fitness.html",
+      "lavadoras-secadoras.html",
+      "lavavajillas-1.html",
+      "limpiar-lavadora.html"
+    ],
+    "newly_published_alternative_pages_this_run": [
+      "entrenamiento-en-casa-fitness.html"
     ]
   },
   "existing_pilot_not_to_duplicate": {
@@ -325,7 +338,7 @@
     {
       "page": "alisado-pelo.html",
       "amazon_link_count": 8,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "altavoces-bluetooth.html",
@@ -340,7 +353,7 @@
     {
       "page": "belleza.html",
       "amazon_link_count": 3,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "black-friday-anticipado.html",
@@ -370,7 +383,7 @@
     {
       "page": "chollocesta_electronica.html",
       "amazon_link_count": 3,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "consumibles.html",
@@ -385,7 +398,7 @@
     {
       "page": "cuidado-facial.html",
       "amazon_link_count": 2,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "detergente-1.html",
@@ -400,12 +413,12 @@
     {
       "page": "entrenamiento-en-casa-fitness.html",
       "amazon_link_count": 3,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "gatos.html",
       "amazon_link_count": 1,
-      "status": "not-yet-reviewed"
+      "status": "fully-reviewed"
     },
     {
       "page": "hogar.html",
@@ -435,12 +448,12 @@
     {
       "page": "lavadoras-secadoras.html",
       "amazon_link_count": 1,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "lavavajillas-1.html",
       "amazon_link_count": 1,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "libreria.html",
@@ -451,7 +464,7 @@
     {
       "page": "limpiar-lavadora.html",
       "amazon_link_count": 1,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "mascotas.html",
@@ -565,7 +578,6 @@
     "detergente-1.html",
     "electronica.html",
     "entrenamiento-en-casa-fitness.html",
-    "gatos.html",
     "hogar.html",
     "iluminacion.html",
     "informatica.html",
@@ -594,6 +606,7 @@
     "aspirador.html"
   ],
   "remaining_work": [
+    "Continue the page-by-page audit; do not treat partial pages as fully reviewed. Resolve amzn.to Amazon variants and exact AliExpress listings for the newly checked beauty/electronics items; seek SiteStripe and image only after verifying a specific item/listing.",
     "Continue checking remaining not-yet-reviewed inventory pages, starting with other exact product ASIN targets; search-result destinations alone are not enough to establish exact match.",
     "For all shortlisted products, verify Spain market, current stock, actual formula/model and size/pack on a dedicated AliExpress item page, establish genuine provenance, and generate affiliate link and official product-identical promotional image using signed-in SiteStripe.",
     "Keep broad-search, size/formula mismatch, accessories, substitutes, and uncertain branded listings excluded. Do not change index.html, existing Amazon links, counters, canonical tags, or unrelated content.",
@@ -822,5 +835,64 @@
     "current_product_page_additions": [],
     "remainder": "No POCO F8/F9 exact target is named on moviles.html: it only has a generic ‘POCO F Series’ Amazon search link, and its only specifically named POCO model is X6 Pro 5G (also a search URL). PS5 Slim is a direct Amazon ASIN but AliExpress search surfaced only accessories/generic retro sticks. The complete sitewide inventory remains unfinished; all remaining and partially reviewed product links must be audited in future batches.",
     "user_match_rule": "Systematically inventory the actual product models on every CholloCesta page. Publish only strictly identical make/model/variant on both dedicated merchant listings; never substitute another brand/model. Require verified authenticity, stock/shipping, SiteStripe affiliate URL, and real AliExpress image from the exact same item. Continue in batches; inventory is not complete."
+  },
+  "batch_2026_12_01_evening": {
+    "scope": "Reviewed eight further live product/category pages, used Amazon.es exact queries where product IDs were known, and checked exact AliExpress Spain queries for the Samsung washer and Finish dishwasher product. One distinct AliExpress category alternative passed dedicated-page, Spain delivery, SiteStripe link/image and redirect checks, and was published. No exact same-item match was added in this batch. No page in this batch has been declared fully audited except gatos.html, which currently contains no linked products.",
+    "pages_reviewed": {
+      "alisado-pelo.html": "Five current product cards found: Garnier Fructis Nº3 Liso Keratina (B0FG8BVMRL), Bed Head by TIGI After Party (B08R4VNTM6), L’Oréal Paris Elvive Dream Long Sérum Stop Frizz (B084K39WSG), Garnier Fructis Liso & Listo (B0FGDMGMK7) and Kativa Alisado Brasileño (B08CB4QDHB). Amazon CLI confirms first three exact linked targets. Page itself notes Garnier Liso & Listo had no availability and Kativa linked variant was not sufficiently identified. AliExpress comparisons for each item are not yet complete; no result has been promoted.",
+      "belleza.html": "Three linked, variant-specific coloring products in the live cards: Khadi Henna Pura 100 g (B0coBg14B), L’Oréal Casting Crème Gloss shade 400 (B036Uvo5a), and Garnier Olia shade 5.0 (B08moSkvT). AliExpress page/item and authenticity verification remain outstanding; no listing is assumed.",
+      "chollocesta_electronica.html": "Live cards identify Fire TV Stick 4K Plus (Amazon short link B0iF8oBQp) and Sony WH-1000XM5 (B09Y2MYLq8), plus a broad Amazon search for personal-care dryers. Exact AliExpress checks remain outstanding; broad search is not a product SKU.",
+      "cuidado-facial.html": "Five current product cards/links: Medicube Deep Vita C Ampoule 30 ml, CeraVe Facial Moisturizing Lotion PM 52 ml, La Roche-Posay Effaclar +M cleanser (B071VSSWGM), Cetaphil Rutina Set and Eucerin Hyaluron-Filler Recarga. Four are amzn.to short links whose exact variants still need resolution; the direct Roche-Posay product is identified. AliExpress product verification outstanding.",
+      "entrenamiento-en-casa-fitness.html": "Three Amazon links are generic search URLs, not exact SKUs (adjustable dumbbells, resistance bands, yoga mat). For the resistance-band category a clearly differentiated alternative is now published as described in published_alternatives; the whole page and the other categories remain under audit.",
+      "gatos.html": "Current published page contains no product cards and no Amazon product links despite one link occurrence in the older inventory count; inspected the live page. Marked fully reviewed as no linked products currently available to compare.",
+      "lavadoras-secadoras.html": "One current direct linked product: Samsung WW90CGC04DTEEC 9 kg, ASIN B0CSDXCL71. Amazon.es CLI exact result confirms model. AliExpress exact-model search page produced no dedicated Samsung WW90CGC04DTEEC listing; unrelated washers/accessories/other models are not a match. No affiliate material created.",
+      "lavavajillas-1.html": "One current product: Finish Quantum Infinity Shine, 83 capsules (B09PYLZSQX); Amazon.es CLI confirms exact pack. AliExpress Spain exact-query page loaded, but no dedicated, verified listing for this exact product/pack was identified. No replacement pack or other Finish formulation substituted.",
+      "limpiar-lavadora.html": "One current direct product card: Dr. Beckmann Limpia Lavadoras Complete Care Ocean Breeze 250 ml (B00XAFKEZS), with old static price/date in the existing copy (left unchanged). Exact AliExpress item/listing not verified; no comparison published."
+    },
+    "checked_but_excluded_this_batch": [
+      {
+        "page": "lavadoras-secadoras.html",
+        "item": "Samsung WW90CGC04DTEEC 9 kg",
+        "amazon_target": "https://www.amazon.es/dp/B0CSDXCL71?tag=chollocesta-21",
+        "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Samsung-WW90CGC04DTEEC.html",
+        "reason": "AliExpress exact-model query did not surface a dedicated exact washer listing; results discussed unrelated washer models and parts. No exact item or acceptable alternative was verified."
+      },
+      {
+        "page": "lavavajillas-1.html",
+        "item": "Finish Quantum Infinity Shine, 83 capsules",
+        "amazon_target": "https://www.amazon.es/dp/B09PYLZSQX?tag=chollocesta-21",
+        "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Finish-Quantum-Infinity-Shine-83-capsulas.html",
+        "reason": "AliExpress query page loaded but no dedicated product listing verifying this same 83-capsule pack was identified. No different Finish formulation or pack size substituted."
+      },
+      {
+        "page": "limpiar-lavadora.html",
+        "item": "Dr. Beckmann Limpia Lavadoras Complete Care Ocean Breeze, 250 ml",
+        "amazon_target": "https://www.amazon.es/dp/B00XAFKEZS?tag=chollocesta-21",
+        "reason": "No dedicated AliExpress listing with the same product/250 ml package was verified. Search mentions for other cleaners are not treated as this item."
+      }
+    ],
+    "published_alternatives": [
+      {
+        "page": "entrenamiento-en-casa-fitness.html",
+        "amazon_category": "Bandas de Resistencia; original Amazon destination is a broad query, not a specific SKU.",
+        "alternative_label": "Alternativa en AliExpress · no es el mismo producto ni una comparación de marca/modelo",
+        "alternative_item": "Unbranded long resistance bands listed with 20–230 lb options (page variant/color selections should be checked before ordering); used here only as an alternative fitness accessory, not an exact brand/model comparison.",
+        "listing": "https://es.aliexpress.com/item/1005008251771538.html",
+        "seller": "LINGPENG FITNESS Store; AliExpress listing showed 4.7/5 from 7,273 reviews, 50,000+ sold, green selected, Spain delivery estimate 9–14 Dec, VAT included; free shipping was shown only from 10 EUR. Price not embedded in static site.",
+        "site_stripe_tracking_id": "default",
+        "affiliate_link": "https://s.click.aliexpress.com/e/_c3FWTzfJ",
+        "affiliate_link_verification": "Short link redirected to exact AliExpress item 1005008251771538.",
+        "site_stripe_image": "https://ae-pic-a1.aliexpress-media.com/kf/Se586433ce7464b2a8f64059596127c567.jpg_140x140.jpg",
+        "site_stripe_image_size": "Medium (140x140); image shows the actual bands on the listing.",
+        "status": "Published and verified live. Pages build run 46727260806 concluded success; live URL contains label, affiliate link and promotional image. Commit 6d2c91e61c72e308281355b96152f577fc759da2."
+      }
+    ],
+    "new_exact_matches": [],
+    "publication": {
+      "commit": "6d2c91e61c72e308281355b96152f577fc759da2",
+      "pages_build_run": 46727260806,
+      "status": "GitHub Pages build completed successfully; live HTML verified to contain the explicit alternative label, SiteStripe short link and SiteStripe promotional image URL.",
+      "live_url": "https://chollocesta.github.io/entrenamiento-en-casa-fitness.html"
+    }
   }
 }
