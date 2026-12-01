@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T21:02:00+01:00",
+  "last_updated": "2026-12-01T21:12:00+01:00",
   "repository": "chollocesta/chollocesta.github.io",
   "branch": "main",
   "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
@@ -667,8 +667,8 @@
   },
   "last_attempt_summary": {
     "date": "2026-12-01",
-    "result": "Inspected six still-partial pages in a bounded continuation, resolved selected Amazon shampoo IDs and checked selected Spain-localized AliExpress listings. A Bonka 1 kg listing had Spain shipping evidence but seller authorization/authenticity and exact equivalence to the broad Amazon search could not be established. The shampoo destination for ASIN B00XAIOVCC resolved to Instituto Español, not the previously inferred Head & Shoulders item. Four redundant repeated candidate queries from earlier exclusions were transparently recorded without changing those exclusions. No SiteStripe materials were generated and no product HTML changed.",
-    "remaining": "45-page / 804-link inventory remains incomplete: gatos.html alone is fully reviewed; 44 pages remain partial. Continue with unreviewed candidates from the latest remote progress file and do not retry excluded candidates absent new evidence. Publish only after exact or explicitly labelled alternative status, seller/authenticity, stock, Spain delivery, SiteStripe link/image and redirect have all been verified."
+    "time": "21:12 CET",
+    "result": "Checked one previously untested direct Amazon SKU in lavadoras-secadoras.html: Amazon ASIN B0CSDXCL71 resolves to Samsung WW90CGC04DTEEC 9 kg washer. Its exact AliExpress Spain search returned unrelated phones/tablet and no washer listing, so no product passed the publication requirements. No site HTML changed. Audit inventory remains 45 pages/804 Amazon occurrences; gatos.html is fully reviewed, 44 pages remain partial, none untouched."
   },
   "batch_2026_12_01_followup": {
     "scope": "Focused second pass on electronica.html, hogar.html, aspirador.html, camaras.html, iphone.html, juegos.html and mascotas.html. Inspected live cards/targets first; tested ten named candidates across Amazon.es and AliExpress Spain. One passed exact-model, dedicated-page and SiteStripe checks; nine were excluded.",
@@ -1304,5 +1304,29 @@
       "pages_build": "Not applicable; no product page changed."
     },
     "inventory_status": "45 product pages / 804 Amazon-link occurrences remain: 44 partially reviewed, gatos.html remains the only fully reviewed page, and 0 untouched pages. No inventory counts/statuses were changed."
+  },
+  "audit_batch_2026_12_01_2112": {
+    "scope": "Bounded follow-up on an unreviewed direct Amazon SKU in lavadoras-secadoras.html. Checked the live Amazon product page and ran an exact model/variant query on AliExpress Spain. No product HTML changed; the new evidence is appended without overwriting earlier audit history.",
+    "pages_reviewed": [
+      {
+        "page": "lavadoras-secadoras.html",
+        "inventory_amazon_occurrences": 1,
+        "amazon_target": "https://www.amazon.es/dp/B0CSDXCL71?tag=chollocesta-21",
+        "amazon_evidence": "The live Amazon.es page title identifies Samsung front-load washing machine WW90CGC04DTEEC, 9 kg, energy class A-10%, AI energy-saving up to 70%, Digital Inverter motor, EcoBubble and steam programs.",
+        "review_status": "partial; one selected Amazon SKU checked, no full-page audit claimed."
+      }
+    ],
+    "selected_aliexpress_checks": [
+      {
+        "amazon_item": "Samsung WW90CGC04DTEEC, 9 kg washer (B0CSDXCL71)",
+        "query": "https://es.aliexpress.com/w/wholesale-Samsung-WW90CGC04DTEEC-9kg.html",
+        "method": "Opened the Spain-localized AliExpress search results in the browser; the search page loaded successfully and displayed the query in its search box.",
+        "outcome": "Visible result cards were unrelated consumer electronics, including Xiaomi Redmi phones/tablet, refurbished Samsung Galaxy Z Flip 4 and Samsung Galaxy A-series phones. No Samsung washer, WW90CGC04DTEEC listing, or appliance product detail page was surfaced. Search results are not a dedicated listing and cannot establish item stock, Spain delivery, seller/model provenance, affiliate eligibility, SiteStripe tracking link, or official item-identical image. Excluded from publication; no alternative was added.",
+        "affiliate_materials": "Not generated: no eligible dedicated candidate was established."
+      }
+    ],
+    "publication": "No product changes. Existing Amazon content, canonical URLs, counters and legal/disclosure material were left untouched.",
+    "audit_status": "Inventory unchanged: 45 pages / 804 Amazon-link occurrences; 44 partially reviewed, gatos.html fully reviewed, 0 untouched. lavadoras-secadoras.html remains partial.",
+    "next": "Continue on a different unsearched direct-SKU candidate. Avoid rechecking the same Samsung appliance or candidates already excluded in preserved history. Publish only if a dedicated AliExpress Spain item page, Spain stock/delivery, exact model or transparently labelled permitted category alternative, affiliate-eligible SiteStripe URL and official item-identical image are all verified."
   }
 }
