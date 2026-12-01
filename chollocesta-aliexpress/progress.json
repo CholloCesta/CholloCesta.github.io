@@ -572,7 +572,7 @@
     "next": "Continue remaining not-yet-reviewed inventory pages, including the pending Garmin fēnix 8 search, using a specific Amazon product page first; prioritize category listings where AliExpress model/variant and seller provenance can be independently checked. Do not claim full inventory coverage."
   },
   "batch_2026_12_01_followup": {
-    "scope": "Focused second pass on electronica.html, hogar.html, aspirador.html, camaras.html, iphone.html, juegos.html and mascotas.html. Inspected live cards/targets first; tested nine named candidates across Amazon.es and AliExpress Spain. Only one passed exact-model, dedicated-page and SiteStripe checks.",
+    "scope": "Focused second pass on electronica.html, hogar.html, aspirador.html, camaras.html, iphone.html, juegos.html and mascotas.html. Inspected live cards/targets first; tested ten named candidates across Amazon.es and AliExpress Spain. One passed exact-model, dedicated-page and SiteStripe checks; nine were excluded.",
     "pages_reviewed": {
       "electronica.html": "25 Amazon links are search/category links rather than exact product ASINs; checked links/card names and no candidate was suitable for an exact item comparison in this batch.",
       "hogar.html": "Three direct Amazon ASIN product cards (Tapo P110, Govee RGBIC 5 m, Xiaomi Robot Vacuum E10); exact candidates checked, none matched a dedicated exact AliExpress listing.",
