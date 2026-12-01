@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T20:22:00+01:00",
+  "last_updated": "2026-12-01T20:24:00+01:00",
   "repository": "chollocesta/chollocesta.github.io",
   "branch": "main",
   "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
@@ -126,7 +126,8 @@
       "item": "DJI Osmo Action 4 Essential Combo, Amazon listing B0C783YNW7",
       "amazon_target": "https://www.amazon.es/dp/B0C783YNW7",
       "aliexpress_search": "https://es.aliexpress.com/w/wholesale-DJI-Osmo-Action-4-Standard-Combo.html",
-      "reason": "Amazon CLI found the Standard package. The AliExpress product page is https://es.aliexpress.com/item/1005013194477701.html, shown at €267.36, shipped from Spain and 111 sold; however the selected variant is “Osmo Action 4 Creator Combo” and is described as “preactivated, unused”, not the Amazon Standard package. The seller page identifies Tienda TRIVELA (93.5% positive, 29 followers) and the item page shows 7 ratings. Reviews mention the standard variant, but exact selectable Standard price/stock plus reliable original-product provenance could not be verified in the page state. No affiliate link or image generated."
+      "reason": "Amazon CLI found the Standard package. The AliExpress product page is https://es.aliexpress.com/item/1005013194477701.html, shown at €267.36, shipped from Spain and 111 sold; however the selected variant is “Osmo Action 4 Creator Combo” and is described as “preactivated, unused”, not the Amazon Standard package. The seller page identifies Tienda TRIVELA (93.5% positive, 29 followers) and the item page shows 7 ratings. Reviews mention the standard variant, but exact selectable Standard price/stock plus reliable original-product provenance could not be verified in the page state. No affiliate link or image generated.",
+      "amazon_page_check": "https://www.amazon.es/dp/B0C783YNW7 opened successfully; exact DJI Osmo Action 4 Pack Standard, Amazon-sold and in stock at €187.00 at check."
     }
   ],
   "pages": [
