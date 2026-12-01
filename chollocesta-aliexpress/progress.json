@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T21:16:00+01:00",
+  "last_updated": "2026-12-01T21:21:00+01:00",
   "repository": "chollocesta/chollocesta.github.io",
   "branch": "main",
   "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
@@ -363,6 +363,33 @@
       "amazon_target": "https://www.amazon.es/dp/B08GYQFT5W?tag=chollocesta-21",
       "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Sunny-Health-Fitness-mini-stepper-SF-S0978.html",
       "reason": "Amazon target title confirmed; AliExpress Spain results showed unrelated products, no dedicated matching Sunny Health & Fitness mini-stepper. No candidate page or SiteStripe materials verified; not published."
+    },
+    {
+      "page": "tecnologia.html",
+      "item": "Govee Outdoor LED Strip 10 m RGBIC IP65, Amazon ASIN B0BXKWTDC6",
+      "amazon_target": "https://www.amazon.es/dp/B0BXKWTDC6?tag=chollocesta-21",
+      "amazon_evidence": "Amazon.es search result exact query Govee Outdoor LED Strip 10m IP65 identified ASIN B0BXKWTDC6 as the 10 m IP65 RGBIC outdoor strip.",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Govee-RGBIC-Outdoor-LED-Strip-10m-IP65.html",
+      "aliexpress_evidence": "Spain-localized AliExpress search results loaded. Results included generic RGBIC LED/tree-light products and permanent outdoor eaves lights, but no Govee-branded 10 m IP65 target listing. No exact product page or SiteStripe material verified.",
+      "reason": "No exact Govee model listing surfaced; generic LED strips/lights are not the named item and were not substituted. No publication."
+    },
+    {
+      "page": "tecnologia.html",
+      "item": "TP-Link RE700X AX3000 Wi-Fi 6 range extender, Amazon ASIN B09PRG6MJX",
+      "amazon_target": "https://www.amazon.es/dp/B09PRG6MJX?tag=chollocesta-21",
+      "amazon_evidence": "Amazon.es exact search result identified TP-Link RE700X, Wi-Fi 6 AX3000 dual-band repeater, ASIN B09PRG6MJX.",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-TP-Link-RE700X-AX3000.html",
+      "aliexpress_evidence": "Spain-localized exact model search page loaded, but no dedicated RE700X listing was established from the available result evidence; seller/authenticity, variant, Spain stock and delivery were not verified.",
+      "reason": "Exact AliExpress product and seller details could not be verified, so no comparison, SiteStripe materials or publication."
+    },
+    {
+      "page": "tecnologia.html",
+      "item": "UGREEN Nexode 65 W USB-C multiport charger, Amazon ASIN B091BRJSRN",
+      "amazon_target": "https://www.amazon.es/dp/B091BRJSRN?tag=chollocesta-21",
+      "amazon_evidence": "Amazon.es exact search result identified UGREEN Nexode 65 W USB-C multiport charger, ASIN B091BRJSRN.",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-UGREEN-Nexode-65W-2C1A.html",
+      "aliexpress_evidence": "Spain-localized exact-model search page loaded; no dedicated AliExpress item could be verified. Web product-search results did not surface an AliExpress listing (one visible 2xUSB-C + USB-A result was Microless with a UK plug, not AliExpress).",
+      "reason": "No verifiable exact AliExpress product page/seller/variant or Spain delivery; no SiteStripe materials and no publication."
     }
   ],
   "pages": [
@@ -1373,5 +1400,17 @@
     "publication": "No product HTML changes. Existing Amazon cards, canonical URL, page counter, disclosure and legal links remain unchanged.",
     "audit_status": "Inventory unchanged: 45 product pages / 804 Amazon-link occurrences; 44 partially reviewed, gatos.html fully reviewed, 0 untouched. salud-ejercicio.html remains partial.",
     "next": "Continue with a different not-yet-searched direct ASIN; do not repeat the stepper or Mobiclinic comparisons. Publish only after a dedicated AliExpress Spain product page, exact target or clearly-labelled suitable category substitute, verifiable seller and variant, Spain shipping/stock, SiteStripe link and matching official image are all confirmed."
+  },
+  "batch_2026_12_01_late_evening": {
+    "logged_at": "2026-12-01T21:21:00+01:00",
+    "scope": "Bounded direct-ASIN item pass on tecnologia.html, testing three specific product candidates against AliExpress Spain; this page remains partially reviewed.",
+    "amazon_targets_confirmed": [
+      "Govee Outdoor LED Strip 10 m RGBIC IP65 (B0BXKWTDC6)",
+      "TP-Link RE700X AX3000 Wi-Fi 6 range extender (B09PRG6MJX)",
+      "UGREEN Nexode 65 W USB-C multiport charger (B091BRJSRN)"
+    ],
+    "aliexpress_results": "No exact product-and-variant candidate passed verification. Govee query surfaced generic lighting rather than a Govee listing; the TP-Link and UGREEN exact model searches did not provide a verifiable dedicated item page with seller/authenticity, variant, stock and Spain delivery evidence. No prices were saved, no SiteStripe affiliate links/images generated, and no HTML was changed.",
+    "publication": "None. Existing Amazon cards and all other page content remain unchanged.",
+    "continuation": "tecnologia.html remains partial; continue with other unexamined direct Amazon ASINs on this page, then proceed page by page."
   }
 }
