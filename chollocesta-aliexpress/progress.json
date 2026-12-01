@@ -1,13 +1,15 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T20:15:00+01:00",
+  "last_updated": "2026-12-01T20:18:00+01:00",
   "repository": "chollocesta/chollocesta.github.io",
   "branch": "main",
   "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
   "progress_summary": {
-    "product_pages_in_inventory": 44,
-    "amazon_links_in_inventory": 796,
-    "newly_published_product_pages_this_run": [],
+    "product_pages_in_inventory": 45,
+    "amazon_links_in_inventory": 804,
+    "newly_published_product_pages_this_run": [
+      "aspirador.html"
+    ],
     "fully_audited_pages_this_run": [],
     "partially_reviewed_pages_this_run": [
       "aceite-oliva.html",
@@ -24,7 +26,12 @@
       "moviles.html",
       "pasta-dientes.html",
       "secadores.html",
-      "smartwatches.html"
+      "smartwatches.html",
+      "electronica.html",
+      "hogar.html",
+      "aspirador.html",
+      "juegos.html",
+      "mascotas.html"
     ]
   },
   "existing_pilot_not_to_duplicate": {
@@ -183,6 +190,69 @@
       "amazon_target": "https://www.amazon.es/s?k=Ariel+Pods+detergente&tag=chollocesta-21",
       "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Ariel-Pods-Original-Detergente-lavadora.html",
       "reason": "Results showed varied Ariel packs/formulations/counts (105 All-in-1, 88 Platinum, 100 capsules/other variants). The Amazon target does not fix SKU/pack, and genuine provenance/packaging was not established. No exact safe pair."
+    },
+    {
+      "page": "hogar.html",
+      "item": "TP-Link Tapo P110 (Amazon ASIN B09BFT7NZJ)",
+      "amazon_evidence": "Amazon.es CLI exact-title match: Tapo P110 Wi-Fi plug with energy monitoring.",
+      "aliexpress_search": "TP-Link Tapo P110 / TP-Link Tapo P110 smart plug",
+      "reason": "AliExpress Spain result page did not surface a dedicated exact P110 product; no verified exact SKU listing to promote."
+    },
+    {
+      "page": "hogar.html",
+      "item": "Govee RGBIC Pro 5 m LED strip (Amazon ASIN B09BN2PSR8)",
+      "amazon_evidence": "Amazon.es CLI exact-title match for the Govee 5 m RGBIC Pro strip.",
+      "aliexpress_search": "Govee RGBIC LED strip 5m / Govee 5m RGBIC Pro",
+      "reason": "AliExpress Spain surfaced no dedicated listing verifying the exact Govee RGBIC Pro SKU; generic LED strips are not an exact match."
+    },
+    {
+      "page": "hogar.html",
+      "item": "Xiaomi Robot Vacuum E10 (Amazon ASIN B0D5RK19KZ)",
+      "amazon_evidence": "Amazon.es CLI result identifies the Xiaomi Robot Vacuum E10.",
+      "aliexpress_search": "Xiaomi Robot Vacuum E10",
+      "reason": "AliExpress results included the newer/different Xiaomi H40, E10/E12 compatible brush cover and spare parts, but no exact E10 robot listing; excluded."
+    },
+    {
+      "page": "aspirador.html",
+      "item": "iRobot Roomba 115 Combo (Amazon ASIN B0GQVBWMN8; no AutoEmpty base)",
+      "amazon_evidence": "Amazon.es CLI exact title identifies Roomba 115 Combo.",
+      "aliexpress_search": "iRobot Roomba 115 Combo",
+      "reason": "AliExpress results were compatible Roomba 115/115 Combo+ spare-part listings (brushes, bag, mop, filter), not the robot unit; excluded."
+    },
+    {
+      "page": "aspirador.html",
+      "item": "Cecotec Conga M90 Dark",
+      "amazon_evidence": "Amazon.es exact-model search did not identify this named model; surfaced other Conga Y-series robots.",
+      "aliexpress_search": "Cecotec Conga M90 Dark",
+      "reason": "No exact M90 Dark robot listing surfaced; results were compatible parts for different Conga models and other Conga series; excluded."
+    },
+    {
+      "page": "aspirador.html",
+      "item": "Roborock QV 35A Set",
+      "amazon_evidence": "Amazon.es CLI exact query yielded no usable product result.",
+      "aliexpress_search": "Roborock QV 35A robot vacuum",
+      "reason": "AliExpress surfaced only QV 35A-compatible consumables/parts, not the robot set; no exact listing."
+    },
+    {
+      "page": "juegos.html",
+      "item": "Arcade1Up Pac-Man Countercade (Amazon ASIN B0C63SJG5R)",
+      "amazon_evidence": "Amazon.es CLI search returned zero products for exact model/ASIN query.",
+      "aliexpress_search": null,
+      "reason": "No usable Amazon product result; no AliExpress search pursued."
+    },
+    {
+      "page": "juegos.html",
+      "item": "Arcade1Up Galaga Countercade (Amazon ASIN B0BT2ZJXGK)",
+      "amazon_evidence": "Amazon.es CLI search returned zero products for exact model/ASIN query.",
+      "aliexpress_search": null,
+      "reason": "No usable Amazon product result; no AliExpress search pursued."
+    },
+    {
+      "page": "juegos.html",
+      "item": "Fizz Creations PAC-Man USB desk lamp (Amazon ASIN B0DJDH9ZMK)",
+      "amazon_evidence": "Amazon.es CLI exact-title/ASIN result identifies the Fizz Creations PAC-Man desk lamp.",
+      "aliexpress_search": "Fizz Creations PAC Man USB desk lamp",
+      "reason": "AliExpress showed no exact branded PAC-Man lamp; results were unrelated stationery and generic desk lights; excluded."
     }
   ],
   "pages": [
@@ -264,7 +334,7 @@
     {
       "page": "electronica.html",
       "amazon_link_count": 25,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "entrenamiento-en-casa-fitness.html",
@@ -279,7 +349,7 @@
     {
       "page": "hogar.html",
       "amazon_link_count": 6,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "iluminacion.html",
@@ -299,7 +369,7 @@
     {
       "page": "juegos.html",
       "amazon_link_count": 19,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "lavadoras-secadoras.html",
@@ -324,7 +394,7 @@
     {
       "page": "mascotas.html",
       "amazon_link_count": 97,
-      "status": "not-yet-reviewed"
+      "status": "partially-reviewed"
     },
     {
       "page": "moviles.html",
@@ -405,6 +475,11 @@
       "page": "valoraciones.html",
       "amazon_link_count": 8,
       "status": "not-yet-reviewed"
+    },
+    {
+      "page": "aspirador.html",
+      "amazon_link_count": 8,
+      "status": "partially-reviewed"
     }
   ],
   "remaining_pages": [
@@ -450,7 +525,8 @@
     "secadores.html",
     "serums-faciales.html",
     "tecnologia.html",
-    "valoraciones.html"
+    "valoraciones.html",
+    "aspirador.html"
   ],
   "remaining_work": [
     "Continue checking remaining not-yet-reviewed inventory pages, starting with other exact product ASIN targets; search-result destinations alone are not enough to establish exact match.",
@@ -496,17 +572,104 @@
     "next": "Continue remaining not-yet-reviewed inventory pages, including the pending Garmin fēnix 8 search, using a specific Amazon product page first; prioritize category listings where AliExpress model/variant and seller provenance can be independently checked. Do not claim full inventory coverage."
   },
   "batch_2026_12_01_followup": {
-    "scope": "Follow-up exact-match checks across the priority consumables/beauty/household pages; inspected the local live page cards and exact Amazon target URLs before AliExpress Spain searches. Seven identities were investigated. No exact verified pair passed both product/model/variant and provenance checks; no HTML product page was changed.",
-    "amazon_page_observations": {
-      "aceite-oliva.html": "Amazon destinations are broad search queries (e.g. Coosur AOVE 5 L), not line/SKU-specific links.",
-      "cafe-1.html": "Named Bonka/Marcilla/Nescafé/own-brand bean coffee rows lead to broad search results rather than fixed product ASINs.",
-      "champu.html": "Some direct ASINs plus broad search URLs; Pantene link is a generic 670 ml query.",
-      "cremas-solares-corporales.html": "Two rows are broad searches: Delial SPF50+ 300 ml and Nivea Protect & Bronze SPF30 270 ml.",
-      "detergente-1.html": "Brand/query-based URLs for detergent; do not specify pack/formula SKU.",
-      "pasta-dientes.html": "Pasta del Capitano and Colgate pack-of-two targets are broad searches.",
-      "cafe-capsula.html": "Capsule rows are broad search URLs, not exact ASINs."
+    "scope": "Focused second pass on electronica.html, hogar.html, aspirador.html, camaras.html, iphone.html, juegos.html and mascotas.html. Inspected live cards/targets first; tested nine named candidates across Amazon.es and AliExpress Spain. Only one passed exact-model, dedicated-page and SiteStripe checks.",
+    "pages_reviewed": {
+      "electronica.html": "25 Amazon links are search/category links rather than exact product ASINs; checked links/card names and no candidate was suitable for an exact item comparison in this batch.",
+      "hogar.html": "Three direct Amazon ASIN product cards (Tapo P110, Govee RGBIC 5 m, Xiaomi Robot Vacuum E10); exact candidates checked, none matched a dedicated exact AliExpress listing.",
+      "aspirador.html": "Four named robot-vacuum cards with Amazon short links (Roomba 115 Combo, Conga M90 Dark, Roborock QV 35A Set, Xiaomi H50). Xiaomi H50 exact match published; remaining candidate dispositions are recorded in exclusions.",
+      "camaras.html": "50 named camera cards still link to Amazon search results, not product ASINs; no exact-match publish based on unresolved Amazon destination.",
+      "iphone.html": "17 Amazon links mainly route to query results/categories and cover changing model/variant families; no fixed SKU candidate was promoted in this batch.",
+      "juegos.html": "Direct Pac-Man/Galaga Countercade Amazon targets returned zero usable Amazon CLI matches; exact lamp SKU is available at Amazon but AliExpress query produced no exact lamp.",
+      "mascotas.html": "Amazon targets are category/search queries across varied animal/species, sizes, food formulas and accessories; do not infer a fixed SKU or pack from them."
     },
-    "aliexpress_results": "Pantene search gave conditioner 1000 ml and a non-matching shampoo item; Colgate query showed a 12x75 ml pack, not 2-pack; Nespresso Altissio query surfaced reusable capsules/accessories; Delial query surfaced Ambre Solaire SPF50+ in 400/270 ml, not Delial 300 ml; Nivea Protect & Bronze surfaced SPF30 270 ml but ambiguous product title SPF20-30-50; Coosur query found several 5 L lines but Amazon query does not resolve exact line/SKU and seller provenance unconfirmed; Ariel Pods surfaced variant/pack-count mix, target and authenticity not pinned down.",
-    "publication": "No safe pair and no authenticated SiteStripe affiliate URL/image provenance were established. No product page change and no GitHub Pages build expected from this progress-only record."
+    "newly_published_product_pages_this_run": [
+      "aspirador.html"
+    ],
+    "published_comparison": {
+      "page": "aspirador.html",
+      "product": "Xiaomi Robot Vacuum H50, white/dark-grey variant, 10,000 Pa; official Xiaomi seller listing on AliExpress Spain.",
+      "amazon_product": "https://amzn.to/4cZPpjV resolves to Amazon.es H50 page for ASIN B0GHM34LVQ; title/model/power match verified.",
+      "aliexpress_product": "https://es.aliexpress.com/item/1005012324984194.html; Tienda Xiaomi España; dedicated product page verified, 4.8 rating, 21 sold, VAT included, free delivery from Spain and 30-day free returns at check; do not rely on static price.",
+      "site_stripe_tracking_id": "default",
+      "site_stripe_affiliate_link": "https://s.click.aliexpress.com/e/_c4reTlE9; browser redirect verified to the same AliExpress item ID 1005012324984194.",
+      "site_stripe_promo_image": "https://ae-pic-a1.aliexpress-media.com/kf/E2068d9249d8b4c47916fcdfba2c1e9a23.jpeg_350x350.jpeg; 350x350 image obtained from AliExpress SiteStripe and visually matches the H50 listing.",
+      "status": "published on aspirador.html; no static price, price/stock check date 2026-12-01, affiliate disclosure and links to both stores added."
+    },
+    "checked_but_excluded_this_batch": [
+      {
+        "page": "hogar.html",
+        "item": "TP-Link Tapo P110 (Amazon ASIN B09BFT7NZJ)",
+        "amazon_evidence": "Amazon.es CLI exact-title match: Tapo P110 Wi-Fi plug with energy monitoring.",
+        "aliexpress_search": "TP-Link Tapo P110 / TP-Link Tapo P110 smart plug",
+        "reason": "AliExpress Spain result page did not surface a dedicated exact P110 product; no verified exact SKU listing to promote."
+      },
+      {
+        "page": "hogar.html",
+        "item": "Govee RGBIC Pro 5 m LED strip (Amazon ASIN B09BN2PSR8)",
+        "amazon_evidence": "Amazon.es CLI exact-title match for the Govee 5 m RGBIC Pro strip.",
+        "aliexpress_search": "Govee RGBIC LED strip 5m / Govee 5m RGBIC Pro",
+        "reason": "AliExpress Spain surfaced no dedicated listing verifying the exact Govee RGBIC Pro SKU; generic LED strips are not an exact match."
+      },
+      {
+        "page": "hogar.html",
+        "item": "Xiaomi Robot Vacuum E10 (Amazon ASIN B0D5RK19KZ)",
+        "amazon_evidence": "Amazon.es CLI result identifies the Xiaomi Robot Vacuum E10.",
+        "aliexpress_search": "Xiaomi Robot Vacuum E10",
+        "reason": "AliExpress results included the newer/different Xiaomi H40, E10/E12 compatible brush cover and spare parts, but no exact E10 robot listing; excluded."
+      },
+      {
+        "page": "aspirador.html",
+        "item": "iRobot Roomba 115 Combo (Amazon ASIN B0GQVBWMN8; no AutoEmpty base)",
+        "amazon_evidence": "Amazon.es CLI exact title identifies Roomba 115 Combo.",
+        "aliexpress_search": "iRobot Roomba 115 Combo",
+        "reason": "AliExpress results were compatible Roomba 115/115 Combo+ spare-part listings (brushes, bag, mop, filter), not the robot unit; excluded."
+      },
+      {
+        "page": "aspirador.html",
+        "item": "Cecotec Conga M90 Dark",
+        "amazon_evidence": "Amazon.es exact-model search did not identify this named model; surfaced other Conga Y-series robots.",
+        "aliexpress_search": "Cecotec Conga M90 Dark",
+        "reason": "No exact M90 Dark robot listing surfaced; results were compatible parts for different Conga models and other Conga series; excluded."
+      },
+      {
+        "page": "aspirador.html",
+        "item": "Roborock QV 35A Set",
+        "amazon_evidence": "Amazon.es CLI exact query yielded no usable product result.",
+        "aliexpress_search": "Roborock QV 35A robot vacuum",
+        "reason": "AliExpress surfaced only QV 35A-compatible consumables/parts, not the robot set; no exact listing."
+      },
+      {
+        "page": "juegos.html",
+        "item": "Arcade1Up Pac-Man Countercade (Amazon ASIN B0C63SJG5R)",
+        "amazon_evidence": "Amazon.es CLI search returned zero products for exact model/ASIN query.",
+        "aliexpress_search": null,
+        "reason": "No usable Amazon product result; no AliExpress search pursued."
+      },
+      {
+        "page": "juegos.html",
+        "item": "Arcade1Up Galaga Countercade (Amazon ASIN B0BT2ZJXGK)",
+        "amazon_evidence": "Amazon.es CLI search returned zero products for exact model/ASIN query.",
+        "aliexpress_search": null,
+        "reason": "No usable Amazon product result; no AliExpress search pursued."
+      },
+      {
+        "page": "juegos.html",
+        "item": "Fizz Creations PAC-Man USB desk lamp (Amazon ASIN B0DJDH9ZMK)",
+        "amazon_evidence": "Amazon.es CLI exact-title/ASIN result identifies the Fizz Creations PAC-Man desk lamp.",
+        "aliexpress_search": "Fizz Creations PAC Man USB desk lamp",
+        "reason": "AliExpress showed no exact branded PAC-Man lamp; results were unrelated stationery and generic desk lights; excluded."
+      }
+    ],
+    "unchanged_scope": "No index.html, counters, canonical tags, unrelated links, styling, automation, Telegram content, or other site pages changed. Existing smartwatches.html OnePlus Watch 2 pilot untouched."
+  },
+  "candidate_pending_or_published": {
+    "page": "aspirador.html",
+    "product": "Xiaomi Robot Vacuum H50, white/dark-grey variant, 10,000 Pa; official Xiaomi seller listing on AliExpress Spain.",
+    "amazon_product": "https://amzn.to/4cZPpjV resolves to Amazon.es H50 page for ASIN B0GHM34LVQ; title/model/power match verified.",
+    "aliexpress_product": "https://es.aliexpress.com/item/1005012324984194.html; Tienda Xiaomi España; dedicated product page verified, 4.8 rating, 21 sold, VAT included, free delivery from Spain and 30-day free returns at check; do not rely on static price.",
+    "site_stripe_tracking_id": "default",
+    "site_stripe_affiliate_link": "https://s.click.aliexpress.com/e/_c4reTlE9; browser redirect verified to the same AliExpress item ID 1005012324984194.",
+    "site_stripe_promo_image": "https://ae-pic-a1.aliexpress-media.com/kf/E2068d9249d8b4c47916fcdfba2c1e9a23.jpeg_350x350.jpeg; 350x350 image obtained from AliExpress SiteStripe and visually matches the H50 listing.",
+    "status": "published on aspirador.html; no static price, price/stock check date 2026-12-01, affiliate disclosure and links to both stores added."
   }
 }
