@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T21:12:00+01:00",
+  "last_updated": "2026-12-01T21:16:00+01:00",
   "repository": "chollocesta/chollocesta.github.io",
   "branch": "main",
   "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
@@ -349,6 +349,20 @@
       "amazon_target": "https://www.amazon.es/dp/B09BFFNPX7?tag=chollocesta-21",
       "aliexpress_listing": "https://es.aliexpress.com/item/1005008048300776.html",
       "reason": "The dedicated AliExpress item is identified as LUNCAY, not INNELO, so it is excluded as an exact match; only published as a separate, clearly labelled category alternative, never represented as the Amazon item."
+    },
+    {
+      "page": "salud-ejercicio.html",
+      "item": "Mobiclinic adjustable dumbbell set 2–30 kg, Amazon ASIN B0CQP9F2J9",
+      "amazon_target": "https://www.amazon.es/dp/B0CQP9F2J9?tag=chollocesta-21",
+      "aliexpress_query": "https://es.aliexpress.com/w/wholesale-Mobiclinic-mancuernas-ajustables-20kg.html",
+      "reason": "No Mobiclinic listing surfaced. One generic 44 lb adjustable set was a possible category alternative, but its AliExpress Spain detail page did not expose verifiable product/seller/shipping/stock details and search showed only one left/one sale. No SiteStripe materials; excluded from publication."
+    },
+    {
+      "page": "salud-ejercicio.html",
+      "item": "Sunny Health & Fitness Mini Stepper with resistance bands, Amazon ASIN B08GYQFT5W",
+      "amazon_target": "https://www.amazon.es/dp/B08GYQFT5W?tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Sunny-Health-Fitness-mini-stepper-SF-S0978.html",
+      "reason": "Amazon target title confirmed; AliExpress Spain results showed unrelated products, no dedicated matching Sunny Health & Fitness mini-stepper. No candidate page or SiteStripe materials verified; not published."
     }
   ],
   "pages": [
@@ -667,8 +681,8 @@
   },
   "last_attempt_summary": {
     "date": "2026-12-01",
-    "time": "21:12 CET",
-    "result": "Checked one previously untested direct Amazon SKU in lavadoras-secadoras.html: Amazon ASIN B0CSDXCL71 resolves to Samsung WW90CGC04DTEEC 9 kg washer. Its exact AliExpress Spain search returned unrelated phones/tablet and no washer listing, so no product passed the publication requirements. No site HTML changed. Audit inventory remains 45 pages/804 Amazon occurrences; gatos.html is fully reviewed, 44 pages remain partial, none untouched."
+    "result": "Reviewed two previously unsearched direct Amazon ASINs on salud-ejercicio.html. The Mobiclinic 2-in-1 2–30 kg dumbbells and Sunny Health & Fitness mini-stepper were identified on live Amazon.es pages. Exact localized AliExpress searches found no brand/model matches; a generic 44 lb dumbbell set did not have enough dedicated-page/seller/stock/delivery evidence to qualify as a category alternative. No SiteStripe materials or site edits; audit progress only.",
+    "remaining": "45-page / 804-link catalogue remains incomplete: gatos.html is fully reviewed and 44 pages are partial. Continue auditing distinct unsearched direct ASINs; do not duplicate exclusions already in the log. Publish only after verifying a dedicated eligible AliExpress item page, precise model or explicitly labelled suitable alternative, Spain delivery/stock, seller information and SiteStripe affiliate URL/image."
   },
   "batch_2026_12_01_followup": {
     "scope": "Focused second pass on electronica.html, hogar.html, aspirador.html, camaras.html, iphone.html, juegos.html and mascotas.html. Inspected live cards/targets first; tested ten named candidates across Amazon.es and AliExpress Spain. One passed exact-model, dedicated-page and SiteStripe checks; nine were excluded.",
@@ -1328,5 +1342,36 @@
     "publication": "No product changes. Existing Amazon content, canonical URLs, counters and legal/disclosure material were left untouched.",
     "audit_status": "Inventory unchanged: 45 pages / 804 Amazon-link occurrences; 44 partially reviewed, gatos.html fully reviewed, 0 untouched. lavadoras-secadoras.html remains partial.",
     "next": "Continue on a different unsearched direct-SKU candidate. Avoid rechecking the same Samsung appliance or candidates already excluded in preserved history. Publish only if a dedicated AliExpress Spain item page, Spain stock/delivery, exact model or transparently labelled permitted category alternative, affiliate-eligible SiteStripe URL and official item-identical image are all verified."
+  },
+  "manual_batch_2026_12_01_2116": {
+    "scope": "Bounded follow-up on two previously unsearched direct Amazon ASINs on the still-partial health exercise page. Both Amazon Spain destinations were opened and verified against their product titles. Two focused Spain-localized AliExpress searches found no exact branded/model listing. One generic dumbbell result was opened as a possible category substitute but the detail page did not expose enough verifiable model/seller/shipping/stock data; it was not published. No product HTML was edited.",
+    "pages_reviewed": [
+      {
+        "page": "salud-ejercicio.html",
+        "inventory_amazon_occurrences": 5,
+        "review_status": "partial; selected two of five direct product cards; no full-page review claimed.",
+        "items": [
+          {
+            "item": "Mobiclinic adjustable dumbbell set, 2-in-1, 2–30 kg (Amazon ASIN B0CQP9F2J9)",
+            "amazon_target": "https://www.amazon.es/dp/B0CQP9F2J9?tag=chollocesta-21",
+            "amazon_evidence": "Opened live Amazon.es page; title identifies Mobiclinic adjustable 2-in-1 dumbbells, selectable weight range 2–30 kg, padded extension bar and anti-slip nuts.",
+            "aliexpress_query": "https://es.aliexpress.com/w/wholesale-Mobiclinic-mancuernas-ajustables-20kg.html",
+            "aliexpress_result": "No Mobiclinic-branded product was surfaced. The localized results included generic products, among them an advertised 44 lb (about 20 kg) multi-function adjustable set (item 1005013717702279), but this does not establish the same brand/model or contents. Its dedicated Spain page opened with no usable product detail content; seller, chosen weight/contents, delivery to Spain, stock status and affiliate eligibility could not be confirmed. The search card indicated only one remaining and one sale; not sufficient as a dependable recommendation.",
+            "disposition": "No exact match; generic category alternative not published because the dedicated page and seller/variant/stock/delivery could not be verified and available-supply signal was weak. No SiteStripe link/image generated."
+          },
+          {
+            "item": "Sunny Health & Fitness Mini Stepper with resistance bands (Amazon ASIN B08GYQFT5W)",
+            "amazon_target": "https://www.amazon.es/dp/B08GYQFT5W?tag=chollocesta-21",
+            "amazon_evidence": "Opened live Amazon.es page; title confirms Sunny Health & Fitness Mini Stepper with resistance bands, height adjustment and LCD; the active Amazon listing showed stock and Amazon as seller, though this was not added to the site.",
+            "aliexpress_query": "https://es.aliexpress.com/w/wholesale-Sunny-Health-Fitness-mini-stepper-SF-S0978.html",
+            "aliexpress_result": "The Spain-localized AliExpress search did not surface a dedicated Sunny Health & Fitness SF-S0978 mini-stepper. Visible matches were unrelated goods (including an ab wheel, a smart band, resistance-band accessory listings and small construction equipment), not this stepper.",
+            "disposition": "No exact item or suitable verifiable category substitute identified. Search-results-only leads cannot establish an item page, Spain deliverability, stock, seller provenance, SiteStripe eligibility or official image. No affiliate materials generated; not published."
+          }
+        ]
+      }
+    ],
+    "publication": "No product HTML changes. Existing Amazon cards, canonical URL, page counter, disclosure and legal links remain unchanged.",
+    "audit_status": "Inventory unchanged: 45 product pages / 804 Amazon-link occurrences; 44 partially reviewed, gatos.html fully reviewed, 0 untouched. salud-ejercicio.html remains partial.",
+    "next": "Continue with a different not-yet-searched direct ASIN; do not repeat the stepper or Mobiclinic comparisons. Publish only after a dedicated AliExpress Spain product page, exact target or clearly-labelled suitable category substitute, verifiable seller and variant, Spain shipping/stock, SiteStripe link and matching official image are all confirmed."
   }
 }
