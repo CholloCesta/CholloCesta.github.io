@@ -1,0 +1,60 @@
+name: AliExpress - Oferta diaria para CholloCesta
+
+on:
+  # La programación está pausada hasta probar la API y revisar un primer producto.
+  # schedule:
+  #   - cron: '15 8 * * *' # 09:15 invierno / 10:15 verano en España peninsular
+  workflow_dispatch:
+    inputs:
+      publish_to_telegram:
+        description: 'Publicar en Telegram (desmarcado = prueba sin publicar)'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aliexpress-chollocesta-daily
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
+      ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
+      ALIEXPRESS_TRACKING_ID: ${{ secrets.ALIEXPRESS_TRACKING_ID }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: '@CholloCesta'
+      MIN_DISCOUNT_PERCENT: '25'
+      MIN_RECENT_SALES: '20'
+      MIN_POSITIVE_RATE: '90'
+      PUBLISH_TO_TELEGRAM: ${{ github.event_name == 'schedule' || inputs.publish_to_telegram }}
+    steps:
+      - name: Obtener el repositorio
+        uses: actions/checkout@v4
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Instalar dependencias
+        run: python -m pip install requests python-aliexpress-api==3.1.0
+      - name: Buscar y verificar una oferta
+        run: python scripts/aliexpress_telegram.py
+      - name: Guardar los datos para la tarjeta de la web
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          if [ ! -f data/aliexpress/latest.json ]; then
+            echo 'Prueba sin cambios para guardar'
+            exit 0
+          fi
+          git add data/aliexpress/latest.json data/aliexpress/posted.json
+          if git diff --cached --quiet; then
+            echo 'Sin datos nuevos que guardar'
+          else
+            git commit -m 'chore(affiliate): actualizar oferta AliExpress verificada'
+            git push
+          fi
