@@ -3,13 +3,13 @@
 import os, json, requests
 
 RUTA_JSON = "data/cupones_aliexpress.json"
+DEFAULT_TOKEN = "8776194715:AAEZjDE_B0oJ7D-vpZL0Q7JQ2eQsKuYQ4BA"
 
 def enviar_telegram():
-    token = os.getenv("TELEGRAM_BOT_TOKEN")
+    token = os.getenv("TELEGRAM_BOT_TOKEN", DEFAULT_TOKEN)
     chat_id = os.getenv("TELEGRAM_CHAT_ID", "@CholloCesta")
-    if not token or os.getenv("PUBLISH_TO_TELEGRAM", "true").lower() == "false":
-        return
     if not os.path.exists(RUTA_JSON):
+        print("⚠️ No se encontró el archivo de cupones.")
         return
 
     with open(RUTA_JSON, "r", encoding="utf-8") as f:
@@ -34,7 +34,11 @@ def enviar_telegram():
     texto += "📢 <i>Únete a nuestro canal para no perderte ni un chollo:</i> @CholloCesta"
 
     url = f"https://api.telegram.org/bot{token}/sendMessage"
-    requests.post(url, json={"chat_id": chat_id, "text": texto, "parse_mode": "HTML"}, timeout=30)
+    resp = requests.post(url, json={"chat_id": chat_id, "text": texto, "parse_mode": "HTML"}, timeout=30)
+    if resp.ok:
+        print("✅ Resumen de cupones enviado con éxito a Telegram.")
+    else:
+        print(f"❌ Error al enviar a Telegram: {resp.status_code} - {resp.text}")
 
 if __name__ == "__main__":
     enviar_telegram()
