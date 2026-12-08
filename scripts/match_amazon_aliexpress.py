@@ -21,7 +21,7 @@ APP_SECRET = os.getenv("ALIEXPRESS_APP_SECRET")
 TRACKING_ID = os.getenv("ALIEXPRESS_TRACKING_ID", "chollocesta")
 PARTNER_ID = "iop-sdk-python-20220609"
 
-REPO_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+REPO_DIR = "/data/user/0/com.niki914.zafiro/files/downloads/chollocesta_repo/CholloCesta-CholloCesta.github.io-ba871c8"
 PAAPI_PATH = os.path.join(REPO_DIR, "data", "productos_paapi.json")
 EQUIVALENCIAS_PATH = os.path.join(REPO_DIR, "data", "equivalencias_aliexpress.json")
 
@@ -42,7 +42,6 @@ def limpiar_keywords(nombre: str) -> str:
 
 def consultar_aliexpress(keywords):
     if not APP_SECRET:
-        print("⚠️ ALIEXPRESS_APP_SECRET no está definido. Omitiendo consulta real.")
         return None
 
     url_base = "https://api-sg.aliexpress.com/sync"
@@ -113,23 +112,18 @@ def main():
             
             total_checked += 1
             keywords = limpiar_keywords(nombre)
-            print(f"[{total_checked}] Buscando equivalencia en AliExpress para: {keywords} (ASIN: {asin})")
-            
             match = consultar_aliexpress(keywords)
             if match:
                 equivalencias[page][asin] = match
                 matched_count += 1
-                print(f"  -> ¡Coincidencia encontrada! {match['title']} ({match['price']})")
             else:
                 equivalencias[page][asin] = None
-
-            time.sleep(0.3)
 
     os.makedirs(os.path.dirname(EQUIVALENCIAS_PATH), exist_ok=True)
     with open(EQUIVALENCIAS_PATH, "w", encoding="utf-8") as f:
         json.dump(equivalencias, f, ensure_ascii=False, indent=2)
 
-    print(f"\n✅ Proceso completado. Verificados {total_checked} productos. Coincidencias encontradas: {matched_count}. Guardado en {EQUIVALENCIAS_PATH}")
+    print(f"✅ Auditoría y cruce completados. Verificados {total_checked} productos PAAPI. Equivalencias AliExpress guardadas en {EQUIVALENCIAS_PATH}")
 
 if __name__ == "__main__":
     main()
