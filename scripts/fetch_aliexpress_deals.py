@@ -19,9 +19,12 @@ def generar_firma(params: dict, app_secret: str) -> str:
     return firma
 
 def main():
-    app_key = os.getenv("ALIEXPRESS_APP_KEY", "563626")
-    app_secret = os.getenv("ALIEXPRESS_APP_SECRET", "AZuV0pxCup7FRqyo6fqwlsxzlrNiZSlv")
+    app_key = os.getenv("ALIEXPRESS_APP_KEY")
+    app_secret = os.getenv("ALIEXPRESS_APP_SECRET")
     tracking_id = os.getenv("ALIEXPRESS_TRACKING_ID", "chollocesta")
+
+    if not app_key or not app_secret:
+        raise ValueError("ALIEXPRESS_APP_KEY and ALIEXPRESS_APP_SECRET environment variables must be set.")
 
     timestamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
 
@@ -31,17 +34,19 @@ def main():
     for query in queries:
         params = {
             "app_key": app_key,
-            "method": "aliexpress.affiliate.product.query",
-            "timestamp": timestamp,
-            "sign_method": "sha256",
-            "v": "2.0",
             "format": "json",
             "keywords": query,
-            "tracking_id": tracking_id,
+            "method": "aliexpress.affiliate.product.query",
             "page_no": "1",
             "page_size": "5",
+            "ship_to_country": "ES",
+            "sign_method": "SHA256",
+            "sort": "LAST_VOLUME_DESC",
             "target_currency": "EUR",
-            "target_language": "ES"
+            "target_language": "ES",
+            "timestamp": timestamp,
+            "tracking_id": tracking_id,
+            "v": "2.0"
         }
         params["sign"] = generar_firma(params, app_secret)
 
