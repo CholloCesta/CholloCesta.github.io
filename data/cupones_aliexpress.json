@@ -1,14 +1,23 @@
 {
-  "updated_at": "2026-12-08T16:59:22+00:00",
+  "updated_at": "2026-12-08T20:24:17+00:00",
   "cupones_hoy": [
     {
-      "code": "AECHOLLO5",
-      "discount": "5 € de descuento",
-      "conditions": "En pedidos superiores a 39 € (Todo AliExpress España)",
+      "code": "AECHOLLO3",
+      "discount": "3 € de descuento",
+      "conditions": "En pedidos superiores a 19 € (Todo AliExpress España)",
       "valid_until": "31/12/2026",
       "updated_date": "08/12/2026",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
-      "category": "General / Ahorro"
+      "category": "Ahorro Exprés"
+    },
+    {
+      "code": "AECHOLLO5",
+      "discount": "5 € de descuento",
+      "conditions": "En pedidos superiores a 39 € (Todo AliExpress)",
+      "valid_until": "31/12/2026",
+      "updated_date": "08/12/2026",
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
+      "category": "General"
     },
     {
       "code": "AECHOLLO10",
@@ -20,6 +29,15 @@
       "category": "Tecnología"
     },
     {
+      "code": "AECHOLLO15",
+      "discount": "15 € de descuento",
+      "conditions": "En pedidos superiores a 99 € (Selección Elección)",
+      "valid_until": "31/12/2026",
+      "updated_date": "08/12/2026",
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
+      "category": "Top Ventas"
+    },
+    {
       "code": "AECHOLLO20",
       "discount": "20 € de descuento",
       "conditions": "En pedidos superiores a 139 € (Smartphones y Tablets)",
@@ -27,9 +45,45 @@
       "updated_date": "08/12/2026",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
       "category": "Smartphones"
+    },
+    {
+      "code": "AECHOLLO30",
+      "discount": "30 € de descuento",
+      "conditions": "En pedidos superiores a 199 € (Electrónica Premium)",
+      "valid_until": "31/12/2026",
+      "updated_date": "08/12/2026",
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
+      "category": "Premium"
+    },
+    {
+      "code": "TECHES5",
+      "discount": "5 € de descuento",
+      "conditions": "En accesorios y gadgets tecnológicos superiores a 45 €",
+      "valid_until": "31/12/2026",
+      "updated_date": "08/12/2026",
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
+      "category": "Gadgets"
+    },
+    {
+      "code": "TECHES12",
+      "discount": "12 € de descuento",
+      "conditions": "En audio, smartwatches y gaming superiores a 89 €",
+      "valid_until": "31/12/2026",
+      "updated_date": "08/12/2026",
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
+      "category": "Gaming & Audio"
     }
   ],
   "cupones_espana": [
+    {
+      "code": "ESAE10",
+      "discount": "10 € de descuento",
+      "conditions": "En compras de más de 79 € con Envío Local desde España (3-5 días)",
+      "valid_until": "31/12/2026",
+      "updated_date": "08/12/2026",
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
+      "category": "Envío España"
+    },
     {
       "code": "ESAE20",
       "discount": "20 € de descuento",
@@ -40,13 +94,22 @@
       "category": "Envío España"
     },
     {
-      "code": "ESAE50",
-      "discount": "50 € de descuento",
-      "conditions": "En compras de más de 299 € en almacén europeo / España",
+      "code": "ESAE35",
+      "discount": "35 € de descuento",
+      "conditions": "En compras de más de 200 € en almacén España / Europa",
       "valid_until": "31/12/2026",
       "updated_date": "08/12/2026",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
-      "category": "Gran Electrodoméstico / Tech"
+      "category": "Almacén UE"
+    },
+    {
+      "code": "ESAE50",
+      "discount": "50 € de descuento",
+      "conditions": "En compras de más de 299 € en gran electrodoméstico y TV (Envío España)",
+      "valid_until": "31/12/2026",
+      "updated_date": "08/12/2026",
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
+      "category": "Gran Electro"
     }
   ]
 }
