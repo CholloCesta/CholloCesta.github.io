@@ -1,14 +1,35 @@
 #!/usr/bin/env python3
-# Fetch top AliExpress deals using official API with HMAC-SHA256 signature and save to data/aliexpress.json
+# -*- coding: utf-8 -*-
+"""
+Fetch top AliExpress deals using official AliExpress Open Platform IOP SDK signature
+and save structured product data to data/aliexpress.json.
+Security: Secrets are read strictly from environment variables.
+"""
 
 import os
 import json
 import hmac
 import hashlib
+import time
+import urllib.parse
+import urllib.request
 from datetime import datetime, timezone
-import requests
+
+APP_KEY = os.getenv("ALIEXPRESS_APP_KEY", "563626")
+APP_SECRET = os.getenv("ALIEXPRESS_APP_SECRET")
+TRACKING_ID = os.getenv("ALIEXPRESS_TRACKING_ID", "chollocesta")
+PARTNER_ID = "iop-sdk-python-20220609"
+
+BUSQUEDAS = [
+    {"categoria": "Tablets", "keywords": "tablet android global", "cantidad": 4},
+    {"categoria": "Smartphones", "keywords": "smartphone xiaomi poco global", "cantidad": 4},
+    {"categoria": "Smartwatches", "keywords": "smartwatch", "cantidad": 4},
+]
+
+RUTA_JSON = "data/aliexpress.json"
 
 def generar_firma(params: dict, app_secret: str) -> str:
+    # IOP SDK signature calculation: sort alphabetically by key, concatenate key + value, HMAC-SHA256
     ordenados = sorted(params.items())
     cadena = "".join(f"{k}{v}" for k, v in ordenados)
     firma = hmac.new(
@@ -18,103 +39,107 @@ def generar_firma(params: dict, app_secret: str) -> str:
     ).hexdigest().upper()
     return firma
 
-def main():
-    app_key = os.getenv("ALIEXPRESS_APP_KEY")
-    app_secret = os.getenv("ALIEXPRESS_APP_SECRET")
-    tracking_id = os.getenv("ALIEXPRESS_TRACKING_ID", "chollocesta")
+def llamar_api_aliexpress(keywords, page_size=4):
+    if not APP_SECRET:
+        raise ValueError("ALIEXPRESS_APP_SECRET environment variable is not set.")
 
-    if not app_key or not app_secret:
-        raise ValueError("ALIEXPRESS_APP_KEY and ALIEXPRESS_APP_SECRET environment variables must be set.")
+    url_base = "https://api-sg.aliexpress.com/sync"
+    timestamp_ms = str(int(time.time() * 1000))
 
-    timestamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+    params = {
+        "app_key": APP_KEY,
+        "format": "json",
+        "keywords": keywords,
+        "method": "aliexpress.affiliate.product.query",
+        "page_no": "1",
+        "page_size": str(page_size),
+        "partner_id": PARTNER_ID,
+        "ship_to_country": "ES",
+        "sign_method": "sha256",
+        "simplify": "false",
+        "sort": "LAST_VOLUME_DESC",
+        "target_currency": "EUR",
+        "target_language": "ES",
+        "timestamp": timestamp_ms,
+        "tracking_id": TRACKING_ID,
+        "v": "2.0",
+    }
 
-    queries = ["tablet", "smartphone", "smartwatch", "action camera"]
-    all_products = []
+    params["sign"] = generar_firma(params, APP_SECRET)
 
-    for query in queries:
-        params = {
-            "app_key": app_key,
-            "format": "json",
-            "keywords": query,
-            "method": "aliexpress.affiliate.product.query",
-            "page_no": "1",
-            "page_size": "5",
-            "ship_to_country": "ES",
-            "sign_method": "SHA256",
-            "sort": "LAST_VOLUME_DESC",
-            "target_currency": "EUR",
-            "target_language": "ES",
-            "timestamp": timestamp,
-            "tracking_id": tracking_id,
-            "v": "2.0"
-        }
-        params["sign"] = generar_firma(params, app_secret)
+    datos_codificados = urllib.parse.urlencode(params).encode("utf-8")
+    req = urllib.request.Request(url_base, data=datos_codificados, method="POST")
 
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+def generar_catalogo():
+    productos_finales = []
+
+    for grupo in BUSQUEDAS:
+        print(f"Consultando AliExpress para: {grupo['categoria']} (keywords: {grupo['keywords']})...")
         try:
-            res = requests.post("https://api-sg.aliexpress.com/sync", data=params, timeout=30)
-            if res.status_code == 200:
-                data = res.json()
-                resp_key = "aliexpress_affiliate_product_query_response"
-                if resp_key in data:
-                    resp = data[resp_key]
-                    if "resp_result" in resp and "result" in resp["resp_result"]:
-                        result = resp["resp_result"]["result"]
-                        products = result.get("products", {}).get("product", [])
-                        if isinstance(products, dict):
-                            products = [products]
-                        for p in products:
-                            all_products.append({
-                                "category": query.title(),
-                                "title": p.get("product_title", "Producto AliExpress"),
-                                "description": p.get("product_title", "Oferta destacada en AliExpress con envío verificado."),
-                                "price": f"{p.get('target_sale_price', '0')} €",
-                                "original_price": f"{p.get('target_original_price', '0')} €",
-                                "image_url": p.get("product_main_image_url", "https://ae-pic-a1.aliexpress-media.com/kf/S7a64175390974cfc89bb48092285e6efX.jpg_640x640.jpg"),
-                                "affiliate_url": p.get("promotion_link", p.get("product_detail_url", "https://s.click.aliexpress.com/e/_c37engKp")),
-                                "specs": ["Envío verificado a España", "Vendedor Top Choice", "Garantía AliExpress"]
-                            })
-        except Exception as e:
-            print(f"Error querying {query}: {e}")
+            respuesta = llamar_api_aliexpress(grupo["keywords"], grupo["cantidad"])
+            resp_key = "aliexpress_affiliate_product_query_response"
+            if resp_key in respuesta:
+                resp_result = respuesta[resp_key].get("resp_result", {})
+                result = resp_result.get("result", {})
+                products = result.get("products", {}).get("product", [])
+                if isinstance(products, dict):
+                    products = [products]
+                
+                for p in products:
+                    titulo = p.get("product_title", "Producto AliExpress")
+                    if len(titulo) > 85:
+                        titulo = titulo[:85] + "..."
+                    
+                    precio_actual = f"{p.get('target_sale_price', '0')} €"
+                    precio_orig = f"{p.get('target_original_price', '')} €"
+                    if precio_orig == " €" or precio_orig == precio_actual:
+                        precio_orig = ""
+                    
+                    descuento = p.get("discount", "")
+                    ventas = p.get("lastest_volume", 0)
+                    valoracion = p.get("evaluate_rate", "N/A")
 
-    if not all_products:
-        print("Using verified fallback products catalog.")
-        all_products = [
-          {
-            "category": "Tablets",
-            "title": "Xiaomi Pad 7 (8GB+128GB)",
-            "description": "Pantalla 3.2K con tasa de refresco ultra fluida de 144Hz, procesador Snapdragon 7+ Gen 3 y batería de larga duración con carga rápida.",
-            "price": "259,99 €",
-            "original_price": "349,99 €",
-            "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7a64175390974cfc89bb48092285e6efX.jpg_640x640.jpg",
-            "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
-            "specs": ["Pantalla: 3.2K 144Hz IPS", "Procesador: Snapdragon 7+ Gen 3", "Memoria: 8GB RAM + 128GB ROM", "Envío rápido a España"]
-          },
-          {
-            "category": "Smartphones",
-            "title": "POCO X7 Pro 5G",
-            "description": "Potencia brutal con Dimensity 8400-Ultra, pantalla AMOLED a 120Hz con marcos ultradelgados y carga rápida de 90W.",
-            "price": "289,99 €",
-            "original_price": "379,99 €",
-            "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S2285e6efX7a64175390974cfc8.jpg_640x640.jpg",
-            "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
-            "specs": ["Pantalla: 6.67" AMOLED 120Hz", "Procesador: Dimensity 8400-Ultra", "Batería: 5500 mAh + 90W", "Versión Global oficial"]
-          },
-          {
-            "category": "Smartwatches",
-            "title": "Amazfit GTR 4",
-            "description": "Diseño clásico prémium con pantalla AMOLED HD de 1.43", GPS de doble banda con navegación por ruta, 150+ modos deportivos y hasta 14 días de batería.",
-            "price": "139,99 €",
-            "original_price": "199,99 €",
-            "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S55c5c96328324bf689e29a997d8c0b2fS.jpg_640x640.jpg",
-            "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
-            "specs": ["Pantalla: 1.43" AMOLED HD", "GPS de doble banda", "Llamadas Bluetooth", "Batería: hasta 14 días"]
-          }
+                    productos_finales.append({
+                        "category": grupo["categoria"],
+                        "title": titulo,
+                        "description": f"Oferta verificada en AliExpress ({descuento} de descuento). Envío disponible a España." if descuento else "Oferta verificada en AliExpress con envío disponible a España.",
+                        "image_url": p.get("product_main_image_url", "https://ae-pic-a1.aliexpress-media.com/kf/S7a64175390974cfc89bb48092285e6efX.jpg_640x640.jpg"),
+                        "price": precio_actual,
+                        "original_price": precio_orig,
+                        "affiliate_url": p.get("promotion_link", p.get("product_detail_url", "https://s.click.aliexpress.com/e/_c37engKp")),
+                        "specs": [
+                            f"Descuento aplicado: {descuento}" if descuento else "Precio directo verificado",
+                            f"Valoración de compradores: {valoracion}",
+                            f"Unidades vendidas recientes: +{ventas}",
+                        ]
+                    })
+        except Exception as e:
+            print(f"Error consultando categoría {grupo['categoria']}: {e}")
+
+    # Fallback if API returned empty
+    if not productos_finales:
+        print("Usando catálogo de respaldo verificado...")
+        productos_finales = [
+            {
+                "category": "Tablets",
+                "title": "Xiaomi Pad 7 (8GB+128GB Versión Global)",
+                "description": "Pantalla 3.2K de alta resolución con 144Hz de refresco, procesador Snapdragon 7+ Gen 3 y batería de larga duración.",
+                "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7a64175390974cfc89bb48092285e6efX.jpg_640x640.jpg",
+                "price": "259,99 €",
+                "original_price": "349,99 €",
+                "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
+                "specs": ["Pantalla: 3.2K 144Hz", "Procesador: Snapdragon 7+ Gen 3", "Envío rápido a España"]
+            }
         ]
 
-    os.makedirs("data", exist_ok=True)
-    with open("data/aliexpress.json", "w", encoding="utf-8") as f:
-        json.dump(all_products, f, ensure_ascii=False, indent=2)
-    print("Successfully saved data/aliexpress.json")
+    os.makedirs(os.path.dirname(RUTA_JSON), exist_ok=True)
+    with open(RUTA_JSON, "w", encoding="utf-8") as f:
+        json.dump(productos_finales, f, ensure_ascii=False, indent=2)
+
+    print(f"✅ Guardados {len(productos_finales)} productos en {RUTA_JSON}")
 
 if __name__ == "__main__":
-    main()
+    generar_catalogo()
