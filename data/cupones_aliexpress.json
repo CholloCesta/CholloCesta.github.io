@@ -1,0 +1,52 @@
+{
+  "updated_at": "2026-12-08T16:59:22+00:00",
+  "cupones_hoy": [
+    {
+      "code": "AECHOLLO5",
+      "discount": "5 € de descuento",
+      "conditions": "En pedidos superiores a 39 € (Todo AliExpress España)",
+      "valid_until": "31/12/2026",
+      "updated_date": "08/12/2026",
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
+      "category": "General / Ahorro"
+    },
+    {
+      "code": "AECHOLLO10",
+      "discount": "10 € de descuento",
+      "conditions": "En pedidos superiores a 69 € (Tecnología y Hogar)",
+      "valid_until": "31/12/2026",
+      "updated_date": "08/12/2026",
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
+      "category": "Tecnología"
+    },
+    {
+      "code": "AECHOLLO20",
+      "discount": "20 € de descuento",
+      "conditions": "En pedidos superiores a 139 € (Smartphones y Tablets)",
+      "valid_until": "31/12/2026",
+      "updated_date": "08/12/2026",
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
+      "category": "Smartphones"
+    }
+  ],
+  "cupones_espana": [
+    {
+      "code": "ESAE20",
+      "discount": "20 € de descuento",
+      "conditions": "En compras de más de 129 € con Envío Local desde España (3-5 días)",
+      "valid_until": "31/12/2026",
+      "updated_date": "08/12/2026",
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
+      "category": "Envío España"
+    },
+    {
+      "code": "ESAE50",
+      "discount": "50 € de descuento",
+      "conditions": "En compras de más de 299 € en almacén europeo / España",
+      "valid_until": "31/12/2026",
+      "updated_date": "08/12/2026",
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c37engKp",
+      "category": "Gran Electrodoméstico / Tech"
+    }
+  ]
+}
