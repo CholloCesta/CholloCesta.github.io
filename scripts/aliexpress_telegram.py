@@ -231,6 +231,7 @@ def publish_photo(offer: dict) -> None:
         "Ahora: <b>{sale}</b> · <b>−{discount}%</b>\n\n"
         "📦 Precio y entrega pueden variar según variante y dirección. Comprueba el total final en AliExpress.\n"
         "🔗 <a href=\"{link}\">Ver oferta en AliExpress</a>\n\n"
+        "📲 <b>Únete a nuestro canal de chollos:</b> https://t.me/CholloCesta\n\n"
         "<i>Enlace de afiliado: CholloCesta puede recibir una comisión si compras, sin coste adicional para ti.</i>"
     ).format(
         title=html.escape(offer["title"]),
