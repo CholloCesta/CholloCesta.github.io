@@ -1,0 +1,1501 @@
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-01T21:39:00+01:00",
+  "repository": "chollocesta/chollocesta.github.io",
+  "branch": "main",
+  "scope": "Manual comparison of existing Amazon product links against exact matching AliExpress items, with AliExpress SiteStripe affiliate links and SiteStripe promotional image URLs. No broad or approximate matches.",
+  "progress_summary": {
+    "product_pages_in_inventory": 45,
+    "amazon_links_in_inventory": 804,
+    "newly_published_product_pages_this_run": [
+      "aspirador.html",
+      "salud-sueno-hogar.html"
+    ],
+    "fully_audited_pages_this_run": [
+      "gatos.html"
+    ],
+    "partially_reviewed_pages_this_run": [
+      "aceite-oliva.html",
+      "altavoces-bluetooth.html",
+      "cafe-1.html",
+      "cafe-capsula.html",
+      "camaras.html",
+      "champu.html",
+      "cremas-solares-corporales.html",
+      "detergente-1.html",
+      "iluminacion.html",
+      "informatica.html",
+      "iphone.html",
+      "moviles.html",
+      "pasta-dientes.html",
+      "secadores.html",
+      "smartwatches.html",
+      "electronica.html",
+      "hogar.html",
+      "aspirador.html",
+      "juegos.html",
+      "mascotas.html",
+      "libreria.html",
+      "perros.html",
+      "regalos.html",
+      "salud-ejercicio.html",
+      "alisado-pelo.html",
+      "belleza.html",
+      "chollocesta_electronica.html",
+      "cuidado-facial.html",
+      "entrenamiento-en-casa-fitness.html",
+      "lavadoras-secadoras.html",
+      "lavavajillas-1.html",
+      "limpiar-lavadora.html",
+      "belleza-serums.html",
+      "black-friday-anticipado.html",
+      "consumibles.html",
+      "ofertas.html",
+      "regalos-san-valentin.html",
+      "salud-piel-unas.html",
+      "salud-sueno-hogar.html",
+      "salud.html",
+      "salud-espalda.html",
+      "serums-faciales.html",
+      "tecnologia.html",
+      "valoraciones.html"
+    ],
+    "newly_published_alternative_pages_this_run": [
+      "entrenamiento-en-casa-fitness.html",
+      "salud-espalda.html",
+      "salud-sueno-hogar.html"
+    ]
+  },
+  "existing_pilot_not_to_duplicate": {
+    "page": "smartwatches.html",
+    "product": "OnePlus Watch 2, black steel variant; affiliate/Ad links previously published by main agent",
+    "amazon_link": "https://link.amazon/B0cBo73g6",
+    "aliexpress_affiliate_link": "https://s.click.aliexpress.com/e/_c37engKp",
+    "image": "AliExpress SiteStripe material",
+    "status": "pre-existing pilot; verified live at https://chollocesta.github.io/smartwatches.html; do not duplicate"
+  },
+  "checked_but_excluded_this_run": [
+    {
+      "page": "smartwatches.html",
+      "item": "Xiaomi Redmi Watch 4",
+      "amazon_target": "https://www.amazon.es/dp/B0CTHW9WR2?tag=chollocesta-21",
+      "reason": "Amazon product URL returned 404; no match published."
+    },
+    {
+      "page": "smartwatches.html",
+      "item": "Amazfit Active",
+      "amazon_target": "https://www.amazon.es/dp/B0CKZ73L2R?tag=chollocesta-21",
+      "reason": "Amazon product URL returned 404; no match published."
+    },
+    {
+      "page": "smartwatches.html",
+      "item": "OnePlus Watch 2 / OnePlus Watch 4 combined legacy card",
+      "amazon_target": "https://www.amazon.es/dp/B0CVX7C39H?tag=chollocesta-21",
+      "reason": "Target known to return 404 (reported in task); model card combines different model names; exact Amazon destination must be repaired and variant confirmed before any AliExpress match."
+    },
+    {
+      "page": "smartwatches.html",
+      "item": "Huawei Watch GT 4 (46mm / 41mm) combined card",
+      "amazon_target": "https://www.amazon.es/dp/B0CFZ9K195?tag=chollocesta-21",
+      "reason": "Amazon product URL returned 404 and card combines two sizes; cannot establish exact model/variant link."
+    },
+    {
+      "page": "smartwatches.html",
+      "item": "Amazfit Balance",
+      "amazon_target": "https://www.amazon.es/dp/B0CFR4NFXH?tag=chollocesta-21",
+      "reason": "Amazon product URL returned 404; no match published."
+    },
+    {
+      "page": "altavoces-bluetooth.html",
+      "item": "JBL Flip 6",
+      "reason": "Initial AliExpress search result inspected surfaced JBL Flip 5, not exact Flip 6; excluded rather than match near variant."
+    },
+    {
+      "page": "secadores.html",
+      "item": "Remington Ionic Dry 2200, model D3198, Amazon ASIN B08DJ18C85",
+      "amazon_target": "https://www.amazon.es/dp/B08DJ18C85?tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Remington-Ionic-Dry-2200-D3198.html",
+      "reason": "Amazon target resolves to Remington Ionic Dry 2200 D3198. AliExpress exact-model search page returned a search results page but no exact D3198 product listing was identified; did not substitute other Remington dryers or generic lookalikes."
+    },
+    {
+      "page": "altavoces-bluetooth.html",
+      "item": "JBL Flip 6",
+      "amazon_target": "https://www.amazon.es/s?k=JBL+Flip+6+altavoz&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-JBL-Flip-6-altavoz.html",
+      "reason": "Amazon destination is a search query, not a product page/ASIN. AliExpress exact query did not surface a verifiable Flip 6 product; initial surfaced match was JBL Flip 5 / accessories, so not an exact match."
+    },
+    {
+      "page": "altavoces-bluetooth.html",
+      "item": "Anker Soundcore 3",
+      "amazon_target": "https://www.amazon.es/s?k=Anker+Soundcore+3+altavoz&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Anker-Soundcore-3-altavoz.html",
+      "reason": "Amazon destination is a broad search query, not a product page/ASIN. AliExpress result page first items were OnePlus/CMF/realme earbuds and unrelated speakers/accessories; no Soundcore 3 product was surfaced. No lookalike accepted."
+    },
+    {
+      "page": "moviles.html",
+      "item": "Xiaomi Redmi Note 13 Pro",
+      "amazon_target": "https://www.amazon.es/s?k=Xiaomi+Redmi+Note+13+Pro&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Xiaomi-Redmi-Note-13-Pro.html",
+      "reason": "Amazon destination is a search-results URL, not a product SKU/variant. AliExpress Spain search results contained unrelated newer Redmi/POCO/HONOR/Google models; no Redmi Note 13 Pro product page was shown, despite an official Xiaomi store banner, so no exact item match."
+    },
+    {
+      "page": "smartwatches.html",
+      "item": "Samsung Galaxy Watch7 40 mm Bluetooth (green), Amazon listing B0D47MNKJF; AliExpress search result said 44 mm",
+      "amazon_target": "https://www.amazon.es/dp/B0D47MNKJF",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Samsung-Galaxy-Watch7-40mm-original.html",
+      "reason": "Amazon CLI resolved a 40 mm Bluetooth SKU and Amazon product page opened. AliExpress Spain results surfaced one purported Galaxy Watch7 but it explicitly said 44 mm (not the Amazon 40 mm), while other matches were straps/cases or unrelated devices. Exact variant not available; no affiliate link/image generated."
+    },
+    {
+      "page": "smartwatches.html",
+      "item": "Huawei Watch GT 4 46 mm, Amazon listing B0CG9NTJ92",
+      "amazon_target": "https://www.amazon.es/dp/B0CG9NTJ92",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-HUAWEI-WATCH-GT4-46mm-original.html",
+      "reason": "Amazon CLI identified the exact 46 mm product. Spain results for the exact query returned unrelated newer Huawei models (GT7, Band 11 Pro) plus GT4-compatible straps, but no GT4 watch product page; no match."
+    },
+    {
+      "page": "smartwatches.html",
+      "item": "Amazfit Balance 46 mm, Amazon listing B0CDXLDB6B",
+      "amazon_target": "https://www.amazon.es/dp/B0CDXLDB6B",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Amazfit-Balance-46mm.html",
+      "reason": "Amazon CLI identified the 46 mm Amazfit Balance. AliExpress Spain results did not show the Balance device; results were unrelated watches (Huawei/OnePlus/Honor) and compatible straps. No exact listing."
+    },
+    {
+      "page": "camaras.html",
+      "item": "Insta360 X4 standard package, Amazon listing B0DBQBMQH2",
+      "amazon_target": "https://www.amazon.es/dp/B0DBQBMQH2",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Insta360-X4-original.html",
+      "reason": "Amazon CLI identified the standard X4 package. AliExpress query returned X4 Air (a different model) and unrelated models/accessories; no exact X4 standard product listing verified."
+    },
+    {
+      "page": "camaras.html",
+      "item": "DJI Osmo Action 4 Essential Combo, Amazon listing B0C783YNW7",
+      "amazon_target": "https://www.amazon.es/dp/B0C783YNW7",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-DJI-Osmo-Action-4-Standard-Combo.html",
+      "reason": "Amazon CLI found the Standard package. The AliExpress product page is https://es.aliexpress.com/item/1005013194477701.html, shown at €267.36, shipped from Spain and 111 sold; however the selected variant is “Osmo Action 4 Creator Combo” and is described as “preactivated, unused”, not the Amazon Standard package. The seller page identifies Tienda TRIVELA (93.5% positive, 29 followers) and the item page shows 7 ratings. Reviews mention the standard variant, but exact selectable Standard price/stock plus reliable original-product provenance could not be verified in the page state. No affiliate link or image generated.",
+      "amazon_page_check": "https://www.amazon.es/dp/B0C783YNW7 opened successfully; exact DJI Osmo Action 4 Pack Standard, Amazon-sold and in stock at €187.00 at check."
+    },
+    {
+      "page": "cremas-solares-corporales.html",
+      "item": "Nivea Sun Protect & Bronze SPF 30, 270 ml",
+      "amazon_target": "https://www.amazon.es/s?k=Nivea+Sun+Protect+%26+Bronze&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Nivea-Sun-Protect-Bronze-SPF-30-270ml.html",
+      "reason": "Spain/EUR search surfaced individual SPF30 270 ml at €11.29, but product page/listing title ambiguously says SPF 20-30-50 and was not verified as the SPF30 selectable variant. Other results were multi-packs/SPF50. No exact variant or genuine provenance confirmed; no publication."
+    },
+    {
+      "page": "champu.html",
+      "item": "Pantene Pro-V shampoo (search query: 670 ml)",
+      "amazon_target": "https://www.amazon.es/s?k=Pantene+Champu+670ml&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Pantene-Pro-V-champu-670ml.html",
+      "reason": "AliExpress results showed a Pantene conditioner 1000 ml and a generic Pantene Pro-V argan-oil/shampoo result without exact 670 ml formula/pack confirmed. No exact product or genuine provenance."
+    },
+    {
+      "page": "pasta-dientes.html",
+      "item": "Colgate Protección Caries, pack de 2 (Amazon search target)",
+      "amazon_target": "https://www.amazon.es/s?k=Colgate+Proteccion+Caries+Pack+2&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Colgate-Proteccion-Caries-pack-2-pasta-dientes.html",
+      "reason": "Results included Colgate Protection Caries 12 x 75 ml, not the Amazon 2-pack; other results were toothbrushes or different toothpaste. Pack mismatch; no exact match."
+    },
+    {
+      "page": "cafe-capsula.html",
+      "item": "Nespresso Vertuo Altissio (50 capsules)",
+      "amazon_target": "https://www.amazon.es/s?k=Nespresso+Vertuo+Altissio&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Nespresso-Vertuo-Altissio-50-capsulas.html",
+      "reason": "Results were reusable Vertuo capsules/accessories, not original Nespresso Altissio coffee capsules. No exact item."
+    },
+    {
+      "page": "cremas-solares-corporales.html",
+      "item": "Delial Garnier Leche SPF50+, 300 ml",
+      "amazon_target": "https://www.amazon.es/s?k=Delial+Garnier+Protector+Leche+SPF+50+300+ml&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Garnier-Delial-leche-protectora-300ml-SPF50.html",
+      "reason": "Search results showed Garnier Ambre Solaire SPF50+ 400 ml and 270 ml, not the specified Delial product/300 ml. Different brand line and sizes; excluded."
+    },
+    {
+      "page": "aceite-oliva.html",
+      "item": "Coosur AOVE 5 L (search target)",
+      "amazon_target": "https://www.amazon.es/s?k=Coosur+AOVE+5L&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-ACEITE-OLIVA-COOSUR-AOVE-5L.html",
+      "reason": "Spain/EUR search showed named Coosur 5 L lines (Selección, Cocina Mediterránea, Serie Oro) with distinct packaging, but the Amazon link is a broad query and no specific product line/SKU was resolved. Seller/source authenticity and matching individual Amazon SKU could not be verified; no SiteStripe material generated, so not published."
+    },
+    {
+      "page": "detergente-1.html",
+      "item": "Ariel Pods Original detergent (broad Amazon query)",
+      "amazon_target": "https://www.amazon.es/s?k=Ariel+Pods+detergente&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Ariel-Pods-Original-Detergente-lavadora.html",
+      "reason": "Results showed varied Ariel packs/formulations/counts (105 All-in-1, 88 Platinum, 100 capsules/other variants). The Amazon target does not fix SKU/pack, and genuine provenance/packaging was not established. No exact safe pair."
+    },
+    {
+      "page": "hogar.html",
+      "item": "TP-Link Tapo P110 (Amazon ASIN B09BFT7NZJ)",
+      "amazon_evidence": "Amazon.es CLI exact-title match: Tapo P110 Wi-Fi plug with energy monitoring.",
+      "aliexpress_search": "TP-Link Tapo P110 / TP-Link Tapo P110 smart plug",
+      "reason": "AliExpress Spain result page did not surface a dedicated exact P110 product; no verified exact SKU listing to promote."
+    },
+    {
+      "page": "hogar.html",
+      "item": "Govee RGBIC Pro 5 m LED strip (Amazon ASIN B09BN2PSR8)",
+      "amazon_evidence": "Amazon.es CLI exact-title match for the Govee 5 m RGBIC Pro strip.",
+      "aliexpress_search": "Govee RGBIC LED strip 5m / Govee 5m RGBIC Pro",
+      "reason": "AliExpress Spain surfaced no dedicated listing verifying the exact Govee RGBIC Pro SKU; generic LED strips are not an exact match."
+    },
+    {
+      "page": "hogar.html",
+      "item": "Xiaomi Robot Vacuum E10 (Amazon ASIN B0D5RK19KZ)",
+      "amazon_evidence": "Amazon.es CLI result identifies the Xiaomi Robot Vacuum E10.",
+      "aliexpress_search": "Xiaomi Robot Vacuum E10",
+      "reason": "AliExpress results included the newer/different Xiaomi H40, E10/E12 compatible brush cover and spare parts, but no exact E10 robot listing; excluded."
+    },
+    {
+      "page": "aspirador.html",
+      "item": "iRobot Roomba 115 Combo (Amazon ASIN B0GQVBWMN8; no AutoEmpty base)",
+      "amazon_evidence": "Amazon.es CLI exact title identifies Roomba 115 Combo.",
+      "aliexpress_search": "iRobot Roomba 115 Combo",
+      "reason": "AliExpress results were compatible Roomba 115/115 Combo+ spare-part listings (brushes, bag, mop, filter), not the robot unit; excluded."
+    },
+    {
+      "page": "aspirador.html",
+      "item": "Cecotec Conga M90 Dark",
+      "amazon_evidence": "Amazon.es exact-model search did not identify this named model; surfaced other Conga Y-series robots.",
+      "aliexpress_search": "Cecotec Conga M90 Dark",
+      "reason": "No exact M90 Dark robot listing surfaced; results were compatible parts for different Conga models and other Conga series; excluded."
+    },
+    {
+      "page": "aspirador.html",
+      "item": "Roborock QV 35A Set",
+      "amazon_evidence": "Amazon.es CLI exact query yielded no usable product result.",
+      "aliexpress_search": "Roborock QV 35A robot vacuum",
+      "reason": "AliExpress surfaced only QV 35A-compatible consumables/parts, not the robot set; no exact listing."
+    },
+    {
+      "page": "juegos.html",
+      "item": "Arcade1Up Pac-Man Countercade (Amazon ASIN B0C63SJG5R)",
+      "amazon_evidence": "Amazon.es CLI search returned zero products for exact model/ASIN query.",
+      "aliexpress_search": null,
+      "reason": "No usable Amazon product result; no AliExpress search pursued."
+    },
+    {
+      "page": "juegos.html",
+      "item": "Arcade1Up Galaga Countercade (Amazon ASIN B0BT2ZJXGK)",
+      "amazon_evidence": "Amazon.es CLI search returned zero products for exact model/ASIN query.",
+      "aliexpress_search": null,
+      "reason": "No usable Amazon product result; no AliExpress search pursued."
+    },
+    {
+      "page": "juegos.html",
+      "item": "Fizz Creations PAC-Man USB desk lamp (Amazon ASIN B0DJDH9ZMK)",
+      "amazon_evidence": "Amazon.es CLI exact-title/ASIN result identifies the Fizz Creations PAC-Man desk lamp.",
+      "aliexpress_search": "Fizz Creations PAC Man USB desk lamp",
+      "reason": "AliExpress showed no exact branded PAC-Man lamp; results were unrelated stationery and generic desk lights; excluded."
+    },
+    {
+      "page": "juegos.html",
+      "item": "Mars Gaming MCP124 combo gaming, Spanish keyboard, black variant",
+      "amazon_target": "https://www.amazon.es/dp/B0D7MGG2JT?tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Mars-Gaming-MCP124.html",
+      "aliexpress_candidate": "https://es.aliexpress.com/item/1005007709693132.html",
+      "reason": "Search result title matches MCP124 and describes Spanish layout/black-or-white, but seller authenticity/official Mars Gaming store affiliation and selected variant plus Spain delivery were not verified; search tile displayed Miravia badge. Do not publish as authenticity is unclear."
+    },
+    {
+      "page": "juegos.html",
+      "item": "Nintendo Switch 2 console",
+      "amazon_target": "https://www.amazon.es/dp/B0HCPTNRZJ?tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Nintendo-Switch-2.html",
+      "reason": "Exact model search did not yield a verified official Nintendo seller/product listing; no item-level authenticity or shipping-from-Spain verification."
+    },
+    {
+      "page": "regalos.html",
+      "item": "My Arcade Micro Player Pro Pac-Man",
+      "amazon_target": "https://www.amazon.es/dp/B0C63SJG5R?tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-My-Arcade-Micro-Player-Pro-Pac-Man.html",
+      "reason": "Results showed unrelated handheld retro consoles and generic arcade hardware, not the My Arcade Pac-Man Micro Player Pro; no exact product listing."
+    },
+    {
+      "page": "informatica.html",
+      "item": "Logitech MX Master 3S",
+      "amazon_target": "Amazon search URL, not an exact product SKU",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Logitech-MX-Master-3S.html",
+      "reason": "The Amazon page link is a search query rather than a fixed SKU; no exact Amazon variant resolved in this pass, so no AliExpress comparison may be published."
+    },
+    {
+      "page": "juegos.html",
+      "item": "Sony DualSense Midnight Black controller",
+      "amazon_target": "https://www.amazon.es/dp/B094WLFGD3?tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-DualSense-Midnight-Black-B094WLFGD3.html",
+      "reason": "Search showed listings claiming Sony/DualSense, including Midnight Black, but no dedicated listing was opened and official Sony seller/authenticity, exact variant, stock and Spain delivery were not verified; exclude pending verification."
+    },
+    {
+      "page": "salud-ejercicio.html",
+      "item": "Sunny Health & Fitness mini stepper (Amazon ASIN B08GYQFT5W)",
+      "amazon_target": "https://www.amazon.es/dp/B08GYQFT5W?tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Sunny-Health-Fitness-Mini-Stepper-SF-S0978.html",
+      "reason": "Exact brand/model query showed unrelated acupressure insoles, generic toy/exercise items and a yoga mat; no Sunny mini stepper listing surfaced."
+    },
+    {
+      "page": "juegos.html",
+      "item": "PlayStation 5 Slim standard console, Amazon ASIN B0CLT54ZNZ",
+      "amazon_target": "https://www.amazon.es/dp/B0CLT54ZNZ?tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-PlayStation-5-Slim-Standard-Disc-Edition-B0CLT54ZNZ.html",
+      "reason": "Search results were PS5 sleeves, thumb grips, cooling bases/accessories and generic retro game sticks; no PS5 Slim console listing appeared. No exact product match."
+    },
+    {
+      "page": "moviles.html",
+      "item": "POCO X6 Pro 5G; no fixed Amazon ASIN in page target",
+      "amazon_target": "https://www.amazon.es/s?k=POCO+X6+Pro+5G&tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Xiaomi-POCO-X6-Pro-5G.html",
+      "reason": "Page specifically names POCO X6 Pro 5G, but Amazon URL is a search query rather than a fixed ASIN/variant. AliExpress results showed POCO F8 Ultra, POCO X8/X8 Pro, POCO F7 Pro and unrelated phones, not X6 Pro; no exact match. The page's broad POCO F Series query does not name POCO F8/F9, so those models cannot be safely matched to it."
+    },
+    {
+      "page": "salud-sueno-hogar.html",
+      "item": "INNELO 3D sleep mask (Amazon ASIN B09BFFNPX7)",
+      "amazon_target": "https://www.amazon.es/dp/B09BFFNPX7?tag=chollocesta-21",
+      "aliexpress_listing": "https://es.aliexpress.com/item/1005008048300776.html",
+      "reason": "The dedicated AliExpress item is identified as LUNCAY, not INNELO, so it is excluded as an exact match; only published as a separate, clearly labelled category alternative, never represented as the Amazon item."
+    },
+    {
+      "page": "salud-ejercicio.html",
+      "item": "Mobiclinic adjustable dumbbell set 2–30 kg, Amazon ASIN B0CQP9F2J9",
+      "amazon_target": "https://www.amazon.es/dp/B0CQP9F2J9?tag=chollocesta-21",
+      "aliexpress_query": "https://es.aliexpress.com/w/wholesale-Mobiclinic-mancuernas-ajustables-20kg.html",
+      "reason": "No Mobiclinic listing surfaced. One generic 44 lb adjustable set was a possible category alternative, but its AliExpress Spain detail page did not expose verifiable product/seller/shipping/stock details and search showed only one left/one sale. No SiteStripe materials; excluded from publication."
+    },
+    {
+      "page": "salud-ejercicio.html",
+      "item": "Sunny Health & Fitness Mini Stepper with resistance bands, Amazon ASIN B08GYQFT5W",
+      "amazon_target": "https://www.amazon.es/dp/B08GYQFT5W?tag=chollocesta-21",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Sunny-Health-Fitness-mini-stepper-SF-S0978.html",
+      "reason": "Amazon target title confirmed; AliExpress Spain results showed unrelated products, no dedicated matching Sunny Health & Fitness mini-stepper. No candidate page or SiteStripe materials verified; not published."
+    },
+    {
+      "page": "tecnologia.html",
+      "item": "Govee Outdoor LED Strip 10 m RGBIC IP65, Amazon ASIN B0BXKWTDC6",
+      "amazon_target": "https://www.amazon.es/dp/B0BXKWTDC6?tag=chollocesta-21",
+      "amazon_evidence": "Amazon.es search result exact query Govee Outdoor LED Strip 10m IP65 identified ASIN B0BXKWTDC6 as the 10 m IP65 RGBIC outdoor strip.",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Govee-RGBIC-Outdoor-LED-Strip-10m-IP65.html",
+      "aliexpress_evidence": "Spain-localized AliExpress search results loaded. Results included generic RGBIC LED/tree-light products and permanent outdoor eaves lights, but no Govee-branded 10 m IP65 target listing. No exact product page or SiteStripe material verified.",
+      "reason": "No exact Govee model listing surfaced; generic LED strips/lights are not the named item and were not substituted. No publication."
+    },
+    {
+      "page": "tecnologia.html",
+      "item": "TP-Link RE700X AX3000 Wi-Fi 6 range extender, Amazon ASIN B09PRG6MJX",
+      "amazon_target": "https://www.amazon.es/dp/B09PRG6MJX?tag=chollocesta-21",
+      "amazon_evidence": "Amazon.es exact search result identified TP-Link RE700X, Wi-Fi 6 AX3000 dual-band repeater, ASIN B09PRG6MJX.",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-TP-Link-RE700X-AX3000.html",
+      "aliexpress_evidence": "Spain-localized exact model search page loaded, but no dedicated RE700X listing was established from the available result evidence; seller/authenticity, variant, Spain stock and delivery were not verified.",
+      "reason": "Exact AliExpress product and seller details could not be verified, so no comparison, SiteStripe materials or publication."
+    },
+    {
+      "page": "tecnologia.html",
+      "item": "UGREEN Nexode 65 W USB-C multiport charger, Amazon ASIN B091BRJSRN",
+      "amazon_target": "https://www.amazon.es/dp/B091BRJSRN?tag=chollocesta-21",
+      "amazon_evidence": "Amazon.es exact search result identified UGREEN Nexode 65 W USB-C multiport charger, ASIN B091BRJSRN.",
+      "aliexpress_search": "https://es.aliexpress.com/w/wholesale-UGREEN-Nexode-65W-2C1A.html",
+      "aliexpress_evidence": "Spain-localized exact-model search page loaded; no dedicated AliExpress item could be verified. Web product-search results did not surface an AliExpress listing (one visible 2xUSB-C + USB-A result was Microless with a UK plug, not AliExpress).",
+      "reason": "No verifiable exact AliExpress product page/seller/variant or Spain delivery; no SiteStripe materials and no publication."
+    }
+  ],
+  "pages": [
+    {
+      "page": "aceite-oliva.html",
+      "amazon_link_count": 12,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "alisado-pelo.html",
+      "amazon_link_count": 8,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "altavoces-bluetooth.html",
+      "amazon_link_count": 11,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "belleza-serums.html",
+      "amazon_link_count": 11,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "belleza.html",
+      "amazon_link_count": 3,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "black-friday-anticipado.html",
+      "amazon_link_count": 25,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "cafe-1.html",
+      "amazon_link_count": 8,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "cafe-capsula.html",
+      "amazon_link_count": 21,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "camaras.html",
+      "amazon_link_count": 50,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "champu.html",
+      "amazon_link_count": 9,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "chollocesta_electronica.html",
+      "amazon_link_count": 3,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "consumibles.html",
+      "amazon_link_count": 16,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "cremas-solares-corporales.html",
+      "amazon_link_count": 6,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "cuidado-facial.html",
+      "amazon_link_count": 2,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "detergente-1.html",
+      "amazon_link_count": 8,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "electronica.html",
+      "amazon_link_count": 25,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "entrenamiento-en-casa-fitness.html",
+      "amazon_link_count": 3,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "gatos.html",
+      "amazon_link_count": 1,
+      "status": "fully-reviewed"
+    },
+    {
+      "page": "hogar.html",
+      "amazon_link_count": 6,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "iluminacion.html",
+      "amazon_link_count": 12,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "informatica.html",
+      "amazon_link_count": 26,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "iphone.html",
+      "amazon_link_count": 17,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "juegos.html",
+      "amazon_link_count": 19,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "lavadoras-secadoras.html",
+      "amazon_link_count": 1,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "lavavajillas-1.html",
+      "amazon_link_count": 1,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "libreria.html",
+      "amazon_link_count": 55,
+      "status": "partially-reviewed",
+      "review_note": "Amazon destinations/card models inspected in continued manual pass; exact AliExpress comparison not yet verified."
+    },
+    {
+      "page": "limpiar-lavadora.html",
+      "amazon_link_count": 1,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "mascotas.html",
+      "amazon_link_count": 97,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "moviles.html",
+      "amazon_link_count": 15,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "ofertas.html",
+      "amazon_link_count": 4,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "pasta-dientes.html",
+      "amazon_link_count": 4,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "perros.html",
+      "amazon_link_count": 16,
+      "status": "partially-reviewed",
+      "review_note": "Amazon destinations/card models inspected in continued manual pass; exact AliExpress comparison not yet verified."
+    },
+    {
+      "page": "regalos-san-valentin.html",
+      "amazon_link_count": 150,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "regalos.html",
+      "amazon_link_count": 49,
+      "status": "partially-reviewed",
+      "review_note": "Amazon destinations/card models inspected in continued manual pass; exact AliExpress comparison not yet verified."
+    },
+    {
+      "page": "salud-ejercicio.html",
+      "amazon_link_count": 5,
+      "status": "partially-reviewed",
+      "review_note": "Amazon destinations/card models inspected in continued manual pass; exact AliExpress comparison not yet verified."
+    },
+    {
+      "page": "salud-espalda.html",
+      "amazon_link_count": 7,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "salud-piel-unas.html",
+      "amazon_link_count": 6,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "salud-sueno-hogar.html",
+      "amazon_link_count": 6,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "salud.html",
+      "amazon_link_count": 24,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "secadores.html",
+      "amazon_link_count": 1,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "serums-faciales.html",
+      "amazon_link_count": 4,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "smartwatches.html",
+      "amazon_link_count": 10,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "tecnologia.html",
+      "amazon_link_count": 30,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "valoraciones.html",
+      "amazon_link_count": 8,
+      "status": "partially-reviewed"
+    },
+    {
+      "page": "aspirador.html",
+      "amazon_link_count": 8,
+      "status": "partially-reviewed"
+    }
+  ],
+  "remaining_pages": [
+    "aceite-oliva.html",
+    "alisado-pelo.html",
+    "altavoces-bluetooth.html",
+    "belleza-serums.html",
+    "belleza.html",
+    "black-friday-anticipado.html",
+    "cafe-1.html",
+    "cafe-capsula.html",
+    "camaras.html",
+    "champu.html",
+    "chollocesta_electronica.html",
+    "consumibles.html",
+    "cremas-solares-corporales.html",
+    "cuidado-facial.html",
+    "detergente-1.html",
+    "electronica.html",
+    "entrenamiento-en-casa-fitness.html",
+    "hogar.html",
+    "iluminacion.html",
+    "informatica.html",
+    "iphone.html",
+    "juegos.html",
+    "lavadoras-secadoras.html",
+    "lavavajillas-1.html",
+    "libreria.html",
+    "limpiar-lavadora.html",
+    "mascotas.html",
+    "moviles.html",
+    "ofertas.html",
+    "pasta-dientes.html",
+    "perros.html",
+    "regalos-san-valentin.html",
+    "regalos.html",
+    "salud-ejercicio.html",
+    "salud-espalda.html",
+    "salud-piel-unas.html",
+    "salud-sueno-hogar.html",
+    "salud.html",
+    "secadores.html",
+    "serums-faciales.html",
+    "tecnologia.html",
+    "valoraciones.html",
+    "aspirador.html"
+  ],
+  "remaining_work": [
+    "Inventory now has 1 fully reviewed page, 44 partially reviewed pages, and 0 not-yet-reviewed pages. Continue item-by-item work on the remaining partial pages; do not declare a page complete until every current Amazon-linked product/card has been adjudicated.",
+    "No additional AliExpress comparison passed all requirements in the 2026-12-01 20:50 batch. Browser navigation to AliExpress returned network errors, so authenticated SiteStripe affiliate URLs/images could not be generated. Do not publish candidates based on search results alone; resume when dedicated listing and SiteStripe access are available.",
+    "Preserve existing product HTML and affiliate links until a candidate has a dedicated AliExpress Spain item page, verified brand/model/origin and deliverability, stock/shipping, correct SiteStripe image and affiliate URL; avoid static price; keep category alternatives explicitly differentiated and preserve health cautions."
+  ],
+  "batch_2026_12_01": {
+    "scope": "Bounded first pass on the eight priority pages; reviewed page/card structure and Amazon targets, then tested four exact named-product searches on AliExpress. These pages remain partial, not fully audited.",
+    "amazon_target_observations": {
+      "altavoces-bluetooth.html": "Named card entries use Amazon search URLs (including LG XBOOM Go PL2, Anker Soundcore 3, Tribit StormBox Micro 2, Sony ULT FIELD 1, JBL Flip 6, Soundcore Motion Boom, Marshall Emberton II, JBL Charge 5, UE Megaboom 3, JBL Boombox 3, Sonos Move 2); links do not identify a single exact Amazon SKU/variant.",
+      "camaras.html": "50 Amazon search links; named camera models, but destinations are search pages rather than product ASINs.",
+      "iluminacion.html": "12 category/feature search links, no specific model/SKU targets.",
+      "informatica.html": "26 links; named devices mostly point to Amazon search results, not exact model/variant ASINs. Examples include Logitech MX Master 3S and Lenovo/ASUS/HP laptop series.",
+      "iphone.html": "17 links; mostly search/category targets, including future/current model names and accessories rather than fixed SKUs.",
+      "moviles.html": "15 links; multiple search queries for model families and mixed model terms, not fixed variants/SKUs.",
+      "secadores.html": "One direct ASIN B08DJ18C85 confirmed on Amazon.es page title as Remington Secador Ionic Dry 2200, D3198; other table entries (Cecotec, Remington PROluxe AC9140, Shark FlexStyle) are named comparison rows with no individual direct ASIN destinations.",
+      "cafe-capsula.html": "21 Amazon search links across capsule listings; targets are query results, not fixed product pages/SKUs."
+    },
+    "aliexpress_checks": [
+      {
+        "query": "Remington Ionic Dry 2200 D3198",
+        "result": "Search URL loaded; no exact D3198 listing verified in results; excluded."
+      },
+      {
+        "query": "JBL Flip 6 altavoz",
+        "result": "Search URL loaded; results included a JBL Flip 5 rather than Flip 6 in initial surfaced result / accessory listings; excluded as wrong model."
+      },
+      {
+        "query": "Anker Soundcore 3 altavoz",
+        "result": "Search results showed unrelated earbuds (OnePlus/CMF/realme), speakers and accessories; no Soundcore 3 exact listing surfaced in initial results; excluded."
+      },
+      {
+        "query": "Xiaomi Redmi Note 13 Pro",
+        "result": "Spain-localized search results loaded; surfaced HONOR 600 Lite, POCO F8 Ultra/X8 Pro, Pixel 10 Pro, newer Redmi 17 and other phones, but no Redmi Note 13 Pro result; official Xiaomi banner linked to a different phone. Excluded."
+      }
+    ],
+    "affiliate_materials": "The AliExpress session is authenticated (account menu showed “Bienvenido de nuevo,bilbaino”; Spain market selected/visible). The three tested search-result pages did not yield an exact, verifiable target product page to open, so no product-page SiteStripe controls, “Obtener enlace como” tracking URL or official promotional image URL were available to generate. No HTML page was changed.",
+    "publication": "No valid exact match plus official SiteStripe materials were verified, so no HTML publication. The single existing smartwatches.html OnePlus Watch 2 pilot remains untouched."
+  },
+  "last_attempt_summary": {
+    "date": "2026-12-01",
+    "result": "Reviewed two previously unsearched direct Amazon ASINs on salud-ejercicio.html. The Mobiclinic 2-in-1 2–30 kg dumbbells and Sunny Health & Fitness mini-stepper were identified on live Amazon.es pages. Exact localized AliExpress searches found no brand/model matches; a generic 44 lb dumbbell set did not have enough dedicated-page/seller/stock/delivery evidence to qualify as a category alternative. No SiteStripe materials or site edits; audit progress only.",
+    "remaining": "45-page / 804-link catalogue remains incomplete: gatos.html is fully reviewed and 44 pages are partial. Continue auditing distinct unsearched direct ASINs; do not duplicate exclusions already in the log. Publish only after verifying a dedicated eligible AliExpress item page, precise model or explicitly labelled suitable alternative, Spain delivery/stock, seller information and SiteStripe affiliate URL/image."
+  },
+  "batch_2026_12_01_followup": {
+    "scope": "Focused second pass on electronica.html, hogar.html, aspirador.html, camaras.html, iphone.html, juegos.html and mascotas.html. Inspected live cards/targets first; tested ten named candidates across Amazon.es and AliExpress Spain. One passed exact-model, dedicated-page and SiteStripe checks; nine were excluded.",
+    "pages_reviewed": {
+      "electronica.html": "25 Amazon links are search/category links rather than exact product ASINs; checked links/card names and no candidate was suitable for an exact item comparison in this batch.",
+      "hogar.html": "Three direct Amazon ASIN product cards (Tapo P110, Govee RGBIC 5 m, Xiaomi Robot Vacuum E10); exact candidates checked, none matched a dedicated exact AliExpress listing.",
+      "aspirador.html": "Four named robot-vacuum cards with Amazon short links (Roomba 115 Combo, Conga M90 Dark, Roborock QV 35A Set, Xiaomi H50). Xiaomi H50 exact match published; remaining candidate dispositions are recorded in exclusions.",
+      "camaras.html": "50 named camera cards still link to Amazon search results, not product ASINs; no exact-match publish based on unresolved Amazon destination.",
+      "iphone.html": "17 Amazon links mainly route to query results/categories and cover changing model/variant families; no fixed SKU candidate was promoted in this batch.",
+      "juegos.html": "Direct Pac-Man/Galaga Countercade Amazon targets returned zero usable Amazon CLI matches; exact lamp SKU is available at Amazon but AliExpress query produced no exact lamp.",
+      "mascotas.html": "Amazon targets are category/search queries across varied animal/species, sizes, food formulas and accessories; do not infer a fixed SKU or pack from them."
+    },
+    "newly_published_product_pages_this_run": [
+      "aspirador.html"
+    ],
+    "published_comparison": {
+      "page": "aspirador.html",
+      "product": "Xiaomi Robot Vacuum H50, white/dark-grey variant, 10,000 Pa; official Xiaomi seller listing on AliExpress Spain.",
+      "amazon_product": "https://amzn.to/4cZPpjV resolves to Amazon.es H50 page for ASIN B0GHM34LVQ; title/model/power match verified.",
+      "aliexpress_product": "https://es.aliexpress.com/item/1005012324984194.html; Tienda Xiaomi España; dedicated product page verified, 4.8 rating, 21 sold, VAT included, free delivery from Spain and 30-day free returns at check; do not rely on static price.",
+      "site_stripe_tracking_id": "default",
+      "site_stripe_affiliate_link": "https://s.click.aliexpress.com/e/_c4reTlE9; browser redirect verified to the same AliExpress item ID 1005012324984194.",
+      "site_stripe_promo_image": "https://ae-pic-a1.aliexpress-media.com/kf/E2068d9249d8b4c47916fcdfba2c1e9a23.jpeg_350x350.jpeg; 350x350 image obtained from AliExpress SiteStripe and visually matches the H50 listing.",
+      "status": "published on aspirador.html; no static price, price/stock check date 2026-12-01, affiliate disclosure and links to both stores added."
+    },
+    "checked_but_excluded_this_batch": [
+      {
+        "page": "hogar.html",
+        "item": "TP-Link Tapo P110 (Amazon ASIN B09BFT7NZJ)",
+        "amazon_evidence": "Amazon.es CLI exact-title match: Tapo P110 Wi-Fi plug with energy monitoring.",
+        "aliexpress_search": "TP-Link Tapo P110 / TP-Link Tapo P110 smart plug",
+        "reason": "AliExpress Spain result page did not surface a dedicated exact P110 product; no verified exact SKU listing to promote."
+      },
+      {
+        "page": "hogar.html",
+        "item": "Govee RGBIC Pro 5 m LED strip (Amazon ASIN B09BN2PSR8)",
+        "amazon_evidence": "Amazon.es CLI exact-title match for the Govee 5 m RGBIC Pro strip.",
+        "aliexpress_search": "Govee RGBIC LED strip 5m / Govee 5m RGBIC Pro",
+        "reason": "AliExpress Spain surfaced no dedicated listing verifying the exact Govee RGBIC Pro SKU; generic LED strips are not an exact match."
+      },
+      {
+        "page": "hogar.html",
+        "item": "Xiaomi Robot Vacuum E10 (Amazon ASIN B0D5RK19KZ)",
+        "amazon_evidence": "Amazon.es CLI result identifies the Xiaomi Robot Vacuum E10.",
+        "aliexpress_search": "Xiaomi Robot Vacuum E10",
+        "reason": "AliExpress results included the newer/different Xiaomi H40, E10/E12 compatible brush cover and spare parts, but no exact E10 robot listing; excluded."
+      },
+      {
+        "page": "aspirador.html",
+        "item": "iRobot Roomba 115 Combo (Amazon ASIN B0GQVBWMN8; no AutoEmpty base)",
+        "amazon_evidence": "Amazon.es CLI exact title identifies Roomba 115 Combo.",
+        "aliexpress_search": "iRobot Roomba 115 Combo",
+        "reason": "AliExpress results were compatible Roomba 115/115 Combo+ spare-part listings (brushes, bag, mop, filter), not the robot unit; excluded."
+      },
+      {
+        "page": "aspirador.html",
+        "item": "Cecotec Conga M90 Dark",
+        "amazon_evidence": "Amazon.es exact-model search did not identify this named model; surfaced other Conga Y-series robots.",
+        "aliexpress_search": "Cecotec Conga M90 Dark",
+        "reason": "No exact M90 Dark robot listing surfaced; results were compatible parts for different Conga models and other Conga series; excluded."
+      },
+      {
+        "page": "aspirador.html",
+        "item": "Roborock QV 35A Set",
+        "amazon_evidence": "Amazon.es CLI exact query yielded no usable product result.",
+        "aliexpress_search": "Roborock QV 35A robot vacuum",
+        "reason": "AliExpress surfaced only QV 35A-compatible consumables/parts, not the robot set; no exact listing."
+      },
+      {
+        "page": "juegos.html",
+        "item": "Arcade1Up Pac-Man Countercade (Amazon ASIN B0C63SJG5R)",
+        "amazon_evidence": "Amazon.es CLI search returned zero products for exact model/ASIN query.",
+        "aliexpress_search": null,
+        "reason": "No usable Amazon product result; no AliExpress search pursued."
+      },
+      {
+        "page": "juegos.html",
+        "item": "Arcade1Up Galaga Countercade (Amazon ASIN B0BT2ZJXGK)",
+        "amazon_evidence": "Amazon.es CLI search returned zero products for exact model/ASIN query.",
+        "aliexpress_search": null,
+        "reason": "No usable Amazon product result; no AliExpress search pursued."
+      },
+      {
+        "page": "juegos.html",
+        "item": "Fizz Creations PAC-Man USB desk lamp (Amazon ASIN B0DJDH9ZMK)",
+        "amazon_evidence": "Amazon.es CLI exact-title/ASIN result identifies the Fizz Creations PAC-Man desk lamp.",
+        "aliexpress_search": "Fizz Creations PAC Man USB desk lamp",
+        "reason": "AliExpress showed no exact branded PAC-Man lamp; results were unrelated stationery and generic desk lights; excluded."
+      }
+    ],
+    "unchanged_scope": "No index.html, counters, canonical tags, unrelated links, styling, automation, Telegram content, or other site pages changed. Existing smartwatches.html OnePlus Watch 2 pilot untouched."
+  },
+  "candidate_pending_or_published": {
+    "page": "aspirador.html",
+    "product": "Xiaomi Robot Vacuum H50, white/dark-grey variant, 10,000 Pa; official Xiaomi seller listing on AliExpress Spain.",
+    "amazon_product": "https://amzn.to/4cZPpjV resolves to Amazon.es H50 page for ASIN B0GHM34LVQ; title/model/power match verified.",
+    "aliexpress_product": "https://es.aliexpress.com/item/1005012324984194.html; Tienda Xiaomi España; dedicated product page verified, 4.8 rating, 21 sold, VAT included, free delivery from Spain and 30-day free returns at check; do not rely on static price.",
+    "site_stripe_tracking_id": "default",
+    "site_stripe_affiliate_link": "https://s.click.aliexpress.com/e/_c4reTlE9; browser redirect verified to the same AliExpress item ID 1005012324984194.",
+    "site_stripe_promo_image": "https://ae-pic-a1.aliexpress-media.com/kf/E2068d9249d8b4c47916fcdfba2c1e9a23.jpeg_350x350.jpeg; 350x350 image obtained from AliExpress SiteStripe and visually matches the H50 listing.",
+    "status": "published on aspirador.html; no static price, price/stock check date 2026-12-01, affiliate disclosure and links to both stores added."
+  },
+  "continued_batch_2026_12_01_2022": {
+    "scope": "Manual continuation across all five requested priority pages and four further pages (including complete Amazon-link/card-target inspection in those files). These remain partial; this was not a full 45-page audit.",
+    "reviewed_pages": [
+      {
+        "page": "electronica.html",
+        "inventory_links": 25,
+        "review": "All visible product/category Amazon links inspected; the named model links are mostly generic search/category destinations rather than exact ASIN/variant pages."
+      },
+      {
+        "page": "informatica.html",
+        "inventory_links": 26,
+        "review": "Product targets/cards checked, including Lenovo IdeaPad Slim 3, MacBook Air M1, ASUS TUF A15, HP Victus 15, MSI Thin GF63, Logitech MX Master 3S and categories; Amazon destinations are search queries, not fixed product SKUs."
+      },
+      {
+        "page": "iphone.html",
+        "inventory_links": 17,
+        "review": "All product/accessory targets checked; they are mostly queries, several names describe future/unresolved models and some pair new/refurbished alternatives; no exact AliExpress item can be compared until the Amazon result is fixed."
+      },
+      {
+        "page": "juegos.html",
+        "inventory_links": 19,
+        "review": "All named game/console/accessory targets inspected; direct ASINs include Switch 2, PS5 Slim, DualSense Midnight Black, FC 27 editions, Donkey Kong Bananza, Mars MCP124 and My Arcade Pac-Man/Galaga products. Only the MCP124, Switch 2, DualSense and Pac-Man candidates received AliExpress exact-model search in this continued batch; see exclusions."
+      },
+      {
+        "page": "libreria.html",
+        "inventory_links": 55,
+        "review": "Product cards include direct ISBN/ASIN targets and search/category links; titles/editions must be matched exactly and books are not eligible for look-alike comparisons. Amazon targets span at least 10 books and category/ranking searches. No AliExpress comparison vetted."
+      },
+      {
+        "page": "perros.html",
+        "inventory_links": 16,
+        "review": "All links are generic shopping queries for food/care accessories, without product-specific SKU or precise item/pack; no exact match can be established from these targets."
+      },
+      {
+        "page": "regalos.html",
+        "inventory_links": 49,
+        "review": "All gift card targets inspected; most are generic queries, with direct ASINs for My Arcade Pac-Man/Galaga and Fizz Creations Pac-Man lamp. Pac-Man arcade exact-model query returned no match; other direct ASINs remain unchecked on AliExpress."
+      },
+      {
+        "page": "salud-ejercicio.html",
+        "inventory_links": 5,
+        "review": "All five direct ASINs and listed product/variant text inspected (Mobiclinic adjustable dumbbell set B0CQP9F2J9; 3kg medicine ball B00BELH8TK; TechStone bands B088DZWSF6; Sunny stepper B08GYQFT5W; PROIRON NBR mat B07BKQRWHT). Sunny exact-model search surfaced unrelated results; other four remain to be searched."
+      }
+    ],
+    "exact_aliexpress_searches_this_run": [
+      {
+        "query": "Mars Gaming MCP124",
+        "outcome": "Exact model title surfaced on one listing but authenticity/official seller, selected Spanish layout/colour and Spain delivery not verified; excluded."
+      },
+      {
+        "query": "Nintendo Switch 2",
+        "outcome": "No verified official Nintendo seller / exact genuine product listing; excluded."
+      },
+      {
+        "query": "My Arcade Micro Player Pro Pac-Man",
+        "outcome": "Search results were unrelated retro handhelds and generic arcade hardware; no exact product."
+      },
+      {
+        "query": "Logitech MX Master 3S",
+        "outcome": "Amazon link is only a generic query, not a fixed SKU; no reliable exact comparison established."
+      },
+      {
+        "query": "DualSense Midnight Black B094WLFGD3",
+        "outcome": "Listings claim Sony authenticity and include color/model variants, but no product page or official seller/authenticity proof/availability verified; excluded."
+      },
+      {
+        "query": "Sunny Health Fitness Mini Stepper SF S0978",
+        "outcome": "No Sunny stepper listing surfaced; returned unrelated accessories, toys and generic fitness products."
+      },
+      {
+        "query": "PlayStation 5 Slim standard disc console B0CLT54ZNZ",
+        "outcome": "Results showed PS5 accessories and unrelated retro game sticks, not the console; no exact product listing."
+      },
+      {
+        "query": "Xiaomi POCO X6 Pro 5G",
+        "outcome": "Results showed newer POCO F8 Ultra, X8/X8 Pro, F7 Pro and other phones, not X6 Pro. The page link is a generic search query and does not name F8/F9; strict match excluded."
+      }
+    ],
+    "publication": "No new comparison published in continuation; no candidate passed exact model, dedicated product-page, authenticity/variant/shipping, SiteStripe affiliate URL and official product-image checks. No product page HTML changed.",
+    "current_product_page_additions": [],
+    "remainder": "No POCO F8/F9 exact target is named on moviles.html: it only has a generic ‘POCO F Series’ Amazon search link, and its only specifically named POCO model is X6 Pro 5G (also a search URL). PS5 Slim is a direct Amazon ASIN but AliExpress search surfaced only accessories/generic retro sticks. The complete sitewide inventory remains unfinished; all remaining and partially reviewed product links must be audited in future batches.",
+    "user_match_rule": "Systematically inventory the actual product models on every CholloCesta page. Publish only strictly identical make/model/variant on both dedicated merchant listings; never substitute another brand/model. Require verified authenticity, stock/shipping, SiteStripe affiliate URL, and real AliExpress image from the exact same item. Continue in batches; inventory is not complete."
+  },
+  "batch_2026_12_01_evening": {
+    "scope": "Reviewed eight further live product/category pages, used Amazon.es exact queries where product IDs were known, and checked exact AliExpress Spain queries for the Samsung washer and Finish dishwasher product. One distinct AliExpress category alternative passed dedicated-page, Spain delivery, SiteStripe link/image and redirect checks, and was published. No exact same-item match was added in this batch. No page in this batch has been declared fully audited except gatos.html, which currently contains no linked products.",
+    "pages_reviewed": {
+      "alisado-pelo.html": "Five current product cards found: Garnier Fructis Nº3 Liso Keratina (B0FG8BVMRL), Bed Head by TIGI After Party (B08R4VNTM6), L’Oréal Paris Elvive Dream Long Sérum Stop Frizz (B084K39WSG), Garnier Fructis Liso & Listo (B0FGDMGMK7) and Kativa Alisado Brasileño (B08CB4QDHB). Amazon CLI confirms first three exact linked targets. Page itself notes Garnier Liso & Listo had no availability and Kativa linked variant was not sufficiently identified. AliExpress comparisons for each item are not yet complete; no result has been promoted.",
+      "belleza.html": "Three linked, variant-specific coloring products in the live cards: Khadi Henna Pura 100 g (B0coBg14B), L’Oréal Casting Crème Gloss shade 400 (B036Uvo5a), and Garnier Olia shade 5.0 (B08moSkvT). AliExpress page/item and authenticity verification remain outstanding; no listing is assumed.",
+      "chollocesta_electronica.html": "Live cards identify Fire TV Stick 4K Plus (Amazon short link B0iF8oBQp) and Sony WH-1000XM5 (B09Y2MYLq8), plus a broad Amazon search for personal-care dryers. Exact AliExpress checks remain outstanding; broad search is not a product SKU.",
+      "cuidado-facial.html": "Five current product cards/links: Medicube Deep Vita C Ampoule 30 ml, CeraVe Facial Moisturizing Lotion PM 52 ml, La Roche-Posay Effaclar +M cleanser (B071VSSWGM), Cetaphil Rutina Set and Eucerin Hyaluron-Filler Recarga. Four are amzn.to short links whose exact variants still need resolution; the direct Roche-Posay product is identified. AliExpress product verification outstanding.",
+      "entrenamiento-en-casa-fitness.html": "Three Amazon links are generic search URLs, not exact SKUs (adjustable dumbbells, resistance bands, yoga mat). For the resistance-band category a clearly differentiated alternative is now published as described in published_alternatives; the whole page and the other categories remain under audit.",
+      "gatos.html": "Current published page contains no product cards and no Amazon product links despite one link occurrence in the older inventory count; inspected the live page. Marked fully reviewed as no linked products currently available to compare.",
+      "lavadoras-secadoras.html": "One current direct linked product: Samsung WW90CGC04DTEEC 9 kg, ASIN B0CSDXCL71. Amazon.es CLI exact result confirms model. AliExpress exact-model search page produced no dedicated Samsung WW90CGC04DTEEC listing; unrelated washers/accessories/other models are not a match. No affiliate material created.",
+      "lavavajillas-1.html": "One current product: Finish Quantum Infinity Shine, 83 capsules (B09PYLZSQX); Amazon.es CLI confirms exact pack. AliExpress Spain exact-query page loaded, but no dedicated, verified listing for this exact product/pack was identified. No replacement pack or other Finish formulation substituted.",
+      "limpiar-lavadora.html": "One current direct product card: Dr. Beckmann Limpia Lavadoras Complete Care Ocean Breeze 250 ml (B00XAFKEZS), with old static price/date in the existing copy (left unchanged). Exact AliExpress item/listing not verified; no comparison published."
+    },
+    "checked_but_excluded_this_batch": [
+      {
+        "page": "lavadoras-secadoras.html",
+        "item": "Samsung WW90CGC04DTEEC 9 kg",
+        "amazon_target": "https://www.amazon.es/dp/B0CSDXCL71?tag=chollocesta-21",
+        "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Samsung-WW90CGC04DTEEC.html",
+        "reason": "AliExpress exact-model query did not surface a dedicated exact washer listing; results discussed unrelated washer models and parts. No exact item or acceptable alternative was verified."
+      },
+      {
+        "page": "lavavajillas-1.html",
+        "item": "Finish Quantum Infinity Shine, 83 capsules",
+        "amazon_target": "https://www.amazon.es/dp/B09PYLZSQX?tag=chollocesta-21",
+        "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Finish-Quantum-Infinity-Shine-83-capsulas.html",
+        "reason": "AliExpress query page loaded but no dedicated product listing verifying this same 83-capsule pack was identified. No different Finish formulation or pack size substituted."
+      },
+      {
+        "page": "limpiar-lavadora.html",
+        "item": "Dr. Beckmann Limpia Lavadoras Complete Care Ocean Breeze, 250 ml",
+        "amazon_target": "https://www.amazon.es/dp/B00XAFKEZS?tag=chollocesta-21",
+        "reason": "No dedicated AliExpress listing with the same product/250 ml package was verified. Search mentions for other cleaners are not treated as this item."
+      }
+    ],
+    "published_alternatives": [
+      {
+        "page": "entrenamiento-en-casa-fitness.html",
+        "amazon_category": "Bandas de Resistencia; original Amazon destination is a broad query, not a specific SKU.",
+        "alternative_label": "Alternativa en AliExpress · no es el mismo producto ni una comparación de marca/modelo",
+        "alternative_item": "Unbranded long resistance bands listed with 20–230 lb options (page variant/color selections should be checked before ordering); used here only as an alternative fitness accessory, not an exact brand/model comparison.",
+        "listing": "https://es.aliexpress.com/item/1005008251771538.html",
+        "seller": "LINGPENG FITNESS Store; AliExpress listing showed 4.7/5 from 7,273 reviews, 50,000+ sold, green selected, Spain delivery estimate 9–14 Dec, VAT included; free shipping was shown only from 10 EUR. Price not embedded in static site.",
+        "site_stripe_tracking_id": "default",
+        "affiliate_link": "https://s.click.aliexpress.com/e/_c3FWTzfJ",
+        "affiliate_link_verification": "Short link redirected to exact AliExpress item 1005008251771538.",
+        "site_stripe_image": "https://ae-pic-a1.aliexpress-media.com/kf/Se586433ce7464b2a8f64059596127c567.jpg_140x140.jpg",
+        "site_stripe_image_size": "Medium (140x140); image shows the actual bands on the listing.",
+        "status": "Published and verified live. Pages build run 46727260806 concluded success; live URL contains label, affiliate link and promotional image. Commit 6d2c91e61c72e308281355b96152f577fc759da2."
+      }
+    ],
+    "new_exact_matches": [],
+    "publication": {
+      "commit": "6d2c91e61c72e308281355b96152f577fc759da2",
+      "pages_build_run": 46727260806,
+      "status": "GitHub Pages build completed successfully; live HTML verified to contain the explicit alternative label, SiteStripe short link and SiteStripe promotional image URL.",
+      "live_url": "https://chollocesta.github.io/entrenamiento-en-casa-fitness.html"
+    }
+  },
+  "backfilled_confirmed_publication_2026_12_01": {
+    "page": "salud-espalda.html",
+    "status": "Manually published and live before this continuation; recorded here because the previous progress file did not include the latest update.",
+    "product": "Generic unbranded lumbar cushion; category-level alternative only, not a FORTEM cushion and not represented as the Amazon product.",
+    "amazon_context": "A lumbar cushion appears among the Amazon products on the page; no claim that the AliExpress item is the same brand/model.",
+    "aliexpress_listing": "AliExpress item was checked against Spain destination at publication; no fixed price is stored.",
+    "site_stripe_affiliate_link": "https://s.click.aliexpress.com/e/_c34bewUH",
+    "site_stripe_image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfa07917b1b71464da170bec4d789b463n.jpeg_140x140.jpeg",
+    "image_provenance": "AliExpress SiteStripe promotional image, 140x140; exact listing image.",
+    "disclosure_and_label": "Clearly labelled as a generic category alternative, not FORTEM; affiliate notice present.",
+    "status_verification": "Live page rechecked at https://chollocesta.github.io/salud-espalda.html after the explicit user confirmation; both SiteStripe link https://s.click.aliexpress.com/e/_c34bewUH and exact image URL https://ae-pic-a1.aliexpress-media.com/kf/Sfa07917b1b71464da170bec4d789b463n.jpeg_140x140.jpeg are present with a clear generic category-alternative label."
+  },
+  "audit_batch_2026_12_01_2045": {
+    "scope": "Inspected eight previously unreviewed pages; checked their Amazon-link destinations/card structure. Per-page audit remains partial, not complete. Confirmed the Amazon SKU for selected items on the sleep-and-home health page and published one generic, clearly labelled category alternative. No other item was changed.",
+    "pages_reviewed": [
+      {
+        "page": "belleza-serums.html",
+        "inventory_amazon_occurrences": 11,
+        "observation": "Ten product ASIN targets plus Amazon affiliate/disclosure link; model/product checks and AliExpress comparison remain outstanding."
+      },
+      {
+        "page": "black-friday-anticipado.html",
+        "inventory_amazon_occurrences": 25,
+        "observation": "Mix of broad Amazon search URLs and direct ASIN targets; date-stamped campaign page, content not fully reviewed and no AliExpress comparison made in this batch."
+      },
+      {
+        "page": "consumibles.html",
+        "inventory_amazon_occurrences": 16,
+        "observation": "Product cards route to Amazon search URLs (rechargeable batteries, cables, HDMI, charger, power strip), not fixed ASIN variants; exact cross-market comparison unavailable until exact Amazon result selected."
+      },
+      {
+        "page": "ofertas.html",
+        "inventory_amazon_occurrences": 4,
+        "observation": "Three fixed Amazon ASIN product links plus Amazon Goldbox; page copy says selected 3 November 2026, so offers need fresh verification; no AliExpress comparison made."
+      },
+      {
+        "page": "regalos-san-valentin.html",
+        "inventory_amazon_occurrences": 150,
+        "observation": "Many broad Amazon search/category URLs grouped by gift audience and occasion; not individual product SKUs. No AliExpress item matches were tested."
+      },
+      {
+        "page": "salud-piel-unas.html",
+        "inventory_amazon_occurrences": 6,
+        "observation": "Six direct Amazon ASIN product cards (sun-care variants, body cream, Lipikar, nail tools); item-by-item AliExpress checks remain outstanding."
+      },
+      {
+        "page": "salud-sueno-hogar.html",
+        "inventory_amazon_occurrences": 6,
+        "observation": "Six direct Amazon ASIN product cards. Amazon exact-title checks confirmed INNELO 3D sleep mask B09BFFNPX7, Loop Quiet 2 B0D3V6TR98, Philips HU2510/10 humidifier B09ZBJ4HWL, Lewis-Plast 160-piece first-aid kit B08K5QGB2G and Beurer FT09 B0009G5BRW; other products/marketplaces still need item-by-item review."
+      },
+      {
+        "page": "salud.html",
+        "inventory_amazon_occurrences": 24,
+        "observation": "Health hub links to multiple product cards/subpages; only the separately confirmed new lumbar category alternative was backfilled in this audit log. Remaining Amazon candidates still need item-by-item review."
+      }
+    ],
+    "item_checks": [
+      {
+        "page": "salud-sueno-hogar.html",
+        "item": "INNELO 3D sleep mask, Amazon ASIN B09BFFNPX7",
+        "amazon_evidence": "Amazon.es product page title identifies INNELO 3D sleep mask, 2024, contoured/opaque, grey.",
+        "aliexpress_result": "AliExpress dedicated item 1005008048300776 is sold by YLY Boutique Store; its specification identifies the brand as LUNCAY, not INNELO. This is not a same-brand/model match.",
+        "aliexpress_listing": "https://es.aliexpress.com/item/1005008048300776.html",
+        "spain_delivery": "The Spain-localized page showed 226 available units, VAT included in the displayed item price with possible import charges at checkout, shipping estimate 9–14 Dec 2026, and free shipping only at/above €10; stock and dates can change and should be rechecked.",
+        "site_stripe_affiliate_link": "https://s.click.aliexpress.com/e/_c3keyhlF",
+        "redirect_verification": "Opened the SiteStripe link; redirect resolved to item 1005008048300776 with affiliate tracking parameters.",
+        "site_stripe_image": "https://ae-pic-a1.aliexpress-media.com/kf/S16aaa30ff4a34797b854df85dca9052fg.jpg_140x140.jpg",
+        "image_provenance": "Generated in AliExpress SiteStripe from the dedicated item page (140x140); opened image URL and visually confirmed it shows the same black 3D mask.",
+        "publication": "Added as a clearly labelled category alternative, explicitly not INNELO, with affiliate disclosure and no fixed price. Live publication/build verification pending at this log update."
+      },
+      {
+        "page": "salud-sueno-hogar.html",
+        "item": "Loop Quiet 2, Amazon ASIN B0D3V6TR98",
+        "amazon_evidence": "Amazon.es exact search result title Loop Quiet 2 reusable sleep earplugs; no AliExpress comparison conducted."
+      },
+      {
+        "page": "salud-sueno-hogar.html",
+        "item": "Philips HU2510/10 humidifier, Amazon ASIN B09ZBJ4HWL",
+        "amazon_evidence": "Amazon.es exact search result title Philips 2000 NanoCloud HU2510, 31 m², 190 ml/h; no AliExpress comparison conducted."
+      },
+      {
+        "page": "salud-sueno-hogar.html",
+        "item": "Lewis-Plast first-aid kit, 160 pieces, Amazon ASIN B08K5QGB2G",
+        "amazon_evidence": "Amazon.es exact search result title identifies Lewis-Plast 160-piece first-aid kit; no AliExpress comparison conducted."
+      },
+      {
+        "page": "salud-sueno-hogar.html",
+        "item": "Beurer FT09 thermometer, Amazon ASIN B0009G5BRW",
+        "amazon_evidence": "Amazon.es exact search result confirms Beurer FT09 digital body thermometer; no AliExpress comparison conducted."
+      }
+    ],
+    "publication_this_batch": {
+      "page": "salud-sueno-hogar.html",
+      "item": "3D contoured sleep mask identified as LUNCAY on the AliExpress listing; category alternative only, not an exact INNELO match.",
+      "affiliate_link": "https://s.click.aliexpress.com/e/_c3keyhlF",
+      "image": "https://ae-pic-a1.aliexpress-media.com/kf/S16aaa30ff4a34797b854df85dca9052fg.jpg_140x140.jpg",
+      "status": "Published and verified live; latest Pages build succeeded.",
+      "pages_build_run_id": 46730688334,
+      "pages_build_url": "https://github.com/CholloCesta/CholloCesta.github.io/actions/runs/46730688334",
+      "live_page": "https://chollocesta.github.io/salud-sueno-hogar.html",
+      "live_verification": "Live page contains explicit LUNCAY category-alternative label, not-INNELO distinction, date-stamped 226-unit/Spain delivery note, SiteStripe affiliate link and SiteStripe image; Amazon INNELO product card, canonical, per-URL counter and privacy/legal/affiliate links remain present.",
+      "page_commit": "615b9a24de1b5ff863e3771768346832d9e8508c (included in latest successful deployment)",
+      "spain_delivery": "Spain-localized dedicated listing showed 226 units available and estimated delivery 9–14 Dec 2026. The page displayed free shipping only from €10, and cautioned that VAT/import charges may be recalculated at checkout. A dated note on the CholloCesta page explicitly warns stock, delivery, tax and costs can change; no fixed product price is displayed."
+    },
+    "not_published_or_still_pending": [
+      "No exact AliExpress listing was identified for the INNELO brand/model; the generic mask is a labelled category alternative, not a claim of equivalence.",
+      "Other items on all eight pages still need item-by-item AliExpress availability, authenticity/variant, Spain-shipping, SiteStripe-link and image checks.",
+      "No prices were added to HTML."
+    ],
+    "next": "Continue with remaining inventory; do not mark partially inspected pages complete or infer exact matches from generic Amazon search links."
+  },
+  "audit_batch_2026_12_01_2050": {
+    "scope": "Bounded continuation across seven pages. Resolved the three previously unreviewed pages at card/link level and checked selected Amazon ASIN/title pairs; tested AliExpress Spain searches for specific candidates. This remains a partial audit. No product comparison was published because no candidate passed the full Spain delivery, exact-model/label and SiteStripe requirements.",
+    "pages_reviewed": [
+      {
+        "page": "serums-faciales.html",
+        "inventory_amazon_occurrences": 4,
+        "review": "Four fixed Amazon ASIN cards. Amazon.es exact-identifier searches confirmed B08B21PRLM as L’Oréal Revitalift Filler hyaluronic acid + PDRN serum 30 ml; B0C544W2WC as Revolution Pro 10% niacinamide / 1% zinc serum; B08SS5TRP4 as L’Oréal Revitalift Laser night serum with pure retinol 30 ml; and B0BSH3Z6PQ as L’Oréal Revitalift Clinical vitamin C serum 30 ml. AliExpress searches did not identify an exact dedicated product listing for these formulations; the retinol query surfaced a different Revitalift night cream, which was excluded."
+      },
+      {
+        "page": "valoraciones.html",
+        "inventory_amazon_occurrences": 8,
+        "review": "The page contains two product cards with direct ASINs (Finish Quantum Infinity Shine 83 capsules, B09PYLZSQX; Dr. Beckmann Complete Care washing-machine cleaner 250 ml, B00XAFKEZS), alongside Amazon short links and a Goldbox destination. Older visible review observations should not be treated as current. Existing prior-batch exclusions for the Finish and Dr. Beckmann AliExpress searches remain in the preserved history; no new product was promoted."
+      },
+      {
+        "page": "tecnologia.html",
+        "inventory_amazon_occurrences": 30,
+        "review": "Reviewed the 30 Amazon link occurrences and product-card names. Amazon.es exact-ASIN searches confirmed selected cards: TCL 43T69C QLED TV (B0F8QFTXW9), Fire TV Stick 4K Plus (B0F7ZFWVTC), JBL Tuner 3 (B0FM8LZ89W), Philips R3205/12 FM radio alarm (B08F23CDKV), TP-Link RE700X (B09PRG6MJX), UGREEN Nexode 65 W (B091BRJSRN), and Amazfit Active Max (B0G1ZGK7MV). Only these selected items received AliExpress checks; the page remains partial."
+      },
+      {
+        "page": "salud-piel-unas.html",
+        "inventory_amazon_occurrences": 6,
+        "review": "Inspected the six direct product cards and their Amazon targets (facial sun protection, body moisturizers and nail-care tools). AliExpress candidates require separate exact listing verification; generic skincare products and accessories are not treated as matching items. No product passed all required checks in this batch."
+      },
+      {
+        "page": "salud-sueno-hogar.html",
+        "inventory_amazon_occurrences": 6,
+        "review": "Reviewed six direct ASIN cards. The existing LUNCAY sleep-mask alternative remains separately labelled as not INNELO and is not duplicated. Tested Beurer FT09 and INNELO exact-model queries; results did not verify the exact Beurer thermometer or an INNELO-branded listing. The INNELO query produced generic 3D mask results only."
+      },
+      {
+        "page": "salud-ejercicio.html",
+        "inventory_amazon_occurrences": 5,
+        "review": "Reviewed five direct ASIN cards, including the trenas 3 kg rubber medicine ball (B00BELH8TK). An AliExpress query returned generic medicine-ball results with differing makes, designs and weight options; no exact trenas listing/variant was identified. This page remains partial and no generic item was added."
+      },
+      {
+        "page": "salud-espalda.html",
+        "inventory_amazon_occurrences": 7,
+        "review": "Reviewed seven current Amazon link occurrences. The existing generic lumbar cushion alternative remains recorded and explicitly not FORTEM. A new query for the Daga cervical/shoulder heat pad returned no dedicated result; no new alternative was added."
+      }
+    ],
+    "selected_aliexpress_checks": [
+      {
+        "target": "TP-Link Tapo C210 indoor camera (B095CLQ1PT)",
+        "query": "https://es.aliexpress.com/w/wholesale-TP-Link-Tapo-C210.html",
+        "outcome": "Results surfaced Tapo C200/C210 wall-mount accessories and unrelated camera models, not the camera unit; excluded."
+      },
+      {
+        "target": "L’Oréal Revitalift Laser retinol night serum (B08SS5TRP4)",
+        "query": "https://es.aliexpress.com/w/wholesale-Loreal-Revitalift-Retinol-0.2.html",
+        "outcome": "Search surfaced a different L’Oréal Revitalift anti-wrinkle night cream and unrelated serums, not the linked 0.2% retinol serum; excluded."
+      },
+      {
+        "target": "Beurer FT 09 digital body thermometer (B0009G5BRW)",
+        "query": "https://es.aliexpress.com/w/wholesale-Beurer-FT09-thermometer.html",
+        "outcome": "Search results were unrelated medical/electronic items; no exact Beurer FT 09 listing identified; excluded."
+      },
+      {
+        "target": "INNELO 3D sleep mask (B09BFFNPX7)",
+        "query": "https://es.aliexpress.com/w/wholesale-Innelo-3D-sleep-mask.html",
+        "outcome": "No INNELO-branded listing surfaced; generic 3D-mask search results do not establish same brand/model. Previously verified LUNCAY category alternative remains the only published one."
+      },
+      {
+        "target": "Manucurist Trio Coutellerie cuticle kit (B0FK5Z1X7Y)",
+        "query": "https://es.aliexpress.com/w/wholesale-Manucurist-Trio-Coutellerie.html",
+        "outcome": "Search returned general manicure tools/accessories, not the branded three-tool set; no dedicated alternative listing with verified delivery or SiteStripe material."
+      },
+      {
+        "target": "Daga Confort heat pad cervical/shoulder (B0B9SZV29C)",
+        "query": "https://es.aliexpress.com/w/wholesale-Daga-almohadilla-termica.html",
+        "outcome": "AliExpress reported no products matching this exact query; no match."
+      },
+      {
+        "target": "Amazon Fire TV Stick / UGREEN / Amazfit / TCL / JBL technology cards",
+        "queries": [
+          "https://es.aliexpress.com/w/wholesale-UGREEN-Nexode-65W.html",
+          "https://es.aliexpress.com/w/wholesale-Amazfit-Active-MAX-48mm.html",
+          "https://es.aliexpress.com/w/wholesale-TCL-43T69C.html",
+          "https://es.aliexpress.com/w/wholesale-JBL-Tuner-3.html"
+        ],
+        "outcome": "Searches showed adjacent models or accessories rather than a dedicated item matching each linked Amazon model. UGREEN results included the brand’s store and multiple 65 W charger variants, but no verified identical Nexode SKU was established. No exact-match claim."
+      },
+      {
+        "target": "Lewis-Plast 160-piece first-aid kit (B08K5QGB2G)",
+        "query": "https://es.aliexpress.com/w/wholesale-Lewis-Plast-160-pieces-first-aid-kit.html",
+        "dedicated_page": "https://es.aliexpress.com/item/3256813507152344.html",
+        "outcome": "A dedicated page for an unbranded 160-piece kit was reachable; it was not Lewis-Plast and the Spain-localized item page explicitly said it could not ship to the selected address. Therefore it is not a usable alternative and was not published."
+      },
+      {
+        "target": "trenas 3 kg rubber medicine ball (B00BELH8TK)",
+        "query": "https://es.aliexpress.com/w/wholesale-treinas-ball-medicinal-3kg.html",
+        "outcome": "Results included generic medicine balls, with no exact trenas model/3 kg variant verified; excluded."
+      },
+      {
+        "target": "Revolution Pro Miracle 10% Niacinamide / 1% Zinc serum (B0C544W2WC)",
+        "query": "https://es.aliexpress.com/w/wholesale-Revolution-Pro-Miracle-10-Niacinamide.html",
+        "outcome": "The search was noisy and did not surface the linked Revolution Pro product; other niacinamide products are not exact matches and skincare alternatives were not promoted."
+      }
+    ],
+    "site_stripe_and_publication": "AliExpress product searches were available through public web fetch, but the browser could not connect to AliExpress (ERR_CONNECTION_CLOSED / ERR_FAILED). Consequently no authenticated SiteStripe affiliate link or official product-image URL, nor variant-level Spain shipping/stock, could be obtained for a new candidate. No product HTML changed; do not claim a Pages build for this progress-only batch."
+  },
+  "manual_batch_2026_12_01_2058": {
+    "scope": "Follow-up review of serums-faciales.html: inspected all four Amazon product cards/ASIN links and tried focused AliExpress searches for the named serum models. This is not a full page audit; no product HTML was changed.",
+    "amazon_items": [
+      {
+        "item": "L’Oréal Paris Revitalift Filler Hyaluronic Acid + PDRN serum",
+        "asin": "B08B21PRLM",
+        "amazon_url": "https://www.amazon.es/dp/B08B21PRLM?tag=chollocesta-21"
+      },
+      {
+        "item": "Revolution Pro Miracle 10% Niacinamide + 1% Zinc serum",
+        "asin": "B0C544W2WC",
+        "amazon_url": "https://www.amazon.es/dp/B0C544W2WC?tag=chollocesta-21"
+      },
+      {
+        "item": "L’Oréal Paris Revitalift Laser Night Serum, pure retinol 0.2%",
+        "asin": "B08SS5TRP4",
+        "amazon_url": "https://www.amazon.es/dp/B08SS5TRP4?tag=chollocesta-21"
+      },
+      {
+        "item": "L’Oréal Paris Revitalift Clinical 12% Vitamin C serum",
+        "asin": "B0BSH3Z6PQ",
+        "amazon_url": "https://www.amazon.es/dp/B0BSH3Z6PQ?tag=chollocesta-21"
+      }
+    ],
+    "aliexpress_checks": [
+      {
+        "query": "L’Oréal Revitalift Laser pure retinol 0.2 serum 30ml",
+        "outcome": "No exact dedicated product listing was verified. Search discovery produced no usable candidate."
+      },
+      {
+        "query": "L’Oréal Revitalift Filler PDRN serum 30ml",
+        "outcome": "The Spanish localized marketplace search loaded but surfaced unrelated dental products rather than the serum; no dedicated matching item."
+      },
+      {
+        "query": "Revolution Pro 10% Niacinamide 1% Zinc serum",
+        "outcome": "General web search did not identify a dedicated AliExpress product page for the exact brand/formula."
+      },
+      {
+        "query": "L’Oréal Paris Revitalift Clinical 12% Vitamin C serum",
+        "outcome": "No exact dedicated AliExpress product page was verified in this pass."
+      }
+    ],
+    "publication": "No product was added: no exact, usable dedicated AliExpress listing passed verification, and no SiteStripe link/image were generated. Existing Amazon cards, page canonical, and content remain unchanged.",
+    "audit_status": "serums-faciales.html remains partially reviewed; the entire site audit remains incomplete. Current inventory reported immediately before this batch: 45 pages, 804 Amazon-link occurrences, 44 partially reviewed, 1 fully reviewed, 0 untouched.",
+    "next": "Continue item-by-item on another partially reviewed page. Use exact Amazon product targets; exclude generic search pages and unrelated AliExpress results. Publish only exact matches or clearly-labelled category alternatives with a verified dedicated Spain listing, appropriate SiteStripe link/image, stock and shipping."
+  },
+  "manual_batch_2026_12_01_2100": {
+    "scope": "Follow-up on specific beauty catalogue products with dedicated AliExpress Spain page checks. This work did not complete the two category pages, and no product HTML was changed.",
+    "items_checked": [
+      {
+        "page": "belleza.html",
+        "amazon_item": "Khadi Henna Pura 100 g (Amazon ASIN previously recorded as B0coBg14B)",
+        "aliexpress_lead": "Search found unbranded natural henna powder listings, including 500 g variants, not the same brand/product/pack. No valid exact match; potential category alternative not published because Spain availability and SiteStripe material were not verified."
+      },
+      {
+        "page": "belleza.html",
+        "amazon_item": "L’Oréal Casting Crème Gloss shade 400 brown (ASIN previously recorded as B036Uvo5a)",
+        "aliexpress_lead": "Search result pointed to alleged item 1005010115453072; opened Spain-localized AliExpress item page returned “Esta página no existe” and SiteStripe said the item is not eligible for the affiliate program or unavailable in the selected country/region. Excluded."
+      },
+      {
+        "page": "belleza.html",
+        "amazon_item": "Garnier Olia shade 5.0 (ASIN previously recorded as B08moSkvT)",
+        "aliexpress_lead": "Search results yielded broad Garnier/Olia pages only, not a dedicated item verifying shade 5.0 and Spain delivery. No match published."
+      },
+      {
+        "page": "serums-faciales.html",
+        "amazon_items": [
+          "L’Oréal Revitalift Filler with Hyaluronic Acid + PDRN B08B21PRLM",
+          "Revolution Pro Miracle 10% Niacinamide + 1% Zinc B0C544W2WC",
+          "L’Oréal Revitalift Laser 0.2% pure retinol night serum B08SS5TRP4",
+          "L’Oréal Revitalift Clinical 12% Vitamin C B0BSH3Z6PQ"
+        ],
+        "outcome": "Focused AliExpress queries did not return usable dedicated matching listings; a localized Revitalift Filler search returned unrelated dental products."
+      }
+    ],
+    "publication": "No new item added. Did not use a non-matching brand/pack as an exact comparison and did not publish any candidate without a valid dedicated Spain listing plus approved affiliate materials.",
+    "page_status": "belleza.html and serums-faciales.html remain partially reviewed; overall inventory remains 45 pages and 804 Amazon-link occurrences, with 44 partially reviewed, 1 fully reviewed, and 0 not-yet-reviewed at last recorded count.",
+    "next": "Continue auditing one page at a time. Avoid broad search links and AliExpress pages marked ineligible/nonexistent. Publish only a confirmed exact item or a permitted and clearly differentiated category alternative with valid affiliate material and Spain deliverability."
+  },
+  "last_attempt_summary_before_2026_12_01_2102": {
+    "date": "2026-12-01",
+    "result": "Inspected seven pages in this bounded continuation: serums-faciales.html, valoraciones.html and tecnologia.html were the three previously unreviewed pages; salud-piel-unas.html, salud-sueno-hogar.html, salud-ejercicio.html and salud-espalda.html remain partial. Confirmed selected Amazon ASIN/title pairs with Amazon.es search and checked dedicated AliExpress Spain search results for selected candidates. Searches returned unrelated models/accessories, generic category listings, or (for a 160-piece kit) a same-category but unbranded item that cannot ship to Spain. AliExpress browser navigation returned network errors, so no authenticated SiteStripe link/image or delivery-valid candidate could be verified. No product HTML changed; only audit progress will be recorded.",
+    "remaining": "45-page / 804-link inventory remains incomplete: gatos.html alone is fully reviewed; 44 pages are partial. Continue from current remote history, selecting a bounded number of pages and publishing only after the exact or explicitly differentiated alternative has a verified Spain listing, deliverability, seller/model/origin, stock/shipping and official SiteStripe affiliate material."
+  },
+  "audit_batch_2026_12_01_2102": {
+    "scope": "Bounded continuation covering six still-partial pages, with Amazon target resolution for named items and selected Spain-localized AliExpress searches. No product HTML was edited and no item was published. Four query checks touched candidates already listed as excluded in earlier history; these were redundant rechecks without new positive evidence, so their previous exclusions remain unchanged.",
+    "pages_reviewed": [
+      {
+        "page": "cafe-1.html",
+        "inventory_amazon_occurrences": 8,
+        "review": "Inspected the page cards: named coffee products route to broad Amazon search URLs, not fixed product ASINs. The Bonka Natural 1 kg search target is not an exact Amazon SKU/variant. A dedicated AliExpress Spain listing surfaced for BONKA natural whole-bean coffee, 1 kg, item 1005008479650889; the package image says Hostelería Natural. AliExpress showed 96 sales and Spain shipping from Spain with an estimated 3–4 Dec delivery; seller shown as Tienda DESPEGUE, with AliExpress/Miravia fulfillment wording. Seller authorization/authenticity could not be verified independently, and the Amazon broad search does not establish that same package/line. Not published; no SiteStripe materials obtained."
+      },
+      {
+        "page": "champu.html",
+        "inventory_amazon_occurrences": 9,
+        "review": "Resolved selected direct Amazon identifiers using Amazon.es: B08Z2TK729 is Garnier Fructis Nutri Rizos Contouring shampoo 700 ml; B0DGGDPZ8J is Pantene Pro-V Suave y Liso 1,000 ml; B0GHYMT5RG is Timotei Fuerza y Brillo Coco/Ricino 300 ml. The previous inferred association of B00XAIOVCC with Head & Shoulders is not supported by its live Amazon destination: opening it resolved to Instituto Español Champú Suave Piel Sana 750 ml. AliExpress query for Garnier Fructis Nutri Rizos 700 ml returned unrelated haircare listings and no dedicated exact item. A separate Head & Shoulders result (item 1005009079702613, Classic/Menthol Fresh) surfaced during discovery but its exact pack, seller authenticity and deliverability were not verified on a usable product detail page; it does not establish a match for the page item/pack and was not promoted. Other shampoo SKUs remain pending."
+      },
+      {
+        "page": "secadores.html",
+        "inventory_amazon_occurrences": 1,
+        "review": "Amazon.es again returned B08DJ18C85 as Remington Ionic Dry 2200 D3198. This candidate and exact AliExpress query had already been excluded in the earlier progress history; the repeat check was redundant and found only other Remington tools/dryers, not D3198. Previous exclusion stands; no new candidate promoted."
+      },
+      {
+        "page": "cremas-solares-corporales.html",
+        "inventory_amazon_occurrences": 6,
+        "review": "The Delial Garnier Leche SPF 50+ 300 ml exact query was inadvertently repeated despite its previous exclusion. Current localized search results did not show a dedicated matching Delial 300 ml item; no change to the previous exclusion. Other SPF cards/short links remain unresolved."
+      },
+      {
+        "page": "altavoces-bluetooth.html",
+        "inventory_amazon_occurrences": 11,
+        "review": "The Anker Soundcore 3 query was inadvertently repeated despite an earlier exclusion. Current Spain-localized results were earbuds/headphones and unrelated equipment, not a dedicated Soundcore 3 speaker listing. No change to the previous exclusion; the remaining named search-query cards are not fixed Amazon SKUs."
+      },
+      {
+        "page": "detergente-1.html",
+        "inventory_amazon_occurrences": 8,
+        "review": "The broad Ariel Pods query was inadvertently repeated despite an earlier exclusion. Spain-localized results presented mixed Ariel formulations and pack counts (including All-in-1 105 capsules and Platinum 88 capsules), so no single Amazon SKU/variant can be compared; seller authenticity for branded listings was not verified. No change to the existing exclusion."
+      }
+    ],
+    "item_dispositions": [
+      {
+        "page": "cafe-1.html",
+        "amazon_target": "https://www.amazon.es/s?k=cafe+en+grano+bonka+1kg&tag=chollocesta-21",
+        "item_context": "Bonka Natural whole-bean coffee, 1 kg (broad Amazon search destination; no fixed ASIN).",
+        "aliexpress_listing": "https://es.aliexpress.com/item/1005008479650889.html",
+        "outcome": "Dedicated Ali listing title says BONKA Café Natural en grano 1 kg; package photo says Hostelería Natural. Spain shipping from Spain and ETA 3–4 Dec shown; sold by Tienda DESPEGUE. Stock quantity and seller authorization/authenticity not independently verified, and exact product line/pack cannot be established against the broad Amazon search. Excluded from publication; no SiteStripe link/image generated."
+      },
+      {
+        "page": "champu.html",
+        "amazon_target": "https://www.amazon.es/dp/B08Z2TK729?tag=chollocesta-21",
+        "item": "Garnier Fructis Nutri Rizos Contouring shampoo, 700 ml",
+        "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Garnier-Fructis-Nutri-Rizos-700ml.html",
+        "outcome": "Search results were unrelated haircare products; no dedicated exact Garnier Fructis Nutri Rizos 700 ml listing identified. No affiliate materials."
+      },
+      {
+        "page": "champu.html",
+        "amazon_target": "https://www.amazon.es/dp/B00XAIOVCC?tag=chollocesta-21",
+        "resolved_amazon_item": "Instituto Español Champú Suave Piel Sana, 750 ml",
+        "outcome": "Live Amazon destination contradicts the earlier assumed Head & Shoulders identity; do not use it as H&S evidence. No page correction made during this audit."
+      },
+      {
+        "page": "champu.html",
+        "aliexpress_candidate": "https://es.aliexpress.com/item/1005009079702613.html",
+        "candidate_title": "Head & Shoulders Classic / Menthol Fresh shampoo",
+        "outcome": "Discovery result did not verify the exact Amazon-linked item/pack; dedicated product details, seller authenticity and Spain delivery were not established. Excluded; no SiteStripe affiliate link or official image generated."
+      },
+      {
+        "page": "secadores.html",
+        "amazon_target": "https://www.amazon.es/dp/B08DJ18C85?tag=chollocesta-21",
+        "item": "Remington Ionic Dry 2200, D3198",
+        "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Remington-Ionic-Dry-2200-D3198.html",
+        "outcome": "Redundant repeat of previously logged failed candidate; surfaced other models/tools only. Existing exclusion retained; no new conclusion."
+      },
+      {
+        "page": "cremas-solares-corporales.html",
+        "amazon_target": "https://www.amazon.es/s?k=Delial+Garnier+Protector+Leche+SPF+50+300+ml&tag=chollocesta-21",
+        "item": "Delial Garnier Protector Leche SPF 50+, 300 ml",
+        "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Delial-Garnier-Leche-SPF-50-300ml.html",
+        "outcome": "Redundant repeat of prior exclusion; current search results did not surface a dedicated exact Delial 300 ml listing. No new match."
+      },
+      {
+        "page": "altavoces-bluetooth.html",
+        "amazon_target": "https://www.amazon.es/s?k=Anker+Soundcore+3+altavoz&tag=chollocesta-21",
+        "item": "Anker Soundcore 3 speaker (search destination, no fixed SKU)",
+        "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Anker-Soundcore-3-altavoz.html",
+        "outcome": "Redundant repeat of prior exclusion; results were unrelated earbuds/headphones and other equipment, no Soundcore 3 speaker listing. No new match."
+      },
+      {
+        "page": "detergente-1.html",
+        "amazon_target": "https://www.amazon.es/s?k=Ariel+Pods+detergente&tag=chollocesta-21",
+        "item": "Ariel Pods, broad category/search destination without fixed pack/formula",
+        "aliexpress_search": "https://es.aliexpress.com/w/wholesale-Ariel-Pods-Original-detergente-lavadora.html",
+        "outcome": "Redundant repeat of prior exclusion; results showed multiple non-identical capsule counts/formulations and did not establish the same Amazon item. Branded seller authenticity not verified. No new match."
+      }
+    ],
+    "publication": {
+      "product_html_changed": false,
+      "new_exact_matches": [],
+      "new_alternatives": [],
+      "pages_build": "Not applicable; no product page changed."
+    },
+    "inventory_status": "45 product pages / 804 Amazon-link occurrences remain: 44 partially reviewed, gatos.html remains the only fully reviewed page, and 0 untouched pages. No inventory counts/statuses were changed."
+  },
+  "audit_batch_2026_12_01_2112": {
+    "scope": "Bounded follow-up on an unreviewed direct Amazon SKU in lavadoras-secadoras.html. Checked the live Amazon product page and ran an exact model/variant query on AliExpress Spain. No product HTML changed; the new evidence is appended without overwriting earlier audit history.",
+    "pages_reviewed": [
+      {
+        "page": "lavadoras-secadoras.html",
+        "inventory_amazon_occurrences": 1,
+        "amazon_target": "https://www.amazon.es/dp/B0CSDXCL71?tag=chollocesta-21",
+        "amazon_evidence": "The live Amazon.es page title identifies Samsung front-load washing machine WW90CGC04DTEEC, 9 kg, energy class A-10%, AI energy-saving up to 70%, Digital Inverter motor, EcoBubble and steam programs.",
+        "review_status": "partial; one selected Amazon SKU checked, no full-page audit claimed."
+      }
+    ],
+    "selected_aliexpress_checks": [
+      {
+        "amazon_item": "Samsung WW90CGC04DTEEC, 9 kg washer (B0CSDXCL71)",
+        "query": "https://es.aliexpress.com/w/wholesale-Samsung-WW90CGC04DTEEC-9kg.html",
+        "method": "Opened the Spain-localized AliExpress search results in the browser; the search page loaded successfully and displayed the query in its search box.",
+        "outcome": "Visible result cards were unrelated consumer electronics, including Xiaomi Redmi phones/tablet, refurbished Samsung Galaxy Z Flip 4 and Samsung Galaxy A-series phones. No Samsung washer, WW90CGC04DTEEC listing, or appliance product detail page was surfaced. Search results are not a dedicated listing and cannot establish item stock, Spain delivery, seller/model provenance, affiliate eligibility, SiteStripe tracking link, or official item-identical image. Excluded from publication; no alternative was added.",
+        "affiliate_materials": "Not generated: no eligible dedicated candidate was established."
+      }
+    ],
+    "publication": "No product changes. Existing Amazon content, canonical URLs, counters and legal/disclosure material were left untouched.",
+    "audit_status": "Inventory unchanged: 45 pages / 804 Amazon-link occurrences; 44 partially reviewed, gatos.html fully reviewed, 0 untouched. lavadoras-secadoras.html remains partial.",
+    "next": "Continue on a different unsearched direct-SKU candidate. Avoid rechecking the same Samsung appliance or candidates already excluded in preserved history. Publish only if a dedicated AliExpress Spain item page, Spain stock/delivery, exact model or transparently labelled permitted category alternative, affiliate-eligible SiteStripe URL and official item-identical image are all verified."
+  },
+  "manual_batch_2026_12_01_2116": {
+    "scope": "Bounded follow-up on two previously unsearched direct Amazon ASINs on the still-partial health exercise page. Both Amazon Spain destinations were opened and verified against their product titles. Two focused Spain-localized AliExpress searches found no exact branded/model listing. One generic dumbbell result was opened as a possible category substitute but the detail page did not expose enough verifiable model/seller/shipping/stock data; it was not published. No product HTML was edited.",
+    "pages_reviewed": [
+      {
+        "page": "salud-ejercicio.html",
+        "inventory_amazon_occurrences": 5,
+        "review_status": "partial; selected two of five direct product cards; no full-page review claimed.",
+        "items": [
+          {
+            "item": "Mobiclinic adjustable dumbbell set, 2-in-1, 2–30 kg (Amazon ASIN B0CQP9F2J9)",
+            "amazon_target": "https://www.amazon.es/dp/B0CQP9F2J9?tag=chollocesta-21",
+            "amazon_evidence": "Opened live Amazon.es page; title identifies Mobiclinic adjustable 2-in-1 dumbbells, selectable weight range 2–30 kg, padded extension bar and anti-slip nuts.",
+            "aliexpress_query": "https://es.aliexpress.com/w/wholesale-Mobiclinic-mancuernas-ajustables-20kg.html",
+            "aliexpress_result": "No Mobiclinic-branded product was surfaced. The localized results included generic products, among them an advertised 44 lb (about 20 kg) multi-function adjustable set (item 1005013717702279), but this does not establish the same brand/model or contents. Its dedicated Spain page opened with no usable product detail content; seller, chosen weight/contents, delivery to Spain, stock status and affiliate eligibility could not be confirmed. The search card indicated only one remaining and one sale; not sufficient as a dependable recommendation.",
+            "disposition": "No exact match; generic category alternative not published because the dedicated page and seller/variant/stock/delivery could not be verified and available-supply signal was weak. No SiteStripe link/image generated."
+          },
+          {
+            "item": "Sunny Health & Fitness Mini Stepper with resistance bands (Amazon ASIN B08GYQFT5W)",
+            "amazon_target": "https://www.amazon.es/dp/B08GYQFT5W?tag=chollocesta-21",
+            "amazon_evidence": "Opened live Amazon.es page; title confirms Sunny Health & Fitness Mini Stepper with resistance bands, height adjustment and LCD; the active Amazon listing showed stock and Amazon as seller, though this was not added to the site.",
+            "aliexpress_query": "https://es.aliexpress.com/w/wholesale-Sunny-Health-Fitness-mini-stepper-SF-S0978.html",
+            "aliexpress_result": "The Spain-localized AliExpress search did not surface a dedicated Sunny Health & Fitness SF-S0978 mini-stepper. Visible matches were unrelated goods (including an ab wheel, a smart band, resistance-band accessory listings and small construction equipment), not this stepper.",
+            "disposition": "No exact item or suitable verifiable category substitute identified. Search-results-only leads cannot establish an item page, Spain deliverability, stock, seller provenance, SiteStripe eligibility or official image. No affiliate materials generated; not published."
+          }
+        ]
+      }
+    ],
+    "publication": "No product HTML changes. Existing Amazon cards, canonical URL, page counter, disclosure and legal links remain unchanged.",
+    "audit_status": "Inventory unchanged: 45 product pages / 804 Amazon-link occurrences; 44 partially reviewed, gatos.html fully reviewed, 0 untouched. salud-ejercicio.html remains partial.",
+    "next": "Continue with a different not-yet-searched direct ASIN; do not repeat the stepper or Mobiclinic comparisons. Publish only after a dedicated AliExpress Spain product page, exact target or clearly-labelled suitable category substitute, verifiable seller and variant, Spain shipping/stock, SiteStripe link and matching official image are all confirmed."
+  },
+  "batch_2026_12_01_late_evening": {
+    "logged_at": "2026-12-01T21:21:00+01:00",
+    "scope": "Bounded direct-ASIN item pass on tecnologia.html, testing three specific product candidates against AliExpress Spain; this page remains partially reviewed.",
+    "amazon_targets_confirmed": [
+      "Govee Outdoor LED Strip 10 m RGBIC IP65 (B0BXKWTDC6)",
+      "TP-Link RE700X AX3000 Wi-Fi 6 range extender (B09PRG6MJX)",
+      "UGREEN Nexode 65 W USB-C multiport charger (B091BRJSRN)"
+    ],
+    "aliexpress_results": "No exact product-and-variant candidate passed verification. Govee query surfaced generic lighting rather than a Govee listing; the TP-Link and UGREEN exact model searches did not provide a verifiable dedicated item page with seller/authenticity, variant, stock and Spain delivery evidence. No prices were saved, no SiteStripe affiliate links/images generated, and no HTML was changed.",
+    "publication": "None. Existing Amazon cards and all other page content remain unchanged.",
+    "continuation": "tecnologia.html remains partial; continue with other unexamined direct Amazon ASINs on this page, then proceed page by page."
+  },
+  "manual_batch_2026_12_01_2139": {
+    "logged_at": "2026-12-01T21:39:00+01:00",
+    "scope": "Bounded item-level check of one remaining direct Amazon ASIN on salud-ejercicio.html (PROIRON mat). Tested dedicated AliExpress Spain listings for exact-model and clearly differentiated category alternatives. The page and wider site audit remain partial.",
+    "pages_reviewed": [
+      {
+        "page": "salud-ejercicio.html",
+        "inventory_amazon_occurrences": 5,
+        "review_status": "partial; one of five direct product cards checked in this batch; no full-page audit claimed.",
+        "amazon_item": "PROIRON NBR exercise/yoga mat, Amazon ASIN B07BKQRWHT.",
+        "amazon_target": "https://www.amazon.es/dp/B07BKQRWHT?tag=chollocesta-21",
+        "amazon_evidence": "Amazon.es search and live product page identify PROIRON yoga mat with NBR exercise mat listing; selectable sizes/thicknesses include the card variant 10 mm. The page remains partial; TechStone resistance bands remain unchecked in this batch."
+      }
+    ],
+    "aliexpress_checks": [
+      {
+        "amazon_item": "PROIRON NBR mat (B07BKQRWHT)",
+        "query": "https://es.aliexpress.com/w/wholesale-PROIRON-NBR-yoga-mat-183x61-10mm.html",
+        "outcome": "The exact-model search did not surface a PROIRON product listing. Dedicated exercise/yoga mats appeared, but they were not the PROIRON item and are treated only as distinct-category alternatives."
+      },
+      {
+        "candidate": "YECOKISO mat, item 1005006252216897",
+        "dedicated_listing": "https://es.aliexpress.com/item/1005006252216897.html",
+        "evidence": "Dedicated Spain-localized page identified YECOKISO model YC0101088, 183 x 61 cm, 10 mm, TPE, origin China. Page showed saleable stock (quantity varied between page loads), 43 sold, 9 ratings at 4.1/5, sold/fulfilled by YECOKISO Official Store (95.6% positive), free shipping to Spain estimated 14–21 Dec 2026, VAT included with possible checkout charges. This is not PROIRON, not NBR, and not an exact brand/model/variant match.",
+        "site_stripe_tracking_id": "default",
+        "site_stripe_affiliate_link": "https://s.click.aliexpress.com/e/_c4Niecod",
+        "affiliate_redirect_check": "SiteStripe short link opened and redirected to AliExpress item 1005006252216897 with affiliate parameters.",
+        "site_stripe_image": "https://ae-pic-a1.aliexpress-media.com/kf/H102ce340f3e04302951095288cc910d1S.jpg_350x350.jpg",
+        "image_check": "Generated via AliExpress SiteStripe from that dedicated item; opened image URL and confirmed it is a listing product image.",
+        "disposition": "Not retained/published: the listing was only a category alternative; its modest signal (4.1 from 9 ratings, 43 sales) was too weak for CholloCesta promotion, despite seller and delivery details. No static price was used."
+      },
+      {
+        "candidate": "YECOKISO 10 mm yoga mat, item 1005003518140920",
+        "dedicated_listing": "https://es.aliexpress.com/item/1005003518140920.html",
+        "evidence": "Spain-localized details/search identified YECOKISO, 183 x 61 cm, 10 mm, 4.8/5 and 500+ sold; still a distinct category alternative, not PROIRON.",
+        "site_stripe_result": "SiteStripe said the item was not eligible for the affiliate program or unavailable in the selected country/region; no tracked URL or promotional image generated. Not published."
+      },
+      {
+        "candidate": "SMALLRUN mat, item 1005008306594056",
+        "dedicated_listing": "https://es.aliexpress.com/item/1005008306594056.html",
+        "evidence": "Page title/model: 180 x 60 cm, 10 mm NBR, with bag/strap/band; 4.7 from 73 ratings, 489 sold.",
+        "site_stripe_result": "SiteStripe explicitly said the item was not eligible for the affiliate program or unavailable in the selected country/region. No tracked URL/image; not published."
+      },
+      {
+        "candidate": "HAGMOO mat, item 1005010750570435",
+        "dedicated_listing": "https://es.aliexpress.com/item/1005010750570435.html",
+        "evidence": "Page title identifies 180 x 60 cm, 10 mm NBR mat with bag/strap/resistance band; 5.0 from 8 ratings, 87 sold; sold by HAGMOO 2026 Store. Spain page showed delivery from Spain, €1 shipping and an estimated arrival before 4 Dec 2026.",
+        "site_stripe_result": "SiteStripe explicitly said the item was not eligible for the affiliate program or unavailable in the selected country/region. No tracked URL/image; not published."
+      }
+    ],
+    "temporary_trial_and_final_state": {
+      "trial": "A clearly labelled YECOKISO category-alternative card was briefly committed to salud-ejercicio.html (commit 0ba0efcc41fa79e24c0f947cece68f389111a6f2). Pages build run 46738804140 succeeded; cache-busted live fetch returned 200 and its extracted text showed the explicit not-PROIRON distinction and dated Spain delivery/seller evidence. The SiteStripe link/image had been verified before the trial.",
+      "rollback_reason": "Upon reviewing the low product rating/review count and limited sales signal, the item was not strong enough for a curated CholloCesta recommendation. The higher-rated YECOKISO, SMALLRUN and HAGMOO alternatives tested were not affiliate-eligible, so none met all publication requirements.",
+      "revert_commit": "9c488cd323134a4bfbda79601dceea6bfc877ec5",
+      "pages_build_run_id": 46739824518,
+      "pages_build_status": "success",
+      "final_live_verification": "Cache-busted live page returned 200 after successful reversion. GitHub main raw source matches the pre-trial HTML byte-for-byte (SHA-256 c34c1235578c3082aefa643e25ef76d89e574cfbe8e25b03e8707c43bdeb8bfc). The Amazon PROIRON card, canonical, affiliate disclosure, per-page counter, privacy/legal/affiliate links remain; no AliExpress alternative is present and no price was added."
+    },
+    "publication": {
+      "final_product_html_changed": false,
+      "new_exact_matches": [],
+      "new_alternatives": [],
+      "final_pages_build_run_id": 46739824518,
+      "status": "No comparison published; trial card was reverted after quality review."
+    },
+    "audit_status": "Inventory unchanged: 45 product pages / 804 Amazon-link occurrences; 44 partially reviewed, gatos.html remains the only fully reviewed page, 0 untouched pages. salud-ejercicio.html remains partial.",
+    "next": "Continue with a different unreviewed direct Amazon target; do not repeat the PROIRON search or the four AliExpress listings ruled out here. Check remaining partial pages item by item and publish only exact matches or strong, clearly labelled alternatives with an eligible SiteStripe link/image and verified Spanish shipping/stock."
+  },
+  "manual_batch_2026_12_01_2148": {
+    "logged_at": "2026-12-01T21:48:00+01:00",
+    "scope": "Manual follow-up using search results on the remaining direct item in salud-ejercicio.html. Browser product-page verification and authenticated SiteStripe were unavailable due account tool quota, so this is not a completed comparison and no page HTML changed.",
+    "amazon_item": {
+      "item": "TechStone resistance bands set, 5 resistance levels",
+      "asin": "B088DZWSF6",
+      "amazon_url": "https://www.amazon.es/TechStone-Resistencia-Musculaci%C3%B3n-Ejercicios-Almacenamiento/dp/B088DZWSF6",
+      "evidence": "Search result title confirms TechStone bands set; five resistance levels."
+    },
+    "aliexpress_search": {
+      "query": "TechStone resistance bands AliExpress Spain",
+      "results": "Search results returned generic AliExpress resistance-band category listings and an AliExpress Business promotional result for TechStone, but no dedicated item detail page confirming the exact pack, seller, Spain stock/delivery or affiliate eligibility."
+    },
+    "disposition": "No exact match or qualified alternative verified. No SiteStripe link or item-specific image obtained; not published.",
+    "limitations": "Browser session could not open the AliExpress product search during this check; the current user-account usage quota temporarily made the browser unavailable. Search snippets alone are not treated as listing evidence.",
+    "audit_status": "salud-ejercicio.html remains partial. The latest recorded inventory remains 45 pages / 804 Amazon occurrences; gatos.html is the sole fully reviewed page and the other 44 are partial.",
+    "next": "Resume in-browser item-by-item checks when browser usage is available. Do not promote the broad AliExpress category result or claim exact product match from search snippets."
+  }
+}

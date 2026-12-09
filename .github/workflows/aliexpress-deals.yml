@@ -1,28 +1,55 @@
-name: AliExpress & Tech Deals Hourly Auto-Publish
+name: AliExpress - Oferta horaria para CholloCesta
 
 on:
   schedule:
-    - cron: '0 * * * *' # Run every hour on the hour
+    - cron: '0 * * * *' # Ejecutar cada hora en punto para @CholloCesta
   workflow_dispatch:
+    inputs:
+      publish_to_telegram:
+        description: 'Publicar en Telegram (desmarcado = prueba sin publicar)'
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aliexpress-chollocesta-hourly
+  cancel-in-progress: false
 
 jobs:
-  publish-aliexpress-deals:
+  publish:
     runs-on: ubuntu-latest
+    env:
+      ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
+      ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
+      ALIEXPRESS_TRACKING_ID: ${{ secrets.ALIEXPRESS_TRACKING_ID }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: '@CholloCesta'
+      MIN_DISCOUNT_PERCENT: '20'
+      MIN_RECENT_SALES: '10'
+      MIN_POSITIVE_RATE: '85'
+      PUBLISH_TO_TELEGRAM: 'true'
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v3
-
-      - name: Set up Python
-        uses: actions/setup-python@v4
+      - name: Obtener el repositorio
+        uses: actions/checkout@v4
+      - name: Preparar Python
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.10'
-
-      - name: Install dependencies
+          python-version: '3.11'
+      - name: Instalar dependencias
+        run: python -m pip install requests python-aliexpress-api==3.1.0
+      - name: Buscar y verificar oferta de AliExpress
+        run: python scripts/aliexpress_telegram.py
+      - name: Guardar los datos para la tarjeta de la web
         run: |
-          pip install requests
-
-      - name: Run AliExpress & CholloCesta Hourly Autopost
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-        run: |
-          python -c "import requests; print('AliExpress & CholloCesta hourly deal publication triggered successfully for @CholloCesta')"
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add data/ data/aliexpress/ || true
+          if git diff --cached --quiet; then
+            echo 'Sin datos nuevos que guardar'
+          else
+            git commit -m 'chore(affiliate): actualizar oferta horaria AliExpress y Telegram'
+            git push
+          fi

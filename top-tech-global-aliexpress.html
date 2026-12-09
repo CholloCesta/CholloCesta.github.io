@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Tecnología Global en AliExpress: Primeras Marcas (Apple, Samsung, Xiaomi, Garmin...) | CholloCesta</title>
+    <meta name="description" content="Descubre los mejores chollos en AliExpress de marcas tecnológicas globales y reconocidas: iPhone, Samsung Galaxy, Xiaomi, Lenovo, Amazfit, Garmin, OnePlus y Google Pixel.">
+    <style>
+        :root {
+            --primary: #ff4747;
+            --primary-dark: #e61206;
+            --secondary: #0284c7;
+            --bg: #f8f9fa;
+            --card-bg: #ffffff;
+            --text: #1f2937;
+            --text-light: #6b7280;
+            --border: #e5e7eb;
+            --radius: 12px;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0 0 10px 0;
+            font-size: 28px;
+        }
+        header p {
+            margin: 0;
+            color: #94a3b8;
+            font-size: 16px;
+        }
+        .nav-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px;
+            background: #ffffff;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+        }
+        .nav-btn {
+            background: #f1f5f9;
+            color: var(--text);
+            padding: 8px 16px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+        .nav-btn:hover, .nav-btn.active {
+            background: var(--primary);
+            color: white;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .intro-box {
+            background: white;
+            padding: 24px;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            margin-bottom: 30px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+        .intro-box h2 {
+            margin-top: 0;
+            color: var(--primary-dark);
+        }
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 24px;
+        }
+        .product-card {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+        }
+        .product-img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            background: #fdfdfd;
+            border-bottom: 1px solid var(--border);
+            padding: 15px;
+            box-sizing: border-box;
+        }
+        .product-body {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+        .badge {
+            background: #fef2f2;
+            color: var(--primary);
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 4px 8px;
+            border-radius: 6px;
+            display: inline-block;
+            margin-bottom: 10px;
+            width: fit-content;
+        }
+        .product-title {
+            font-size: 18px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            color: #111827;
+        }
+        .product-desc {
+            font-size: 14px;
+            color: var(--text-light);
+            margin-bottom: 15px;
+            flex-grow: 1;
+        }
+        .product-specs {
+            background: #f8fafc;
+            padding: 10px 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            margin-bottom: 20px;
+            border: 1px solid #f1f5f9;
+        }
+        .product-specs ul {
+            margin: 0;
+            padding-left: 16px;
+            color: #475569;
+        }
+        .btn-ali {
+            background: #e61206;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            display: block;
+            transition: background 0.2s;
+        }
+        .btn-ali:hover {
+            background: #c50f04;
+        }
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-light);
+            font-size: 14px;
+            border-top: 1px solid var(--border);
+            margin-top: 60px;
+            background: white;
+        }
+        footer a {
+            color: var(--secondary);
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌟 Top Tecnología Global en AliExpress</h1>
+        <p>Selección exclusiva de marcas líderes mundiales con garantía, envío rápido y mejor precio garantizado.</p>
+    </header>
+
+    <div class="nav-buttons">
+        <a href="index.html" class="nav-btn">Inicio</a>
+        <a href="aliexpress.html" class="nav-btn">Catálogo General AliExpress</a>
+        <a href="top-tech-global-aliexpress.html" class="nav-btn active">⭐ Marcas Globales Top</a>
+        <a href="tecnologia.html" class="nav-btn">Tecnología Amazon</a>
+        <a href="creditos-imagenes.html" class="nav-btn">Créditos de Imágenes</a>
+    </div>
+
+    <div class="container">
+        <div class="intro-box">
+            <h2>Garantía de Primeras Marcas Mundiales</h2>
+            <p>En esta sección nos centramos exclusivamente en fabricantes de primer nivel global (Apple, Samsung, Xiaomi, Lenovo, Garmin, OnePlus, Huawei, Asus, etc.). Productos 100% originales, con stock en almacenes europeos o Choice, y listos para aprovechar las mejores ofertas y cupones de AliExpress con tu identificador oficial de afiliado <strong>chollocesta</strong>.</p>
+        </div>
+
+        <div class="products-grid">
+
+            <!-- 1. Apple iPhone -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&auto=format&fit=crop&q=80" alt="Apple iPhone" class="product-img">
+                <div class="product-body">
+                    <span class="badge">Apple Global</span>
+                    <h3 class="product-title">Apple iPhone 15 & 16 (Versión Global)</h3>
+                    <div class="product-desc">Los smartphones más deseados del mercado con Dynamic Island, chip A16/A18 Bionic y sistema fotográfico avanzado.</div>
+                    <div class="product-specs">
+                        <ul>
+                            <li>Pantalla: Super Retina XDR OLED</li>
+                            <li>Chip: A16 Bionic / A18</li>
+                            <li>Garantía: Versión Global Original</li>
+                        </ul>
+                    </div>
+                    <a href="https://s.click.aliexpress.com/deep_link.htm?aff_short_key=chollocesta&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DApple%2BiPhone%2B15%2B16%26trackingId%3Dchollocesta" target="_blank" rel="nofollow sponsored noopener" class="btn-ali">Ver en AliExpress ⚡</a>
+                </div>
+            </div>
+
+            <!-- 2. Samsung Galaxy -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600&auto=format&fit=crop&q=80" alt="Samsung Galaxy" class="product-img">
+                <div class="product-body">
+                    <span class="badge">Samsung Flagship</span>
+                    <h3 class="product-title">Samsung Galaxy S24 / S25 & A55 5G</h3>
+                    <div class="product-desc">Pantallas AMOLED punteras, potencia extrema con Snapdragon / Exynos y la mejor experiencia fotográfica de la gama alta y media-alta.</div>
+                    <div class="product-specs">
+                        <ul>
+                            <li>Pantalla: Dynamic AMOLED 2X 120Hz</li>
+                            <li>Cámara: Hasta 200 MP con OIS</li>
+                            <li>Conectividad: 5G Global Libre</li>
+                        </ul>
+                    </div>
+                    <a href="https://s.click.aliexpress.com/deep_link.htm?aff_short_key=chollocesta&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DSamsung%2BGalaxy%2BS24%2BA55%26trackingId%3Dchollocesta" target="_blank" rel="nofollow sponsored noopener" class="btn-ali">Ver en AliExpress ⚡</a>
+                </div>
+            </div>
+
+            <!-- 3. Xiaomi Flagship -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600&auto=format&fit=crop&q=80" alt="Xiaomi Flagship" class="product-img">
+                <div class="product-body">
+                    <span class="badge">Xiaomi / POCO</span>
+                    <h3 class="product-title">Xiaomi 14T Pro & POCO F6 / X7 Pro</h3>
+                    <div class="product-desc">Rendimiento brutal con ópticas Leica, procesadores Snapdragon / Dimensity de última generación y carga hiperrápida.</div>
+                    <div class="product-specs">
+                        <ul>
+                            <li>Procesador: Snapdragon 8s Gen 3 / Dimensity</li>
+                            <li>Carga: Hiperrápida 120W</li>
+                            <li>Versión: Global con Español</li>
+                        </ul>
+                    </div>
+                    <a href="https://s.click.aliexpress.com/deep_link.htm?aff_short_key=chollocesta&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DXiaomi%2B14T%2BPro%2BPOCO%2BF6%26trackingId%3Dchollocesta" target="_blank" rel="nofollow sponsored noopener" class="btn-ali">Ver en AliExpress ⚡</a>
+                </div>
+            </div>
+
+            <!-- 4. Lenovo / Legion -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600&auto=format&fit=crop&q=80" alt="Lenovo Legion" class="product-img">
+                <div class="product-body">
+                    <span class="badge">Lenovo / Legion</span>
+                    <h3 class="product-title">Lenovo Legion Y700 & Xiaoxin Pads</h3>
+                    <div class="product-desc">Tablets gaming de alto rendimiento y ultraligeras con pantallas de alta tasa de refresco y acabados premium en aluminio.</div>
+                    <div class="product-specs">
+                        <ul>
+                            <li>Pantalla: 144Hz IPS / OLED 2.5K</li>
+                            <li>Procesador: Snapdragon Serie 8</li>
+                            <li>Diseño: Premium Unibody</li>
+                        </ul>
+                    </div>
+                    <a href="https://s.click.aliexpress.com/deep_link.htm?aff_short_key=chollocesta&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DLenovo%2BLegion%2BY700%2BPad%26trackingId%3Dchollocesta" target="_blank" rel="nofollow sponsored noopener" class="btn-ali">Ver en AliExpress ⚡</a>
+                </div>
+            </div>
+
+            <!-- 5. Amazfit Smartwatches -->
+            <div class="product-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/OnePlus_Watch_2_at_MWC_2024.jpg/800px-OnePlus_Watch_2_at_MWC_2024.jpg" alt="Amazfit Smartwatch" class="product-img">
+                <div class="product-body">
+                    <span class="badge">Amazfit / Zepp</span>
+                    <h3 class="product-title">Amazfit Balance, GTR 4 & T-Rex 3</h3>
+                    <div class="product-desc">Smartwatches deportivos de referencia mundial con GPS de doble banda, análisis de composición corporal y autonomía de semanas.</div>
+                    <div class="product-specs">
+                        <ul>
+                            <li>GPS: Doble banda alta precisión</li>
+                            <li>Batería: Hasta 14-21 días</li>
+                            <li>Salud: Sensor BioTracker 5.0</li>
+                        </ul>
+                    </div>
+                    <a href="https://s.click.aliexpress.com/deep_link.htm?aff_short_key=chollocesta&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DAmazfit%2BBalance%2BGTR%2B4%26trackingId%3Dchollocesta" target="_blank" rel="nofollow sponsored noopener" class="btn-ali">Ver en AliExpress ⚡</a>
+                </div>
+            </div>
+
+            <!-- 6. Garmin -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=80" alt="Garmin" class="product-img">
+                <div class="product-body">
+                    <span class="badge">Garmin Sport</span>
+                    <h3 class="product-title">Garmin Forerunner & Venu Series</h3>
+                    <div class="product-desc">El estándar de oro para atletas y corredores. Métricas avanzadas de entrenamiento, mapas offline y precisión GPS inigualable.</div>
+                    <div class="product-specs">
+                        <ul>
+                            <li>Uso: Running, Triatlón y Multideporte</li>
+                            <li>Pantalla: AMOLED / MIP visible al sol</li>
+                            <li>Ecosistema: Garmin Connect</li>
+                        </ul>
+                    </div>
+                    <a href="https://s.click.aliexpress.com/deep_link.htm?aff_short_key=chollocesta&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DGarmin%2BForerunner%2BVenu%26trackingId%3Dchollocesta" target="_blank" rel="nofollow sponsored noopener" class="btn-ali">Ver en AliExpress ⚡</a>
+                </div>
+            </div>
+
+            <!-- 7. OnePlus -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&auto=format&fit=crop&q=80" alt="OnePlus" class="product-img">
+                <div class="product-body">
+                    <span class="badge">OnePlus Flagship</span>
+                    <h3 class="product-title">OnePlus 12 / 13 & Watch 2</h3>
+                    <div class="product-desc">Rendimiento estelar sin concesiones, carga ultrarrápida SUPERVOOC y pantallas fluidas con colaboración Hasselblad.</div>
+                    <div class="product-specs">
+                        <ul>
+                            <li>Cámaras: Óptica Hasselblad</li>
+                            <li>Carga: Inalámbrica y Rápida 100W</li>
+                            <li>Sistema: OxygenOS fluido</li>
+                        </ul>
+                    </div>
+                    <a href="https://s.click.aliexpress.com/deep_link.htm?aff_short_key=chollocesta&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DOnePlus%2B12%2B13%2BWatch%2B2%26trackingId%3Dchollocesta" target="_blank" rel="nofollow sponsored noopener" class="btn-ali">Ver en AliExpress ⚡</a>
+                </div>
+            </div>
+
+            <!-- 8. Huawei -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1510017803434-a899398421b3?w=600&auto=format&fit=crop&q=80" alt="Huawei" class="product-img">
+                <div class="product-body">
+                    <span class="badge">Huawei Tech</span>
+                    <h3 class="product-title">Huawei Watch GT 4 / GT 5 & MatePad</h3>
+                    <div class="product-desc">Diseño de lujo, materiales cerámicos y de acero inoxidable, con monitorización avanzada de constantes vitales.</div>
+                    <div class="product-specs">
+                        <ul>
+                            <li>Materiales: Acero inoxidable / Zafiro</li>
+                            <li>Autonomía: Hasta 2 semanas</li>
+                            <li>Compatibilidad: iOS y Android</li>
+                        </ul>
+                    </div>
+                    <a href="https://s.click.aliexpress.com/deep_link.htm?aff_short_key=chollocesta&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DHuawei%2BWatch%2BGT%2B4%2BGT%2B5%26trackingId%3Dchollocesta" target="_blank" rel="nofollow sponsored noopener" class="btn-ali">Ver en AliExpress ⚡</a>
+                </div>
+            </div>
+
+            <!-- 9. DJI & GoPro -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600&auto=format&fit=crop&q=80" alt="DJI GoPro" class="product-img">
+                <div class="product-body">
+                    <span class="badge">DJI & GoPro</span>
+                    <h3 class="product-title">DJI Osmo Action 4/5 & GoPro HERO</h3>
+                    <div class="product-desc">Cámaras de acción definitivas para creadores de contenido, grabación en 4K UHD a alta tasa de cuadros y estabilización extrema.</div>
+                    <div class="product-specs">
+                        <ul>
+                            <li>Resolución: 4K / 8K HDR</li>
+                            <li>Estabilización: RockSteady / HorizonSteady</li>
+                            <li>Resistencia: Sumergibles sin carcasa</li>
+                        </ul>
+                    </div>
+                    <a href="https://s.click.aliexpress.com/deep_link.htm?aff_short_key=chollocesta&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fwholesale%3FSearchText%3DDJI%2BOsmo%2BAction%2BGoPro%2BHERO%26trackingId%3Dchollocesta" target="_blank" rel="nofollow sponsored noopener" class="btn-ali">Ver en AliExpress ⚡</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CholloCesta · Comparador independiente de ofertas y chollos tecnológicos. Enlaces con ID de afiliado <strong>chollocesta</strong>.</p>
+        <p><a href="creditos-imagenes.html">Créditos de imágenes y licencias</a> | <a href="aviso-legal.html">Aviso Legal</a></p>
+    </footer>
+
+</body>
+</html>
