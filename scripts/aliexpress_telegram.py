@@ -37,8 +37,14 @@ LATEST_FILE = DATA_DIR / "latest.json"
 POSTED_FILE = DATA_DIR / "posted.json"
 
 QUERIES = [
-    "maquillaje belleza",
-    "accesorios cuidado cabello",
+    "ofertas chollos",
+    "hogar jardin",
+    "herramientas bricolaje",
+    "deporte aire libre",
+    "ropa moda accesorios",
+    "juguetes niños",
+    "coche moto",
+    "mascotas",
     "gadgets hogar cocina",
     "accesorios tecnologia movil",
 ]
