@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Select one verified AliExpress affiliate offer and publish it to Telegram + JSON.
 
-Uses official AliExpress Open Platform IOP SDK signature (HMAC-SHA256) directly against
-https://api-sg.aliexpress.com/sync without third-party wrapper issues.
+Uses official AliExpress Open Platform IOP SDK signature (HMAC-SHA256: secret + query_str + secret)
+directly against https://api-sg.aliexpress.com/sync.
 """
 from __future__ import annotations
 
@@ -43,7 +43,6 @@ MIN_RECENT_SALES = int(os.getenv("MIN_RECENT_SALES", "10"))
 MIN_POSITIVE_RATE = Decimal(os.getenv("MIN_POSITIVE_RATE", "85"))
 MAX_PER_QUERY = 40
 MAX_POSTED_IDS = 300
-PARTNER_ID = "iop-sdk-python-20220609"
 
 
 def required_env(name: str) -> str:
@@ -88,11 +87,12 @@ def read_posted() -> list[str]:
 
 
 def generar_firma(params: dict, app_secret: str) -> str:
-    ordenados = sorted(params.items())
-    cadena = "".join(f"{k}{v}" for k, v in ordenados)
+    sorted_keys = sorted(params.keys())
+    query_str = "".join([f"{k}{params[k]}" for k in sorted_keys])
+    to_sign = app_secret + query_str + app_secret
     return hmac.new(
         app_secret.encode("utf-8"),
-        cadena.encode("utf-8"),
+        to_sign.encode("utf-8"),
         hashlib.sha256
     ).hexdigest().upper()
 
@@ -107,21 +107,17 @@ def llamar_api_aliexpress(keywords: str, page_size: int = 40) -> dict:
 
     params = {
         "app_key": app_key,
-        "format": "json",
         "keywords": keywords,
         "method": "aliexpress.affiliate.product.query",
         "page_no": "1",
         "page_size": str(page_size),
-        "partner_id": PARTNER_ID,
         "ship_to_country": "ES",
         "sign_method": "sha256",
-        "simplify": "false",
         "sort": "LAST_VOLUME_DESC",
         "target_currency": "EUR",
         "target_language": "ES",
         "timestamp": timestamp_ms,
         "tracking_id": tracking_id,
-        "v": "2.0",
     }
 
     params["sign"] = generar_firma(params, app_secret)
