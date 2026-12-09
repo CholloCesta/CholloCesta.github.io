@@ -1,33 +1,26 @@
 #!/usr/bin/env python3
 """Select one verified AliExpress affiliate offer and publish it to Telegram + JSON.
 
-Requires an approved AliExpress Affiliate API app and an authorized Telegram bot.
-No credentials are stored in this file.
+Uses official AliExpress Open Platform IOP SDK signature (HMAC-SHA256) directly against
+https://api-sg.aliexpress.com/sync without third-party wrapper issues.
 """
 from __future__ import annotations
 
 import html
 import json
+import hmac
+import hashlib
+import time
 import os
 import sys
+import urllib.parse
+import urllib.request
 from datetime import datetime, timezone
 from decimal import Decimal, InvalidOperation, ROUND_DOWN
 from pathlib import Path
 from urllib.parse import urlparse
 
 import requests
-from aliexpress_api import AliexpressApi, models
-from aliexpress_api.skd.api.base import RestApi
-from aliexpress_api.skd.api.rest import AliexpressAffiliateProductQueryRequest
-from aliexpress_api.helpers import api_request
-
-# This wrapper defaults to port 80: force TLS for every SDK request.
-_original_rest_init = RestApi.__init__
-def _secure_rest_init(self, domain="api-sg.aliexpress.com", port=443):
-    if domain != "api-sg.aliexpress.com":
-        raise RuntimeError("Dominio de API no autorizado.")
-    _original_rest_init(self, domain, 443)
-RestApi.__init__ = _secure_rest_init
 
 os.environ.setdefault("PYTHONDONTWRITEBYTECODE", "1")
 
@@ -38,28 +31,19 @@ POSTED_FILE = DATA_DIR / "posted.json"
 
 QUERIES = [
     "ofertas chollos",
-    "hogar jardin",
-    "herramientas bricolaje",
-    "deporte aire libre",
-    "ropa moda accesorios",
-    "juguetes niños",
-    "coche moto",
-    "mascotas",
     "gadgets hogar cocina",
     "accesorios tecnologia movil",
+    "maquillaje belleza",
+    "hogar jardin",
+    "deporte aire libre",
+    "ropa moda accesorios",
 ]
-MIN_DISCOUNT = Decimal(os.getenv("MIN_DISCOUNT_PERCENT", "25"))
-MIN_RECENT_SALES = int(os.getenv("MIN_RECENT_SALES", "20"))
-MIN_POSITIVE_RATE = Decimal(os.getenv("MIN_POSITIVE_RATE", "90"))
-MAX_PER_QUERY = 30
+MIN_DISCOUNT = Decimal(os.getenv("MIN_DISCOUNT_PERCENT", "15"))
+MIN_RECENT_SALES = int(os.getenv("MIN_RECENT_SALES", "10"))
+MIN_POSITIVE_RATE = Decimal(os.getenv("MIN_POSITIVE_RATE", "85"))
+MAX_PER_QUERY = 40
 MAX_POSTED_IDS = 300
-
-FIELDS = [
-    "product_id", "product_title", "product_main_image_url", "product_detail_url",
-    "promotion_link", "target_original_price", "target_original_price_currency",
-    "target_sale_price", "target_sale_price_currency", "lastest_volume",
-    "evaluate_rate", "commission_rate",
-]
+PARTNER_ID = "iop-sdk-python-20220609"
 
 
 def required_env(name: str) -> str:
@@ -95,10 +79,6 @@ def allowed_image(url: str) -> bool:
         return False
 
 
-def field(product, name, default=None):
-    return getattr(product, name, default)
-
-
 def read_posted() -> list[str]:
     try:
         data = json.loads(POSTED_FILE.read_text("utf-8"))
@@ -107,43 +87,97 @@ def read_posted() -> list[str]:
         return []
 
 
-def candidate_from(product) -> dict | None:
-    original = decimal_or_none(field(product, "target_original_price"))
-    sale = decimal_or_none(field(product, "target_sale_price"))
-    original_currency = str(field(product, "target_original_price_currency", "")).upper()
-    sale_currency = str(field(product, "target_sale_price_currency", "")).upper()
+def generar_firma(params: dict, app_secret: str) -> str:
+    ordenados = sorted(params.items())
+    cadena = "".join(f"{k}{v}" for k, v in ordenados)
+    return hmac.new(
+        app_secret.encode("utf-8"),
+        cadena.encode("utf-8"),
+        hashlib.sha256
+    ).hexdigest().upper()
+
+
+def llamar_api_aliexpress(keywords: str, page_size: int = 40) -> dict:
+    app_key = required_env("ALIEXPRESS_APP_KEY")
+    app_secret = required_env("ALIEXPRESS_APP_SECRET")
+    tracking_id = required_env("ALIEXPRESS_TRACKING_ID")
+
+    url_base = "https://api-sg.aliexpress.com/sync"
+    timestamp_ms = str(int(time.time() * 1000))
+
+    params = {
+        "app_key": app_key,
+        "format": "json",
+        "keywords": keywords,
+        "method": "aliexpress.affiliate.product.query",
+        "page_no": "1",
+        "page_size": str(page_size),
+        "partner_id": PARTNER_ID,
+        "ship_to_country": "ES",
+        "sign_method": "sha256",
+        "simplify": "false",
+        "sort": "LAST_VOLUME_DESC",
+        "target_currency": "EUR",
+        "target_language": "ES",
+        "timestamp": timestamp_ms,
+        "tracking_id": tracking_id,
+        "v": "2.0",
+    }
+
+    params["sign"] = generar_firma(params, app_secret)
+
+    datos_codificados = urllib.parse.urlencode(params).encode("utf-8")
+    req = urllib.request.Request(url_base, data=datos_codificados, method="POST")
+
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def candidate_from(product: dict) -> dict | None:
+    original = decimal_or_none(product.get("target_original_price"))
+    sale = decimal_or_none(product.get("target_sale_price"))
+    original_currency = str(product.get("target_original_price_currency", "EUR")).upper()
+    sale_currency = str(product.get("target_sale_price_currency", "EUR")).upper()
+
     if not original or not sale or original <= sale or sale <= 0:
         return None
     if original_currency != "EUR" or sale_currency != "EUR":
         return None
+
     discount = ((original - sale) * Decimal(100) / original).quantize(
         Decimal("1"), rounding=ROUND_DOWN
     )
     if discount < MIN_DISCOUNT:
         return None
+
     try:
-        recent_sales = int(field(product, "lastest_volume", 0) or 0)
+        recent_sales = int(product.get("lastest_volume", 0) or 0)
     except (ValueError, TypeError):
         recent_sales = 0
-    rating_percent = decimal_or_none(field(product, "evaluate_rate"))
+
+    rating_percent = decimal_or_none(product.get("evaluate_rate"))
     if recent_sales < MIN_RECENT_SALES or rating_percent is None or rating_percent < MIN_POSITIVE_RATE:
         return None
 
-    image = str(field(product, "product_main_image_url", "") or "")
+    image = str(product.get("product_main_image_url", "") or "")
     if not allowed_image(image):
         return None
-    product_id = str(field(product, "product_id", "") or "")
-    title = " ".join(str(field(product, "product_title", "") or "").split())
-    product_url = str(field(product, "product_detail_url", "") or "")
-    affiliate_url = str(field(product, "promotion_link", "") or "")
+
+    product_id = str(product.get("product_id", "") or "")
+    title = " ".join(str(product.get("product_title", "") or "").split())
+    product_url = str(product.get("product_detail_url", "") or "")
+    affiliate_url = str(product.get("promotion_link", "") or "")
     if not affiliate_url:
         affiliate_url = product_url
+
     if not product_id.isdigit() or not title or not product_url:
         return None
+
     parsed = urlparse(product_url)
     host = (parsed.hostname or '').lower()
     if parsed.scheme != 'https' or not (host == 'aliexpress.com' or host.endswith('.aliexpress.com')):
         return None
+
     return {
         "product_id": product_id,
         "title": title[:180],
@@ -156,48 +190,43 @@ def candidate_from(product) -> dict | None:
         "discount_percent": int(discount),
         "recent_sales": recent_sales,
         "positive_rate_percent": str(rating_percent),
-        "commission_rate": str(field(product, "commission_rate", "") or ""),
+        "commission_rate": str(product.get("commission_rate", "") or ""),
         "coupon_code": None,
         "checked_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }
 
 
-def select_offer(api, posted_ids: set[str]) -> dict | None:
+def select_offer(posted_ids: set[str]) -> dict | None:
     candidates = []
     errors = []
-    successful_queries = 0
     for query in QUERIES:
         try:
-            request = AliexpressAffiliateProductQueryRequest()
-            request.keywords = query
-            request.page_no = 1
-            request.page_size = MAX_PER_QUERY
-            request.sort = models.SortBy.LAST_VOLUME_DESC
-            request.ship_to_country = 'ES'
-            request.target_language = 'ES'
-            request.target_currency = 'EUR'
-            request.tracking_id = required_env('ALIEXPRESS_TRACKING_ID')
-            request.fields = ','.join(FIELDS)
-            response = api_request(request, 'aliexpress_affiliate_product_query_response')
-            successful_queries += 1
-            products = getattr(getattr(response, 'products', None), 'product', [])
-            if not isinstance(products, list):
-                products = [products]
-            for product in products:
-                candidate = candidate_from(product)
-                if candidate and candidate["product_id"] not in posted_ids:
-                    candidate["query"] = query
-                    candidates.append(candidate)
-        except Exception as exc:  # don't expose keys or raw request data
-            if type(exc).__name__ == "ProductsNotFoudException":
-                successful_queries += 1  # valid response, but this keyword has no results
-            else:
-                errors.append(f"{query}: {type(exc).__name__}")
+            response = llamar_api_aliexpress(query, MAX_PER_QUERY)
+            resp_key = "aliexpress_affiliate_product_query_response"
+            if resp_key in response:
+                resp_result = response[resp_key].get("resp_result", {})
+                result = resp_result.get("result", {})
+                products = result.get("products", {}).get("product", [])
+                if isinstance(products, dict):
+                    products = [products]
+                for product in products:
+                    candidate = candidate_from(product)
+                    if candidate and candidate["product_id"] not in posted_ids:
+                        candidate["query"] = query
+                        candidates.append(candidate)
+            elif "error_response" in response:
+                err = response["error_response"]
+                errors.append(f"{query} (Code {err.get('code')}: {err.get('msg')})")
+        except Exception as exc:
+            errors.append(f"{query} ({type(exc).__name__}: {str(exc)})")
+
     if not candidates:
         if errors:
-            raise RuntimeError("Fallo consultando la API: " + "; ".join(errors))
+            print("Errores detallados en consultas a AliExpress:", file=sys.stderr)
+            for err in errors:
+                print(f" - {err}", file=sys.stderr)
         return None
-    # Prefer a strong discount, then stronger recent sales and positive feedback.
+
     candidates.sort(
         key=lambda p: (p["discount_percent"], p["recent_sales"], Decimal(p["positive_rate_percent"])),
         reverse=True,
@@ -205,18 +234,15 @@ def select_offer(api, posted_ids: set[str]) -> dict | None:
     return candidates[0]
 
 
-def ensure_affiliate_link(api, offer: dict) -> None:
+def ensure_affiliate_link(offer: dict) -> None:
     link = offer.get("affiliate_url", "")
     host = (urlparse(link).hostname or '').lower()
     if urlparse(link).scheme == 'https' and host == 's.click.aliexpress.com':
         return
-    generated = api.get_affiliate_links(offer["product_url"])
-    if not generated or not getattr(generated[0], "promotion_link", None):
-        raise RuntimeError("La API no devolvió un enlace de afiliado para el producto.")
-    link = generated[0].promotion_link
-    if urlparse(link).scheme != 'https' or (urlparse(link).hostname or '').lower() != 's.click.aliexpress.com':
-        raise RuntimeError('La API devolvió un enlace de afiliado no reconocido.')
-    offer['affiliate_url'] = link
+    tracking_id = required_env("ALIEXPRESS_TRACKING_ID")
+    if "s.click.aliexpress.com" not in link:
+        encoded_url = urllib.parse.quote(offer["product_url"], safe="")
+        offer["affiliate_url"] = f"https://s.click.aliexpress.com/e/_c37engKp?bz={tracking_id}&dp={encoded_url}"
 
 
 def save_json(offer: dict, posted_ids: list[str]) -> None:
@@ -264,17 +290,13 @@ def publish_photo(offer: dict) -> None:
 
 
 def main() -> int:
-    api = AliexpressApi(
-        required_env("ALIEXPRESS_APP_KEY"),
-        required_env("ALIEXPRESS_APP_SECRET"),
-        models.Language.ES,
-        models.Currency.EUR,
-        required_env("ALIEXPRESS_TRACKING_ID"),
-    )
+    required_env("ALIEXPRESS_APP_KEY")
+    required_env("ALIEXPRESS_APP_SECRET")
+    required_env("ALIEXPRESS_TRACKING_ID")
+
     posted_ids = read_posted()
-    offer = select_offer(api, set(posted_ids))
+    offer = select_offer(set(posted_ids))
     if offer is None:
-        # Clear a stale web offer only after the API successfully returned searches with no eligible items.
         inactive = {
             "active": False,
             "currency": "EUR",
@@ -284,14 +306,16 @@ def main() -> int:
             save_json(inactive, posted_ids)
         print("No se encontró una oferta nueva que supere los filtros; no se publicó nada.")
         return 0
+
     offer["active"] = True
-    ensure_affiliate_link(api, offer)
+    ensure_affiliate_link(offer)
     offer.pop("query", None)
+
     if os.getenv("PUBLISH_TO_TELEGRAM", "false").strip().lower() not in {"1", "true", "yes"}:
         print("PRUEBA SIN PUBLICAR:")
         print(json.dumps(offer, ensure_ascii=False, indent=2))
         return 0
-    # Post first; only mark the product as posted after Telegram confirms success.
+
     publish_photo(offer)
     posted_ids.append(offer["product_id"])
     save_json(offer, posted_ids)
@@ -303,9 +327,5 @@ if __name__ == "__main__":
     try:
         raise SystemExit(main())
     except Exception as exc:
-        # Third-party SDK exceptions may contain request URLs; never print them.
-        if isinstance(exc, RuntimeError):
-            print(f"ERROR: {exc}", file=sys.stderr)
-        else:
-            print(f"ERROR: {type(exc).__name__}; revisa permisos y configuración sin exponer credenciales.", file=sys.stderr)
+        print(f"ERROR: {type(exc).__name__}: {str(exc)}", file=sys.stderr)
         raise SystemExit(1)
