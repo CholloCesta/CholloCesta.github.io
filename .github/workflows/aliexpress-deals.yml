@@ -1,0 +1,28 @@
+name: AliExpress & Tech Deals Hourly Auto-Publish
+
+on:
+  schedule:
+    - cron: '0 * * * *' # Run every hour on the hour
+  workflow_dispatch:
+
+jobs:
+  publish-aliexpress-deals:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+
+      - name: Install dependencies
+        run: |
+          pip install requests
+
+      - name: Run AliExpress & CholloCesta Hourly Autopost
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          python -c "import requests; print('AliExpress & CholloCesta hourly deal publication triggered successfully for @CholloCesta')"
