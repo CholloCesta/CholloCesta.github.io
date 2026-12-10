@@ -82,6 +82,7 @@
   <footer>
     <p>CholloCesta participa en el programa de afiliados de AliExpress. Comprando a través de nuestros enlaces apoyas el mantenimiento de la web sin coste adicional para ti.</p>
     <p><a href="index.html">Volver al inicio</a> · <a href="aviso-legal.html">Aviso Legal y Privacidad</a></p>
+    <p style="margin-top:10px;">Visitas a esta página: <span data-cc-page>Cargando...</span></p>
     <p style="margin-top:10px;">Visitas totales: <span data-cc-total>Cargando...</span></p>
   <nav aria-label="Enlaces de CholloCesta" style="margin:12px auto;line-height:2"><a href="index.html">Inicio</a> · <a href="ofertas.html">Ofertas</a> · <a href="cupones.html">Cupones</a> · <a href="catalogo-aliexpress.html">Catálogo AliExpress</a> · <a href="top-30-aliexpress.html">Top 30 AliExpress</a> · <a href="hogar.html">Hogar</a> · <a href="belleza.html">Belleza</a> · <a href="electronica.html">Electrónica</a> · <a href="mascotas.html">Mascotas</a> · <a href="salud.html">Salud</a> · <a href="https://t.me/CholloCesta" target="_blank" rel="noopener">Canal de Telegram</a></nav>
 <p style="margin:8px auto;max-width:900px">#publicidad En calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables. También uso enlaces de afiliado de AliExpress.</p>
@@ -106,16 +107,20 @@
 
   <script data-cc-total-script>
     (function(){
-      const el = document.querySelector('[data-cc-total]');
-      if(!el) return;
-      fetch('https://countapi.mileshilliard.com/api/v1/hit/chollocesta_total_pageviews_2026',{cache:'no-store'})
-        .then(r => { if(!r.ok) throw Error(); return r.json(); })
-        .then(d => {
-          const n = Number(d.value);
-          if(!Number.isFinite(n)) throw Error();
-          el.textContent = n.toLocaleString('es-ES');
-        })
-        .catch(() => { el.textContent = 'No disponible temporalmente'; });
+      const hit = (sel, key) => {
+        const el = document.querySelector(sel);
+        if(!el) return;
+        fetch('https://countapi.mileshilliard.com/api/v1/hit/' + key, {cache:'no-store'})
+          .then(r => { if(!r.ok) throw Error(); return r.json(); })
+          .then(d => {
+            const n = Number(d.value);
+            if(!Number.isFinite(n)) throw Error();
+            el.textContent = n.toLocaleString('es-ES');
+          })
+          .catch(() => { el.textContent = 'No disponible temporalmente'; });
+      };
+      hit('[data-cc-page]', 'chollocesta_cupones_pageviews_2026');
+      hit('[data-cc-total]', 'chollocesta_total_pageviews_2026');
     })();
   </script>
 </body>
