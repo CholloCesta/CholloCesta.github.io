@@ -27,8 +27,10 @@
     .banner strong{color:#a62117}
     h1{font-size:clamp(1.8rem,4.2vw,2.5rem);line-height:1.2;margin:0 0 12px;color:#1f2937}
     .subtitle{font-size:1.05rem;color:var(--muted);margin-bottom:32px}
-    h2{font-size:1.5rem;border-left:4px solid var(--accent);padding-left:12px;margin:40px 0 20px;color:#1f2937}
-    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px;margin-bottom:40px}
+    h2{font-size:clamp(1.9rem,4.5vw,2.5rem);line-height:1.2;border-left:6px solid var(--accent);padding-left:16px;margin:0 0 28px;color:#1f2937}
+    .cat-section{margin-top:88px}
+    .cat-section:first-child{margin-top:48px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px;margin-bottom:0}
     .product-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 4px 12px rgba(0,0,0,0.03);transition:transform .2s,box-shadow .2s}
     .product-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,0.06)}
     .product-img-wrap{position:relative;width:100%;height:200px;background:#f8fafc;border-radius:10px;overflow:hidden;margin-bottom:14px;display:flex;align-items:center;justify-content:center}
@@ -50,6 +52,19 @@
     .cc-total-visits{margin-top:14px}
     .cc-total-visits small{display:block;color:#9ca3af}
     .loading{text-align:center;padding:40px;color:var(--muted);font-size:1.1rem}
+    .codes{background:#fff7ed;border:1px solid #fed7aa;border-radius:16px;padding:8px 24px 20px;margin-bottom:40px}
+    .codes h2{font-size:clamp(1.5rem,3.5vw,2rem);border-left-color:#ea580c;margin-top:20px}
+    .code-list{list-style:none;padding:0;margin:16px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+    .code-list li{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+    .code-btn{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px dashed var(--accent);border-radius:10px;padding:8px 12px;cursor:pointer;font:inherit}
+    .code-btn code{font-weight:900;font-size:1.05rem;letter-spacing:.04em}
+    .code-copy{font-size:.8rem;color:var(--accent);font-weight:700}
+    .code-btn.copied{background:#dcfce7;border-color:#16a34a}
+    .code-btn.copied .code-copy{color:#16a34a}
+    .code-desc{color:#334155;font-size:.92rem}
+    .code-chip{margin:0 0 14px;font-size:.85rem;color:#9a3412;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+    .code-btn-sm{padding:4px 8px;border-width:1px}
+    .code-btn-sm code{font-size:.9rem}
   </style>
 </head>
 <body>
@@ -72,6 +87,8 @@
       <strong>🔒 Garantía de Verificación CholloCesta:</strong> Catálogo actualizado automáticamente desde la API oficial de AliExpress. Todos los productos disponen de fichas verificadas, envío a España con aduanas gestionadas y enlaces de afiliado directos.
     </div>
 
+    <div id="codes-box"></div>
+
     <div id="catalog-container">
       <div class="loading">Cargando ofertas verificadas de AliExpress...</div>
     </div>
@@ -80,6 +97,11 @@
   <footer>
     <p>© 2026 CholloCesta · Todos los derechos reservados.</p>
     <p><a href="index.html">Inicio</a> · <a href="politica-privacidad.html">Política de Privacidad</a> · <a href="aviso-legal.html">Aviso Legal</a> · <a href="afiliados.html">Afiliados y Transparencia</a></p>
+    <div aria-live="polite" class="cc-total-visits" role="status">
+      Visitas a esta página:
+      <strong data-cc-page>cargando…</strong>
+      <small>Contador propio de esta página. Cuenta cargas de página, no personas únicas.</small>
+    </div>
     <div aria-live="polite" class="cc-total-visits" role="status">
       Visitas totales registradas en la web:
       <strong data-cc-total>cargando…</strong>
@@ -90,7 +112,59 @@
 </footer>
 
   <script>
+    // Códigos descuento AliExpress vigentes para España. Cada código lleva su
+    // fecha de fin: pasado ese día, la caja y los cupones desaparecen solos.
+    const CODIGOS = [
+      {codigo:"ESCS02", dto:2, minimo:18, fin:"2026-12-13"},
+      {codigo:"ESCS04", dto:4, minimo:39, fin:"2026-12-13"},
+      {codigo:"ESCS09", dto:9, minimo:80, fin:"2026-12-13"},
+      {codigo:"ESCS14", dto:14, minimo:130, fin:"2026-12-13"},
+      {codigo:"ESCS28", dto:28, minimo:225, fin:"2026-12-13"},
+      {codigo:"ESCS36", dto:36, minimo:320, fin:"2026-12-13"},
+      {codigo:"ESCS50", dto:50, minimo:460, fin:"2026-12-13"}
+    ];
+    const hoyLocal = () => { const d=new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); };
+    const codigosVigentes = () => CODIGOS.filter(c => c.fin >= hoyLocal());
+    const btnCodigo = (c, sm) => `<button type="button" class="code-btn${sm?" code-btn-sm":""}" data-code="${c.codigo}" aria-label="Copiar código ${c.codigo}"><code>${c.codigo}</code><span class="code-copy">Copiar</span></button>`;
+    const parsePrecio = v => { let t=String(v||"").replace(/[^\d.,]/g,""); if(t.includes(",")) t=t.replace(/\./g,"").replace(",","."); const n=parseFloat(t); return Number.isFinite(n)?n:0; };
+    function chipCodigo(precioTxt){
+      const vigentes = codigosVigentes();
+      if(!vigentes.length) return "";
+      const precio = parsePrecio(precioTxt);
+      const aplicables = vigentes.filter(c => precio >= c.minimo);
+      if(aplicables.length){
+        const c = aplicables.reduce((a,b)=> b.minimo>a.minimo?b:a);
+        return `<p class="code-chip">🎟️ ${btnCodigo(c,true)} <span>−${c.dto} € desde ${c.minimo} €</span></p>`;
+      }
+      const c = vigentes.reduce((a,b)=> b.minimo<a.minimo?b:a);
+      const falta = (c.minimo - precio).toFixed(2).replace(".",",");
+      return `<p class="code-chip">${btnCodigo(c,true)} <span>Añade ${falta} € más y usa ${c.codigo} (−${c.dto} € desde ${c.minimo} €)</span></p>`;
+    }
+    function pintarCajaCodigos(){
+      const vigentes = codigosVigentes();
+      const box = document.getElementById("codes-box");
+      if(!box || !vigentes.length) return;
+      const fin = vigentes.map(c=>c.fin).sort().pop();
+      const finEs = fin.split("-").reverse().join("/");
+      box.innerHTML = `<section class="codes" aria-label="Códigos descuento AliExpress">
+        <h2>🎟️ Códigos descuento AliExpress</h2>
+        <p>Promo de Navidad para pedidos enviados a España. Toca un código para copiarlo y pégalo al pagar en AliExpress. El descuento se aplica sobre el <strong>total de la cesta</strong> (la suma de toda la compra), no sobre cada producto suelto: puedes sumar varios artículos para alcanzar el mínimo. Válidos hasta el <time datetime="${fin}">${finEs}</time>; pueden agotarse o tener condiciones en la ficha de compra.</p>
+        <ul class="code-list">${vigentes.map(c=>`<li>${btnCodigo(c,false)} <span class="code-desc">−${c.dto} € en compras desde ${c.minimo} €</span></li>`).join("")}</ul>
+        <p><a href="cupones.html">Ver todos los cupones y códigos</a></p>
+      </section>`;
+    }
+    document.addEventListener("click", async e => {
+      const btn = e.target.closest(".code-btn");
+      if(!btn) return;
+      const label = btn.querySelector(".code-copy");
+      try{ await navigator.clipboard.writeText(btn.dataset.code); }
+      catch(err){ const ta=document.createElement("textarea"); ta.value=btn.dataset.code; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
+      btn.classList.add("copied"); if(label) label.textContent="¡Copiado!";
+      setTimeout(()=>{ btn.classList.remove("copied"); if(label) label.textContent="Copiar"; },2000);
+    });
+
     document.addEventListener("DOMContentLoaded", () => {
+      pintarCajaCodigos();
       fetch("data/aliexpress.json", {cache: "no-store"})
         .then(res => {
           if (!res.ok) throw new Error("No se pudo cargar el catálogo");
@@ -114,7 +188,7 @@
           let html = "";
           let idx = 1;
           for (const [cat, items] of Object.entries(groups)) {
-            html += `<section aria-labelledby="sec-${idx}">`;
+            html += `<section class="cat-section" aria-labelledby="sec-${idx}">`;
             html += `<h2 id="sec-${idx}">${idx}. ${cat} (${items.length} productos verificados)</h2>`;
             html += `<div class="grid">`;
             
@@ -131,6 +205,7 @@
                     <p class="product-desc">${item.description}</p>
                     <ul class="specs">${specsHtml}</ul>
                   </div>
+                  ${chipCodigo(item.price)}
                   <div class="product-footer">
                     <div class="price-block">
                       <span class="price">${item.price}</span>
@@ -156,7 +231,7 @@
   </script>
 
   <script data-cc-total-script>
-   (()=>{const el=document.querySelector('[data-cc-total]');if(!el)return;fetch('https://countapi.mileshilliard.com/api/v1/hit/chollocesta_total_pageviews_2026',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{const n=Number(d.value);if(!Number.isFinite(n))throw Error();el.textContent=n.toLocaleString('es-ES')}).catch(()=>{el.textContent='No disponible temporalmente'})})();
+   (()=>{const hit=(sel,key)=>{const el=document.querySelector(sel);if(!el)return;fetch('https://countapi.mileshilliard.com/api/v1/hit/'+key,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{const n=Number(d.value);if(!Number.isFinite(n))throw Error();el.textContent=n.toLocaleString('es-ES')}).catch(()=>{el.textContent='No disponible temporalmente'})};hit('[data-cc-page]','chollocesta_aliexpress_pageviews_2026');hit('[data-cc-total]','chollocesta_total_pageviews_2026')})();
   </script>
 </body>
 </html>
