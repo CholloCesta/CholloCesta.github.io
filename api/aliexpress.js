@@ -28,16 +28,16 @@ function signTop(params, secret) {
     .map((key) => key + params[key])
     .join("");
   return crypto
-    .createHmac("md5", secret)
-    .update(base, "utf8")
+    .createHash("md5")
+    .update(secret + base + secret, "utf8")
     .digest("hex")
     .toUpperCase();
 }
 
 module.exports = async (req, res) => {
   const proxyToken = process.env.PROXY_TOKEN;
-  const appKey = process.env.ALIEXPRESS_APP_KEY;
-  const appSecret = process.env.ALIEXPRESS_APP_SECRET;
+  const appKey = (process.env.ALIEXPRESS_APP_KEY || "").trim();
+  const appSecret = (process.env.ALIEXPRESS_APP_SECRET || "").trim();
   if (!proxyToken || !appKey || !appSecret) {
     return res.status(500).json({ error: "proxy_not_configured" });
   }
@@ -50,7 +50,7 @@ module.exports = async (req, res) => {
     app_key: appKey,
     format: "json",
     method: "aliexpress.affiliate.hotproduct.query",
-    sign_method: "hmac",
+    sign_method: "md5",
     timestamp: timestampShanghai(),
     v: "2.0",
     tracking_id: process.env.ALIEXPRESS_TRACKING_ID || "chollocesta",
