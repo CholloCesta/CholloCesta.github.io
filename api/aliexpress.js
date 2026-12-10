@@ -6,15 +6,30 @@
 
 const crypto = require("crypto");
 
-function signIop(params, secret) {
+function timestampShanghai() {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Shanghai",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+    hour12: false,
+  }).formatToParts(new Date());
+  const get = (type) => parts.find((part) => part.type === type).value;
+  return `${get("year")}-${get("month")}-${get("day")} ${get("hour")}:${get("minute")}:${get("second")}`;
+}
+
+function signTop(params, secret) {
   const base = Object.keys(params)
     .sort()
     .filter((key) => params[key] !== undefined && params[key] !== "")
     .map((key) => key + params[key])
     .join("");
   return crypto
-    .createHmac("sha256", secret)
-    .update(base, "utf8")
+    .createHash("md5")
+    .update(secret + base + secret, "utf8")
     .digest("hex")
     .toUpperCase();
 }
@@ -35,8 +50,8 @@ module.exports = async (req, res) => {
     app_key: appKey,
     format: "json",
     method: "aliexpress.affiliate.hotproduct.query",
-    sign_method: "sha256",
-    timestamp: String(Date.now()),
+    sign_method: "md5",
+    timestamp: timestampShanghai(),
     v: "2.0",
     tracking_id: process.env.ALIEXPRESS_TRACKING_ID || "chollocesta",
     target_currency: "EUR",
@@ -49,9 +64,9 @@ module.exports = async (req, res) => {
   if (q.category_ids) params.category_ids = String(q.category_ids);
   if (q.sort) params.sort = String(q.sort);
 
-  params.sign = signIop(params, appSecret);
+  params.sign = signTop(params, appSecret);
 
-  const upstream = await fetch("https://api-sg.aliexpress.com/sync", {
+  const upstream = await fetch("https://de-api.aliexpress.com/router/rest", {
     method: "POST",
     headers: { "content-type": "application/x-www-form-urlencoded" },
     body: new URLSearchParams(params).toString(),
