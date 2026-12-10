@@ -51,7 +51,7 @@ module.exports = async (req, res) => {
     format: "json",
     method: "aliexpress.affiliate.hotproduct.query",
     sign_method: "md5",
-    timestamp: String(Date.now()),
+    timestamp: timestampShanghai(),
     v: "2.0",
     tracking_id: process.env.ALIEXPRESS_TRACKING_ID || "chollocesta",
     target_currency: "EUR",
@@ -66,7 +66,7 @@ module.exports = async (req, res) => {
 
   params.sign = signTop(params, appSecret);
 
-  const upstream = await fetch("https://api-sg.aliexpress.com/sync", {
+  const upstream = await fetch("https://gw.api.taobao.com/router/rest", {
     method: "POST",
     headers: { "content-type": "application/x-www-form-urlencoded" },
     body: new URLSearchParams(params).toString(),
