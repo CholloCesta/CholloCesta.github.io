@@ -28,8 +28,8 @@ function signTop(params, secret) {
     .map((key) => key + params[key])
     .join("");
   return crypto
-    .createHash("md5")
-    .update(secret + base + secret, "utf8")
+    .createHmac("md5", secret)
+    .update(base, "utf8")
     .digest("hex")
     .toUpperCase();
 }
@@ -50,7 +50,7 @@ module.exports = async (req, res) => {
     app_key: appKey,
     format: "json",
     method: "aliexpress.affiliate.hotproduct.query",
-    sign_method: "md5",
+    sign_method: "hmac",
     timestamp: timestampShanghai(),
     v: "2.0",
     tracking_id: process.env.ALIEXPRESS_TRACKING_ID || "chollocesta",
@@ -66,11 +66,16 @@ module.exports = async (req, res) => {
 
   params.sign = signTop(params, appSecret);
 
-  const upstream = await fetch("https://gw.api.taobao.com/router/rest", {
-    method: "POST",
-    headers: { "content-type": "application/x-www-form-urlencoded" },
-    body: new URLSearchParams(params).toString(),
-  });
+  let upstream;
+  try {
+    upstream = await fetch("https://api-sg.aliexpress.com/sync", {
+      method: "POST",
+      headers: { "content-type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams(params).toString(),
+    });
+  } catch (error) {
+    return res.status(502).json({ error: "upstream_unreachable" });
+  }
   const text = await upstream.text();
   res.status(upstream.status);
   res.setHeader("content-type", "application/json; charset=utf-8");
