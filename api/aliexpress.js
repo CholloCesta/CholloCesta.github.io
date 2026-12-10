@@ -76,3 +76,4 @@ module.exports = async (req, res) => {
   res.setHeader("content-type", "application/json; charset=utf-8");
   return res.send(text);
 };
+
