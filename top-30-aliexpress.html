@@ -394,6 +394,7 @@ footer a{color:var(--accent)}
     <strong data-cc-total>cargando…</strong>
     <small>Suma histórica recuperada + visitas nuevas. Cuenta cargas de página, no personas únicas.</small>
   </div>
+<p class="cc-legal-links" style="margin:8px auto;text-align:center"><a href="politica-cookies.html">Política de cookies</a></p>
 </footer>
 <script data-cc-total-script>
  (()=>{const hit=(sel,key)=>{const el=document.querySelector(sel);if(!el)return;fetch('https://countapi.mileshilliard.com/api/v1/hit/'+key,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{const n=Number(d.value);if(!Number.isFinite(n))throw Error();el.textContent=n.toLocaleString('es-ES')}).catch(()=>{el.textContent='No disponible temporalmente'})};hit('[data-cc-page]','chollocesta_top30_pageviews_2026');hit('[data-cc-total]','chollocesta_total_pageviews_2026')})();
