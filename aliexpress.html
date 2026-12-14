@@ -115,15 +115,7 @@
   <script>
     // Códigos descuento AliExpress vigentes para España. Cada código lleva su
     // fecha de fin: pasado ese día, la caja y los cupones desaparecen solos.
-    const CODIGOS = [
-      {codigo:"ESCS02", dto:2, minimo:18, fin:"2026-12-13"},
-      {codigo:"ESCS04", dto:4, minimo:39, fin:"2026-12-13"},
-      {codigo:"ESCS09", dto:9, minimo:80, fin:"2026-12-13"},
-      {codigo:"ESCS14", dto:14, minimo:130, fin:"2026-12-13"},
-      {codigo:"ESCS28", dto:28, minimo:225, fin:"2026-12-13"},
-      {codigo:"ESCS36", dto:36, minimo:320, fin:"2026-12-13"},
-      {codigo:"ESCS50", dto:50, minimo:460, fin:"2026-12-13"}
-    ];
+    const CODIGOS = []; // sin campana vigente el 2026-12-14
     const hoyLocal = () => { const d=new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); };
     const codigosVigentes = () => CODIGOS.filter(c => c.fin >= hoyLocal());
     const btnCodigo = (c, sm) => `<button type="button" class="code-btn${sm?" code-btn-sm":""}" data-code="${c.codigo}" aria-label="Copiar código ${c.codigo}"><code>${c.codigo}</code><span class="code-copy">Copiar</span></button>`;
