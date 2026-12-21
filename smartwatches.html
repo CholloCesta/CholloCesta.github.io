@@ -464,5 +464,7 @@
       .catch(() => targets.forEach(el => { if (el) el.textContent = 'No disponible'; }));
   })();
   </script>
+
+<div data-cc-revision-counter aria-live="polite" role="status" style="text-align:center;padding:10px 12px;font-size:.95rem">Visitas totales registradas en la web: <strong data-cc-rev-total>cargando…</strong></div><script>(()=>{const hit=(s,k)=>{const e=document.querySelector(s);if(!e)return;fetch('https://countapi.mileshilliard.com/api/v1/hit/'+encodeURIComponent(k),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{const n=Number(d.value);if(!Number.isFinite(n))throw Error();e.textContent=n.toLocaleString('es-ES')}).catch(()=>{e.textContent='no disponible temporalmente'})};hit('[data-cc-rev-total]','chollocesta_total_pageviews_2026')})();</script>
 </body>
 </html>
