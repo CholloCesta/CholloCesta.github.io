@@ -88,13 +88,19 @@ def read_posted() -> list[str]:
 
 
 def generar_firma(params: dict, app_secret: str) -> str:
-    sorted_keys = sorted(params.keys())
-    query_str = "".join([f"{k}{params[k]}" for k in sorted_keys])
-    to_sign = app_secret + query_str + app_secret
+    """Sign IOP parameters with HMAC-SHA256 per AliExpress Open Platform.
+
+    Canonical string is sorted parameter key+value pairs; HMAC-SHA256 uses
+    app_secret as key (without wrapping the canonical string in the secret).
+    Official invocation/signature docs:
+    https://open.alitrip.com/docs/doc.htm?source=search&treeId=674&articleId=118934&docType=1
+    """
+    canonical = "".join(
+        f"{key}{params[key]}" for key in sorted(params)
+        if key and params[key] is not None and str(params[key]) != ""
+    )
     return hmac.new(
-        app_secret.encode("utf-8"),
-        to_sign.encode("utf-8"),
-        hashlib.sha256
+        app_secret.encode("utf-8"), canonical.encode("utf-8"), hashlib.sha256
     ).hexdigest().upper()
 
 
