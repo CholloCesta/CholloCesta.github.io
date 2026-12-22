@@ -15,6 +15,7 @@ import os
 import sys
 import urllib.parse
 import urllib.request
+import subprocess
 from datetime import datetime, timezone
 from decimal import Decimal, InvalidOperation, ROUND_DOWN
 from pathlib import Path
@@ -286,6 +287,19 @@ def publish_photo(offer: dict) -> None:
 
 
 def main() -> int:
+    # One-shot, explicit handoff to enrich the battery guide. When the request
+    # marker exists this path runs only the scoped image updater, stages only
+    # the battery page plus marker removal, and exits before any Telegram work.
+    image_request = DATA_DIR / "battery_images_request.json"
+    if image_request.is_file():
+        updater = ROOT / "scripts" / "refresh_battery_images.py"
+        subprocess.run([sys.executable, str(updater)], cwd=ROOT, check=True)
+        image_request.unlink()
+        subprocess.run(["git", "add", "--", "pilas-baterias.html"], cwd=ROOT, check=True)
+        subprocess.run(["git", "add", "-u", "--", "data/aliexpress/battery_images_request.json"], cwd=ROOT, check=True)
+        print("One-shot battery images refreshed; skipped deal selection and Telegram publication.")
+        return 0
+
     required_env("ALIEXPRESS_APP_KEY")
     required_env("ALIEXPRESS_APP_SECRET")
     required_env("ALIEXPRESS_TRACKING_ID")
