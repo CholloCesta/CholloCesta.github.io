@@ -112,30 +112,40 @@ def llamar_api_aliexpress(keywords: str, page_size: int = 40) -> dict:
     url_base = "https://api-sg.aliexpress.com/sync"
     timestamp_ms = str(int(time.time() * 1000))
 
-    params = {
+    # Follow AliExpress Open Platform IOP SDK transport: shared/system fields
+    # travel in the URL; API-specific business fields travel in the POST body.
+    system_params = {
         "app_key": app_key,
-        "keywords": keywords,
+        "format": "json",
         "method": "aliexpress.affiliate.product.query",
+        "partner_id": "taobao-sdk-python-20200924",
+        "sign_method": "hmac-sha256",
+        "timestamp": timestamp_ms,
+        "v": "2.0",
+    }
+    business_params = {
+        "keywords": keywords,
         "page_no": "1",
         "page_size": str(page_size),
         "ship_to_country": "ES",
-        "format": "json",
-        "partner_id": "top-apitools",
-        "v": "2.0",
-        "sign_method": "hmac-sha256",
         "sort": "LAST_VOLUME_DESC",
         "target_currency": "EUR",
         "target_language": "ES",
-        "timestamp": timestamp_ms,
         "tracking_id": tracking_id,
     }
+    sign_params = {**system_params, **business_params}
+    system_params["sign"] = generar_firma(sign_params, app_secret)
 
-    params["sign"] = generar_firma(params, app_secret)
+    request_url = url_base + "?" + urllib.parse.urlencode(system_params)
+    body = urllib.parse.urlencode(business_params).encode("utf-8")
+    req = urllib.request.Request(
+        request_url,
+        data=body,
+        method="POST",
+        headers={"Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"},
+    )
 
-    datos_codificados = urllib.parse.urlencode(params).encode("utf-8")
-    req = urllib.request.Request(url_base, data=datos_codificados, method="POST")
-
-    with urllib.request.urlopen(req, timeout=25) as resp:
+    with urllib.request.urlopen(req, timeout=35) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 
