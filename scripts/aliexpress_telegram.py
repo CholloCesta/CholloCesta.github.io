@@ -15,7 +15,6 @@ import os
 import sys
 import urllib.parse
 import urllib.request
-import subprocess
 from datetime import datetime, timezone
 from decimal import Decimal, InvalidOperation, ROUND_DOWN
 from pathlib import Path
@@ -88,19 +87,13 @@ def read_posted() -> list[str]:
 
 
 def generar_firma(params: dict, app_secret: str) -> str:
-    """Sign IOP parameters with HMAC-SHA256 per AliExpress Open Platform.
-
-    Canonical string is sorted parameter key+value pairs; HMAC-SHA256 uses
-    app_secret as key (without wrapping the canonical string in the secret).
-    Official invocation/signature docs:
-    https://open.alitrip.com/docs/doc.htm?source=search&treeId=674&articleId=118934&docType=1
-    """
-    canonical = "".join(
-        f"{key}{params[key]}" for key in sorted(params)
-        if key and params[key] is not None and str(params[key]) != ""
-    )
+    sorted_keys = sorted(params.keys())
+    query_str = "".join([f"{k}{params[k]}" for k in sorted_keys])
+    to_sign = app_secret + query_str + app_secret
     return hmac.new(
-        app_secret.encode("utf-8"), canonical.encode("utf-8"), hashlib.sha256
+        app_secret.encode("utf-8"),
+        to_sign.encode("utf-8"),
+        hashlib.sha256
     ).hexdigest().upper()
 
 
@@ -112,40 +105,27 @@ def llamar_api_aliexpress(keywords: str, page_size: int = 40) -> dict:
     url_base = "https://api-sg.aliexpress.com/sync"
     timestamp_ms = str(int(time.time() * 1000))
 
-    # Follow AliExpress Open Platform IOP SDK transport: shared/system fields
-    # travel in the URL; API-specific business fields travel in the POST body.
-    system_params = {
+    params = {
         "app_key": app_key,
-        "format": "json",
-        "method": "aliexpress.affiliate.product.query",
-        "partner_id": "taobao-sdk-python-20200924",
-        "sign_method": "hmac-sha256",
-        "timestamp": timestamp_ms,
-        "v": "2.0",
-    }
-    business_params = {
         "keywords": keywords,
+        "method": "aliexpress.affiliate.product.query",
         "page_no": "1",
         "page_size": str(page_size),
         "ship_to_country": "ES",
+        "sign_method": "sha256",
         "sort": "LAST_VOLUME_DESC",
         "target_currency": "EUR",
         "target_language": "ES",
+        "timestamp": timestamp_ms,
         "tracking_id": tracking_id,
     }
-    sign_params = {**system_params, **business_params}
-    system_params["sign"] = generar_firma(sign_params, app_secret)
 
-    request_url = url_base + "?" + urllib.parse.urlencode(system_params)
-    body = urllib.parse.urlencode(business_params).encode("utf-8")
-    req = urllib.request.Request(
-        request_url,
-        data=body,
-        method="POST",
-        headers={"Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"},
-    )
+    params["sign"] = generar_firma(params, app_secret)
 
-    with urllib.request.urlopen(req, timeout=35) as resp:
+    datos_codificados = urllib.parse.urlencode(params).encode("utf-8")
+    req = urllib.request.Request(url_base, data=datos_codificados, method="POST")
+
+    with urllib.request.urlopen(req, timeout=25) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 
@@ -306,19 +286,6 @@ def publish_photo(offer: dict) -> None:
 
 
 def main() -> int:
-    # One-shot, explicit handoff to enrich the battery guide. When the request
-    # marker exists this path runs only the scoped image updater, stages only
-    # the battery page plus marker removal, and exits before any Telegram work.
-    image_request = DATA_DIR / "battery_images_request.json"
-    if image_request.is_file():
-        updater = ROOT / "scripts" / "refresh_battery_images.py"
-        subprocess.run([sys.executable, str(updater)], cwd=ROOT, check=True)
-        image_request.unlink()
-        subprocess.run(["git", "add", "--", "pilas-baterias.html"], cwd=ROOT, check=True)
-        subprocess.run(["git", "add", "-u", "--", "data/aliexpress/battery_images_request.json"], cwd=ROOT, check=True)
-        print("One-shot battery images refreshed; skipped deal selection and Telegram publication.")
-        return 0
-
     required_env("ALIEXPRESS_APP_KEY")
     required_env("ALIEXPRESS_APP_SECRET")
     required_env("ALIEXPRESS_TRACKING_ID")
