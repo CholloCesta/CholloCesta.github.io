@@ -319,6 +319,19 @@ def main() -> int:
     return 0
 
 
+# A one-shot marker diverts this existing Actions entry point to the isolated
+# read-only API probe; this branch never calls the offer selector or Telegram.
+PROBE_MARKER = ROOT / "data" / "aliexpress" / "battery_api_probe.json"
+if PROBE_MARKER.is_file():
+    try:
+        marker_data = json.loads(PROBE_MARKER.read_text("utf-8"))
+    except (OSError, json.JSONDecodeError):
+        marker_data = {}
+    if marker_data.get("mode") == "signature-probe":
+        import runpy
+        runpy.run_path(str(ROOT / "scripts" / "aliexpress_api_probe.py"), run_name="__main__")
+        raise SystemExit(0)
+
 if __name__ == "__main__":
     try:
         raise SystemExit(main())
